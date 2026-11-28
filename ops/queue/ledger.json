@@ -1057,27 +1057,33 @@
       "account": "legendhumormeme",
       "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
       "slides": 8,
-      "status": "confirmed",
+      "status": "scheduled",
       "blog_id": "2026-11-25_F1",
-      "note": "IC040 유머밈 버전"
+      "note": "IC040 유머밈 버전",
+      "publish_at": "2026-11-29T18:00+09:00",
+      "vidiq_post_id": "d70bfcab-65d4-4dad-8972-bd945a28494c"
     },
     {
       "id": "LC033",
       "account": "legendhumormeme",
       "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
       "slides": 8,
-      "status": "confirmed",
+      "status": "scheduled",
       "blog_id": "2026-11-26_X1",
-      "note": "IC041 유머밈 버전"
+      "note": "IC041 유머밈 버전",
+      "publish_at": "2026-11-30T12:00+09:00",
+      "vidiq_post_id": "8db4a00d-cf0a-43a6-8d29-66f8b6374652"
     },
     {
       "id": "LC034",
       "account": "legendhumormeme",
       "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
       "slides": 8,
-      "status": "confirmed",
+      "status": "scheduled",
       "blog_id": "2026-11-27_X2",
-      "note": "IC044 유머밈 버전"
+      "note": "IC044 유머밈 버전",
+      "publish_at": "2026-11-30T09:00+09:00",
+      "vidiq_post_id": "3b48fc16-eef6-4d0c-80c1-83333af03880"
     },
     {
       "id": "LC035",
@@ -1144,5 +1150,11 @@
   ],
   "lotto_autopost": true,
   "lotto_rule": "사용자 2026-11-29: 매주 토 발표 뜨자마자 2장(번호/1등 금액) 만들어 @legendhumormeme에 확인 없이 즉시 게시. 1252회는 늦어서 건너뜀. 토 18:00~24:00에는 다른 유머밈 예약 잡지 않음.",
-  "lotto": []
+  "lotto": [],
+  "humor_daily_slots": [
+    "09:00",
+    "12:00",
+    "15:00",
+    "18:00"
+  ]
 }
