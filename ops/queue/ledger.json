@@ -999,9 +999,11 @@
    "account": "legendhumormeme",
    "title": "머스크도 퇴짜? 뭘 더 해줄 건데",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "scheduled",
    "run": "2026-11-27-1037",
-   "blog_id": "2026-11-26_F2"
+   "blog_id": "2026-11-26_F2",
+   "vidiq_post_id": "e7e8e7ad-a480-41e5-83df-3df57c05089f",
+   "publish_at": "2026-11-29T09:00+09:00"
   },
   {
    "id": "IC043",
@@ -1028,9 +1030,11 @@
    "account": "legendhumormeme",
    "title": "374원 받던 통장에 4,601원이 꽂혔다",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "published_pending_check",
    "run": "2026-11-28-1037",
-   "blog_id": "2026-11-27_F1"
+   "blog_id": "2026-11-27_F1",
+   "vidiq_post_id": "5794524e-68e4-4e87-9ad3-674c72545573",
+   "publish_at": "2026-11-29T00:07+09:00"
   },
   {
    "id": "IC045",
