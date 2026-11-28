@@ -1084,6 +1084,14 @@
    "status": "confirmed",
    "blog_id": "2026-11-28_X2",
    "note": "IC045 유머밈 버전"
+  },
+  {
+   "id": "LC036",
+   "account": "legendhumormeme",
+   "title": "19년 만에 디워 역주행 잘되면 2천만 원 준다",
+   "slides": 8,
+   "status": "delivered_for_review",
+   "note": "사용자 요청 MSN 기사 주제"
   }
  ],
  "pending_blogs": [

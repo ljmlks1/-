@@ -145,12 +145,14 @@
   {
    "id": "RI011",
    "account": "issue.ap",
-   "status": "not_selected"
+   "status": "dropped",
+   "note": "사용자: 릴스 영어라 의미 없음(11/29)"
   },
   {
    "id": "RI012",
    "account": "issue.ap",
-   "status": "not_selected"
+   "status": "dropped",
+   "note": "사용자: 릴스 영어라 의미 없음(11/29)"
   }
  ],
  "skipped": [
