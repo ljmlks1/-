@@ -920,9 +920,10 @@
    "account": "issue.ap",
    "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "superseded",
    "run": "2026-11-25-1837",
-   "blog_id": "2026-11-25_F1"
+   "blog_id": "2026-11-25_F1",
+   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC032 전환"
   },
   {
    "id": "LC027",
@@ -979,9 +980,10 @@
    "account": "issue.ap",
    "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "superseded",
    "run": "2026-11-26-1837",
-   "blog_id": "2026-11-26_X1"
+   "blog_id": "2026-11-26_X1",
+   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC033 전환"
   },
   {
    "id": "IC042",
@@ -1021,9 +1023,10 @@
    "account": "issue.ap",
    "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "superseded",
    "run": "2026-11-28-1037",
-   "blog_id": "2026-11-27_X2"
+   "blog_id": "2026-11-27_X2",
+   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC034 전환"
   },
   {
    "id": "LC031",
@@ -1041,9 +1044,46 @@
    "account": "issue.ap",
    "title": "인터넷우체국도 털렸다 하루치만 11만 명",
    "slides": 8,
-   "status": "delivered_for_manual_upload",
+   "status": "superseded",
    "run": "2026-11-28-1837",
-   "blog_id": "2026-11-28_X2"
+   "blog_id": "2026-11-28_X2",
+   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC035 전환"
+  },
+  {
+   "id": "LC032",
+   "account": "legendhumormeme",
+   "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
+   "slides": 8,
+   "status": "confirmed",
+   "blog_id": "2026-11-25_F1",
+   "note": "IC040 유머밈 버전"
+  },
+  {
+   "id": "LC033",
+   "account": "legendhumormeme",
+   "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
+   "slides": 8,
+   "status": "confirmed",
+   "blog_id": "2026-11-26_X1",
+   "note": "IC041 유머밈 버전"
+  },
+  {
+   "id": "LC034",
+   "account": "legendhumormeme",
+   "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
+   "slides": 8,
+   "status": "confirmed",
+   "blog_id": "2026-11-27_X2",
+   "note": "IC044 유머밈 버전"
+  },
+  {
+   "id": "LC035",
+   "account": "legendhumormeme",
+   "title": "인터넷우체국도 털렸다 하루치만 11만 명",
+   "slides": 8,
+   "status": "confirmed",
+   "blog_id": "2026-11-28_X2",
+   "note": "IC045 유머밈 버전"
   }
  ],
  "pending_blogs": [
