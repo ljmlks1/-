@@ -1044,10 +1044,10 @@
       "account": "issue.ap",
       "title": "인터넷우체국도 털렸다 하루치만 11만 명",
       "slides": 8,
-      "status": "draft_ready",
+      "status": "superseded",
       "run": "2026-11-28-1837",
       "blog_id": "2026-11-28_X2",
-      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC035 전환 / 사용자 \"우체국도 올리자\"(11/29) → 이슈압축 초안 생성, 최종 OK 대기",
+      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC035 전환 / 사용자 \"우체국도 올리자\"(11/29) → 이슈압축 초안 생성, 최종 OK 대기 / 사용자 \"왠만한건 유머밈에\" → LC035로 예약, IC045 초안 미발행",
       "vidiq_post_id": "889b6039-e9aa-4db8-853c-81118f9d5965",
       "revision": "f52d77fc",
       "planned_at": "2026-11-29T12:00+09:00"
@@ -1084,17 +1084,21 @@
       "account": "legendhumormeme",
       "title": "인터넷우체국도 털렸다 하루치만 11만 명",
       "slides": 8,
-      "status": "confirmed",
+      "status": "scheduled",
       "blog_id": "2026-11-28_X2",
-      "note": "IC045 유머밈 버전"
+      "note": "IC045 유머밈 버전",
+      "publish_at": "2026-11-29T15:00+09:00",
+      "vidiq_post_id": "6a0665b5-e849-482b-9933-560b23049f2b"
     },
     {
       "id": "LC036",
       "account": "legendhumormeme",
       "title": "19년 만에 디워 역주행 잘되면 2천만 원 준다",
       "slides": 8,
-      "status": "delivered_for_review",
-      "note": "사용자 요청 MSN 기사 주제"
+      "status": "scheduled",
+      "note": "사용자 요청 MSN 기사 주제",
+      "publish_at": "2026-11-29T12:00+09:00",
+      "vidiq_post_id": "5d561857-7f5b-4dca-b218-fe5a8105f1f9"
     }
   ],
   "pending_blogs": [
