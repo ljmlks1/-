@@ -1,1138 +1,1141 @@
 {
- "updated_at": "2026-11-25T18:37+09:00",
- "note": "공용 대기열. 상태: draft|review|approved|in_progress|published|hold. vidIQ social_post_list가 게시 사실의 기준.",
- "items": [
-  {
-   "id": "L003",
-   "account": "legendhumormeme",
-   "title": "김해준 딸 이름",
-   "version": "ece6b2a125f6",
-   "status": "published",
-   "published_at": "2026-11-14T12:44:59+09:00",
-   "url": "https://www.instagram.com/p/DftRS0GDTne/",
-   "music": false,
-   "by": "codex"
-  },
-  {
-   "id": "L001",
-   "account": "legendhumormeme",
-   "title": "박진영",
-   "version": "b6c8303a04bf",
-   "status": "hold",
-   "hold_reason": "원영상 직접확인 미완료 / 방송 사진 재사용조건 확인 필요 (Codex 기록 기준). 이미지·본문 파일은 Codex 쪽 /workspace에만 있음",
-   "by": "codex"
-  },
-  {
-   "id": "L002",
-   "account": "legendhumormeme",
-   "title": "오은영",
-   "version": "4ed8ece2ce09",
-   "status": "hold",
-   "hold_reason": "L001과 동일",
-   "by": "codex"
-  },
-  {
-   "id": "I-OLO",
-   "account": "issue.ap",
-   "title": "올로: 실험 참가자 5명만 본 색",
-   "status": "scheduled",
-   "by": "claude",
-   "vidiq_postId": "00db8fa9-4dca-462e-8720-8367eee4f7ea",
-   "revision": "515b731c",
-   "planned": "2026-11-14T20:00:00+09:00",
-   "evidence": "ops/evidence/I-OLO.md",
-   "music": false,
-   "note": null,
-   "publicationId": "df956141-8403-4809-8129-539cdad29844",
-   "scheduled_for": "2026-11-15T09:00:00+09:00",
-   "size": "1080x1350"
-  },
-  {
-   "id": "I-CHIPLEAK",
-   "account": "issue.ap",
-   "title": "반도체 기술유출 전 삼성 부장 형량",
-   "status": "scheduled",
-   "by": "claude",
-   "vidiq_postId": "7ec177d4-bf09-48c4-a524-3182202357e5",
-   "revision": "686500cc",
-   "planned": "2026-11-15T08:00:00+09:00",
-   "evidence": "ops/evidence/I-CHIPLEAK.md",
-   "music": false,
-   "note": "확정 사실은 뉴시스 단일 출처 → 귀속 표기",
-   "scheduled_for": "2026-11-14T20:32:00+09:00",
-   "size": "1080x1350",
-   "approved_by_user": "2026-11-14",
-   "failure": null,
-   "publicationId": "6a3673e4-6e18-4bb3-9db5-7a0bf4181489"
-  },
-  {
-   "id": "L-ATTACH",
-   "account": "legendhumormeme",
-   "title": "읽씹 3시간 애착유형별 반응",
-   "status": "published",
-   "by": "claude",
-   "vidiq_postId": "148aeb59-1b2e-4901-a9dd-486a0c691c1f",
-   "revision": "efde1c3e",
-   "planned": "2026-11-14T21:00:00+09:00",
-   "evidence": "ops/evidence/L-ATTACH.md",
-   "music": false,
-   "scheduled_for": "2026-11-14T19:45:00+09:00",
-   "size": "1080x1350",
-   "approved_by_user": "2026-11-14",
-   "url": "https://www.instagram.com/p/DfuBa-nlrOO/",
-   "published_at": "2026-11-14T19:45:00+09:00"
-  },
-  {
-   "id": "LC001",
-   "account": "legendhumormeme",
-   "platformAccountId": "29028458450154197",
-   "title": "시청률 17.7% 그 드라마 장나라 새 파트너는 김혜윤",
-   "version": "33d27642ea1a",
-   "slides": 6,
-   "status": "published",
-   "by": "claude",
-   "created_kst": "2026-11-18T09:30",
-   "proposed_slot": "2026-11-18T12:37:00+09:00",
-   "music": false,
-   "evidence": "ops/evidence/LC001.md",
-   "prev_versions": [
-    "526dcc9eeb0c",
-    "7a41e65f6ffc",
-    "cf93d3001ee7"
-   ],
-   "rights_hold": "표지 포스터·5장 스틸(SBS), 2장 썸네일(TEO) 재사용 허락 미확인",
-   "approved_by_user": "2026-11-18 v4 33d27642ea1a",
-   "vidiq_postId": "ebc5a979-bb7c-4928-bafc-d15660b9b6bd",
-   "publicationId": "51d4e219-df89-4673-9ddf-b24b5b6e0980",
-   "url": "https://www.instagram.com/p/Df3P_VkiTON/",
-   "published_at": "2026-11-18T09:47+09:00"
-  },
-  {
-   "id": "IC001",
-   "account": "issue.ap",
-   "title": "단추로 찍고 AI가 풀고 이어폰으로 받았다 세무사 시험 수석",
-   "version": "cabc994c1eb5",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "by": "claude",
-   "created_kst": "2026-11-18T12:20",
-   "delivery": "manual_upload (vidIQ issue.ap 토큰 만료)",
-   "music": {
-    "pick": "Hans Zimmer - Time",
-    "alt": "Ludwig Göransson - Can You Hear The Music",
-    "applied": false
-   },
-   "evidence": "ops/evidence/IC001.md"
-  },
-  {
-   "id": "IC002",
-   "account": "issue.ap",
-   "title": "내일 오후 1시 10분 비행기 이착륙이 멈추는 이유",
-   "version": "d2107f01765c",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "by": "claude",
-   "created_kst": "2026-11-18T18:55",
-   "music": {
-    "pick": "DAY6 - 한 페이지가 될 수 있게",
-    "alt": "볼빨간사춘기 - 여행",
-    "applied": false
-   },
-   "evidence": "ops/evidence/IC002.md"
-  },
-  {
-   "id": "LC002-held",
-   "account": "legendhumormeme",
-   "title": "김강우 처가 사위 라인업(옥문아)",
-   "status": "held",
-   "reason": "원방송 클립·독립 출처 미확보(마이데일리 단일+재가공 영상), CC 인물사진 없음(위키미디어 429)"
-  },
-  {
-   "id": "IC003",
-   "account": "issue.ap",
-   "title": "운전대 없는 테슬라 사이버캡 판매 시작 과연 내 차가 될까?",
-   "version": "c611220b050c",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "by": "claude",
-   "requested_by_user": true,
-   "created_kst": "2026-11-18T19:45",
-   "music": {
-    "pick": "Daft Punk - Robot Rock",
-    "alt": "Kraftwerk - Autobahn",
-    "applied": false
-   },
-   "evidence": "ops/evidence/IC003.md"
-  },
-  {
-   "id": "IC004",
-   "account": "issue.ap",
-   "title": "운전대 없는 사이버캡 얼마고 언제 나오고 한국엔 언제? (10장 총정리)",
-   "version": "810f16639b4c",
-   "slides": 10,
-   "status": "delivered_for_manual_upload",
-   "by": "claude",
-   "requested_by_user": true,
-   "note": "IC003과 같은 소재 확장판 — 둘 중 하나만 게시 권장",
-   "created_kst": "2026-11-18T20:30",
-   "music": {
-    "pick": "Daft Punk - Robot Rock",
-    "alt": "Kraftwerk - Autobahn",
-    "applied": false
-   },
-   "evidence": "ops/evidence/IC004.md"
-  },
-  {
-   "id": "IC005",
-   "account": "issue.ap",
-   "title": "1억4500만원 사이버트럭 내년 여름 생산 종료 지금 사도 될까?",
-   "version": "cad259aaf0fd",
-   "slides": 8,
-   "status": "published",
-   "by": "claude",
-   "requested_by_user": true,
-   "created_kst": "2026-11-18T21:30",
-   "music": {
-    "pick": "AC/DC - Thunderstruck",
-    "alt": "Imagine Dragons - Thunder",
-    "applied": false
-   },
-   "evidence": "ops/evidence/IC005.md",
-   "prev_versions": [
-    "d9cc38e39538"
-   ],
-   "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)",
-   "vidiq_postId": "3123d05a-fd81-4d55-8c99-dde8443cec61",
-   "scheduledFor": "2026-11-19T08:00+09:00",
-   "failure": "Instagram could not process the media (ERROR), 2 attempts, 2026-11-19 08:00 KST",
-   "url": "https://www.instagram.com/p/Df5ovTZCfVf/"
-  },
-  {
-   "id": "IC006",
-   "account": "issue.ap",
-   "title": "GTA6 사전예약 2조원",
-   "slides": 10,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-18",
-   "files": "ops/items/IC006",
-   "zip": "downloads/이슈압축_GTA6.zip"
-  },
-  {
-   "id": "IC007",
-   "account": "issue.ap",
-   "title": "네안데르탈인 DNA 조현병",
-   "slides": 10,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC007",
-   "zip": "downloads/이슈압축_네안데르탈인.zip"
-  },
-  {
-   "id": "LC003",
-   "account": "legendhumormeme",
-   "title": "배종옥 밴에 꿀 + 송혜교",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/LC003",
-   "zip": "downloads/유머밈_밴에꿀.zip",
-   "by": "claude"
-  },
-  {
-   "id": "IC008",
-   "account": "issue.ap",
-   "title": "술 종류별 심장병 사망 위험",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC008",
-   "zip": "downloads/이슈압축_와인.zip",
-   "by": "claude"
-  },
-  {
-   "id": "LC004",
-   "account": "legendhumormeme",
-   "title": "와인 심장병 위험 (IC008 유머밈 버전)",
-   "slides": 6,
-   "status": "published",
-   "vidiq_postId": "18f47a0e-2f40-4516-9035-8381eeb12ed2",
-   "revision": "1e59d3f3",
-   "date": "2026-11-19",
-   "files": "ops/items/LC004",
-   "zip": "downloads/유머밈_와인.zip",
-   "by": "claude",
-   "url": "https://www.instagram.com/p/Df6QONNjVX3/",
-   "published_at": "2026-11-19T13:50+09:00"
-  },
-  {
-   "id": "IC009",
-   "account": "issue.ap",
-   "title": "주담대 금리 14년 만에 최고",
-   "slides": 8,
-   "status": "published",
-   "date": "2026-11-19",
-   "files": "ops/items/IC009",
-   "zip": "downloads/이슈압축_주담대.zip",
-   "blog_id": "2026-11-19_1030",
-   "source": "blog",
-   "by": "claude",
-   "vidiq_post_id": "f49ecc92-48fc-4bc5-aaf7-c444f408b5e4",
-   "failure": "Instagram could not process the media (ERROR), attempts 2",
-   "url": "https://www.instagram.com/p/Df991rsFvZX/",
-   "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)"
-  },
-  {
-   "id": "IC010",
-   "account": "issue.ap",
-   "title": "앤트로픽 상장 공모가 83달러",
-   "slides": 8,
-   "status": "updated_post_ipo_delivered",
-   "date": "2026-11-19",
-   "files": "ops/items/IC010",
-   "zip": "downloads/이슈압축_앤트로픽.zip",
-   "blog_id": "2026-11-19_1900",
-   "source": "blog",
-   "by": "claude"
-  },
-  {
-   "id": "IC011",
-   "account": "issue.ap",
-   "title": "수능 재난문자 폰 22대",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC011",
-   "zip": "downloads/이슈압축_수능재난문자.zip",
-   "blog_id": "2026-11-19_F1",
-   "source": "blog",
-   "by": "claude"
-  },
-  {
-   "id": "IC007-blog-link",
-   "note": "IC007 네안데르탈인 = blog 2026-11-18_X3, IC006 GTA6 ≈ blog 2026-11-17_F1",
-   "blog_id": [
-    "2026-11-18_X3",
-    "2026-11-17_F1"
-   ],
-   "status": "reference"
-  },
-  {
-   "id": "IC012",
-   "account": "issue.ap",
-   "title": "리트 만점자 숨진 채 발견 (뉴스 요약, 추모)",
-   "slides": 5,
-   "status": "published",
-   "date": "2026-11-19",
-   "files": "ops/items/IC012",
-   "zip": "downloads/이슈압축_리트만점자.zip",
-   "by": "claude",
-   "vidiq_postId": "4bab2817-507e-4b5f-a69a-d8d94ac26531",
-   "failure": "Instagram could not process the media (ERROR) + rate limit, 2 attempts — issue.ap 계정 반복 증상",
-   "url": "https://www.instagram.com/p/Df62WdLoDLF/",
-   "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)"
-  },
-  {
-   "id": "IC013",
-   "account": "issue.ap",
-   "title": "엔진엑스 취약점 AI 90분",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC013",
-   "zip": "downloads/이슈압축_엔진엑스.zip",
-   "by": "claude",
-   "blog_id": "2026-11-19_X1",
-   "source": "blog"
-  },
-  {
-   "id": "IC014",
-   "account": "issue.ap",
-   "title": "우주 핵폭발 위성 98%",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC014",
-   "zip": "downloads/이슈압축_우주핵폭발.zip",
-   "by": "claude",
-   "blog_id": "2026-11-19_X2",
-   "source": "blog"
-  },
-  {
-   "id": "IC015",
-   "account": "issue.ap",
-   "title": "탈모 전자빗 98%",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/IC015",
-   "zip": "downloads/이슈압축_전자빗.zip",
-   "by": "claude",
-   "blog_id": "2026-11-19_X3",
-   "source": "blog"
-  },
-  {
-   "id": "LC005",
-   "account": "legendhumormeme",
-   "title": "김연자 컬투쇼 재난문자",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-19",
-   "files": "ops/items/LC005",
-   "zip": "downloads/유머밈_김연자.zip",
-   "by": "claude"
-  },
-  {
-   "id": "RUN-2026-11-19-1837-issue-pick",
-   "status": "skipped",
-   "note": "블로그 이슈 캐러셀 3건이 같은 회차에 있어 네이버 이슈 별도 제작 생략 (리트 만점자 관련은 IC012로 이미 전달)"
-  },
-  {
-   "id": "IC016",
-   "account": "issue.ap",
-   "title": "실손보험 반값 할인",
-   "slides": 8,
-   "status": "published",
-   "date": "2026-11-20",
-   "files": "ops/items/IC016",
-   "zip": "downloads/이슈압축_실손보험.zip",
-   "by": "claude",
-   "blog_id": "2026-11-20_1030",
-   "source": "blog",
-   "scheduled_for": "2026-11-21T02:00+09:00",
-   "vidiq_post_id": "6fee3a2b-5fff-442e-a8b3-f46aa055d743",
-   "note": "수정본 게시. vidIQ는 failed 표시, owner insights로 실제 게시 확인(2026-11-20T17:02:03Z)",
-   "url": "https://www.instagram.com/p/Df-JSlvicZH/"
-  },
-  {
-   "id": "IC017",
-   "account": "issue.ap",
-   "title": "재초환 1인당 2억2천",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-20",
-   "files": "ops/items/IC017",
-   "zip": "downloads/이슈압축_재초환.zip",
-   "by": "claude",
-   "blog_id": "2026-11-20_1900",
-   "source": "blog"
-  },
-  {
-   "id": "IC018",
-   "account": "issue.ap",
-   "title": "AI 수능 8분 만점",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-20",
-   "files": "ops/items/IC018",
-   "zip": "downloads/이슈압축_AI수능.zip",
-   "by": "claude",
-   "blog_id": "2026-11-20_F1",
-   "source": "blog"
-  },
-  {
-   "id": "LC006",
-   "account": "legendhumormeme",
-   "title": "도경완 요리학원 엄마 반응",
-   "slides": 6,
-   "status": "published",
-   "date": "2026-11-20",
-   "files": "ops/items/LC006",
-   "zip": "downloads/유머밈_도경완.zip",
-   "by": "claude",
-   "scheduled_for": "2026-11-20T15:00+09:00",
-   "vidiq_post_id": "ad1e4b43-e4bc-4078-8cd5-c2d3a130cfc5",
-   "url": "https://www.instagram.com/p/Df89mFPkeli/"
-  },
-  {
-   "id": "RUN-2026-11-20-1037-issue-pick",
-   "status": "skipped",
-   "note": "블로그 이슈 캐러셀 3건으로 대체"
-  },
-  {
-   "id": "LC007",
-   "account": "legendhumormeme",
-   "title": "GTA6 사전예약 2조원 (IC006 유머밈 버전)",
-   "slides": 10,
-   "status": "published",
-   "url": "https://www.instagram.com/p/Df8qbdxjc3u/",
-   "vidiq_postId": "29732612-6e18-4492-a20d-655ae6e59f09",
-   "date": "2026-11-20",
-   "files": "ops/items/LC007",
-   "by": "claude"
-  },
-  {
-   "id": "LC008",
-   "account": "legendhumormeme",
-   "title": "탈모 전자빗 98% (IC015 유머밈 버전)",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "date": "2026-11-20",
-   "files": "ops/items/LC008",
-   "zip": "downloads/유머밈_전자빗.zip",
-   "by": "claude"
-  },
-  {
-   "id": "LC009",
-   "account": "legendhumormeme",
-   "title": "독박투어 450만원 독박 아내들 답장",
-   "slides": 7,
-   "status": "published",
-   "date": "2026-11-20",
-   "files": "ops/items/LC009",
-   "zip": "downloads/유머밈_독박아내.zip",
-   "by": "claude",
-   "vidiq_post_id": "9c56d769-f367-4515-b6f5-588369a08cd6",
-   "url": "https://www.instagram.com/p/Df8180fFtlh/"
-  },
-  {
-   "id": "IC019",
-   "account": "issue.ap",
-   "title": "슈퍼문 24일, 진짜 큰 달은 크리스마스이브",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837",
-   "blog_id": "2026-11-20_F2"
-  },
-  {
-   "id": "IC020",
-   "account": "issue.ap",
-   "title": "폰 잠갔더니 1년에 2주 더 공부한 효과",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837",
-   "blog_id": "2026-11-20_X1"
-  },
-  {
-   "id": "IC021",
-   "account": "issue.ap",
-   "title": "김범수 2심도 무죄",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837",
-   "blog_id": "2026-11-20_X2"
-  },
-  {
-   "id": "IC022",
-   "account": "issue.ap",
-   "title": "운전대 없는 7인승 모델Y",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837",
-   "blog_id": "2026-11-20_X3"
-  },
-  {
-   "id": "IC023",
-   "account": "issue.ap",
-   "title": "수능 세계사 2번 오답률 92.6%",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837"
-  },
-  {
-   "id": "LC010",
-   "account": "legendhumormeme",
-   "title": "신동엽 이경영 vs 이효리 원본",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "created": "2026-11-20T19:00+09:00",
-   "run": "2026-11-20-1837"
-  },
-  {
-   "id": "LC011",
-   "account": "legendhumormeme",
-   "title": "앤트로픽 상장 직원 1인당 평균 640억 (IC010 유머밈 버전)",
-   "slides": 8,
-   "status": "published",
-   "url": "https://www.instagram.com/p/Df99Lr9FCbr/",
-   "vidiq_post_id": "3a07d56f-5daf-4c38-a925-8163657360c9"
-  },
-  {
-   "id": "IC024",
-   "account": "issue.ap",
-   "title": "뚱냥이도 맞는다? 위고비 계열 고양이 비만약",
-   "blog_id": "2026-11-20_F3",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "run": "2026-11-21-1037"
-  },
-  {
-   "id": "LC012",
-   "account": "legendhumormeme",
-   "title": "월세만 2억 김종국 회사에 이서진 동공지진",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-21-1037",
-   "note": "6장 갤럭시코퍼레이션 3분할 추가",
-   "url": "https://www.instagram.com/p/Df_lMuIEYkn/",
-   "vidiq_post_id": "44fa0383-403b-49f0-bf2f-12f62451e101"
-  },
-  {
-   "id": "RUN-2026-11-21-1037-issue-pick",
-   "status": "skipped",
-   "note": "댓글많은뉴스 상위: 정치(탄핵·김건희), 세운4구역(서울시-국가유산청 대립), 나스닥 폭락(앤트로픽 이해상충), 수능 관련(최근 3건) → 블로그 IC024로 이슈 슬롯 대체"
-  },
-  {
-   "id": "LC013",
-   "account": "legendhumormeme",
-   "title": "뚱냥이도 맞는다? 위고비 계열 고양이 비만약 (IC024 유머밈 버전)",
-   "slides": 8,
-   "status": "published",
-   "url": "https://www.instagram.com/p/Df_jqcOEUVi/",
-   "vidiq_post_id": "75cd9e5b-7278-46a5-b579-070c0ad14668"
-  },
-  {
-   "id": "IC025",
-   "account": "issue.ap",
-   "title": "손정의, SK하이닉스를 1,346조에 사려 했다?",
-   "blog_id": "2026-11-21_X1",
-   "slides": 8,
-   "status": "published",
-   "run": "2026-11-21-1837",
-   "vidiq_post_id": "5f669124-e49d-4fdc-9cd6-d9f134348e98",
-   "url": "https://www.instagram.com/p/DgAqYCwlNLG/",
-   "note": "vidIQ failed 표시, owner insights로 실제 게시 확인"
-  },
-  {
-   "id": "IC026",
-   "account": "issue.ap",
-   "title": "달 흙에서 감자가 자랐다, 영화 마션이 실화?",
-   "blog_id": "2026-11-21_X3",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-21-1837",
-   "note": "LC015(유머밈)로 교체 게시"
-  },
-  {
-   "id": "LC014",
-   "account": "legendhumormeme",
-   "title": "새 양푼 닦았더니 저렇게 검은 게 나온다고??",
-   "slides": 6,
-   "status": "published",
-   "run": "2026-11-21-1837",
-   "note": "사용자 요청 수정: 표지 기안84 제거, 3장 제목 전현무 제거, 4장 코쿤 제목 교체",
-   "url": "https://www.instagram.com/p/DgArIn1FlWe/",
-   "vidiq_post_id": "60cf13d5-5718-4787-bdae-fda0854cdce7"
-  },
-  {
-   "id": "BLOG-2026-11-21_F1",
-   "blog_id": "2026-11-21_F1",
-   "status": "pending_user_decision",
-   "note": "리만 가설 AI(클로드) 증명 주장 — 작성 AI(Claude) 이해상충, 사용자 확인 후 제작"
-  },
-  {
-   "id": "BLOG-2026-11-21_X2",
-   "blog_id": "2026-11-21_X2",
-   "status": "pending_user_decision",
-   "note": "엔비디아 폭락·앤트로픽 주가 — 이해상충, 사용자 확인 후 제작"
-  },
-  {
-   "id": "LC015",
-   "account": "legendhumormeme",
-   "title": "달 흙에서 감자가 자랐다 (IC026 유머밈 버전)",
-   "slides": 8,
-   "status": "published",
-   "vidiq_post_id": "2e6d64bb-5abb-4105-86c2-dcd1455345c5",
-   "url": "https://www.instagram.com/p/DgAqmGdCaSq/"
-  },
-  {
-   "id": "IC027",
-   "account": "issue.ap",
-   "title": "눈에 끼는 AI 렌즈, 번역·길안내까지? 언제 나오나",
-   "slides": 6,
-   "status": "superseded",
-   "note": "LC016(유머밈)로 게시"
-  },
-  {
-   "id": "LC016",
-   "account": "legendhumormeme",
-   "title": "눈에 끼는 AI 렌즈 (IC027 유머밈 버전)",
-   "slides": 6,
-   "status": "published",
-   "url": "https://www.instagram.com/p/DgBf8vdDbVO/",
-   "vidiq_post_id": "0c539402-dc18-4262-8dfa-1cfb649a4fb0"
-  },
-  {
-   "id": "IC028",
-   "account": "issue.ap",
-   "title": "장판 상했으니 83만원 뺄게요, 집주인 마음대로 못 한다",
-   "blog_id": "2026-11-22_1900",
-   "slides": 7,
-   "status": "delivered_for_manual_upload",
-   "run": "2026-11-22-1037"
-  },
-  {
-   "id": "IC029",
-   "account": "issue.ap",
-   "title": "40대 마이너스통장 연체 10달 만에 82% 폭증",
-   "blog_id": "2026-11-22_1030",
-   "slides": 8,
-   "status": "delivered_for_manual_upload",
-   "run": "2026-11-22-1037"
-  },
-  {
-   "id": "LC017",
-   "account": "legendhumormeme",
-   "title": "은퇴전 끝나고 딸에게 사랑아 이번엔 용돈 없다",
-   "slides": 6,
-   "status": "delivered_for_manual_upload",
-   "run": "2026-11-22-1037"
-  },
-  {
-   "id": "IC030",
-   "account": "issue.ap",
-   "title": "지금 지구 곁에 달이 하나 더 돌고 있다",
-   "slides": 6,
-   "status": "superseded",
-   "run": "2026-11-22-1837",
-   "blog_id": "2026-11-22_X1",
-   "note": "우주 소재 유머밈 이동 → LC019"
-  },
-  {
-   "id": "IC031",
-   "account": "issue.ap",
-   "title": "밟히고 눌리는 자리의 암 더 잘 퍼질 수 있다",
-   "slides": 5,
-   "status": "published",
-   "run": "2026-11-22-1837",
-   "blog_id": "2026-11-22_X2",
-   "vidiq_post_id": "c47f866a-54af-4b35-a044-e9f5c952f2dd",
-   "url": "https://www.instagram.com/p/DgDP8yPCW3s/"
-  },
-  {
-   "id": "IC032",
-   "account": "issue.ap",
-   "title": "8년간 100억km 돌아 드디어 수성 도착",
-   "slides": 7,
-   "status": "superseded",
-   "run": "2026-11-22-1837",
-   "blog_id": "2026-11-22_X3",
-   "note": "우주 소재 유머밈 이동 → LC020"
-  },
-  {
-   "id": "LC018",
-   "account": "legendhumormeme",
-   "title": "54세 션 관절이 20대로 나왔어 근데 라면은",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-22-1837",
-   "vidiq_post_id": "c99eb142-e02e-47a8-9e4a-dc116307e800",
-   "publish_at": "2026-11-23T07:35+09:00",
-   "url": "https://www.instagram.com/p/DgD5C10lhSQ/"
-  },
-  {
-   "id": "LC019",
-   "account": "legendhumormeme",
-   "title": "지금 지구 곁에 달이 하나 더 돌고 있다",
-   "slides": 6,
-   "status": "published",
-   "run": "2026-11-22-1837",
-   "blog_id": "2026-11-22_X1",
-   "vidiq_post_id": "281bcad4-935b-49b5-bb63-47b181b5653d",
-   "url": "https://www.instagram.com/p/DgDP9b6iW1b/"
-  },
-  {
-   "id": "LC020",
-   "account": "legendhumormeme",
-   "title": "8년간 100억km 돌아 드디어 수성 도착",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-22-1837",
-   "blog_id": "2026-11-22_X3",
-   "vidiq_post_id": "d1b441f9-6535-4f55-9cdf-dd4e83756792",
-   "publish_at": "2026-11-23T04:35+09:00",
-   "url": "https://www.instagram.com/p/DgDkcWklNGK/"
-  },
-  {
-   "id": "IC033",
-   "account": "issue.ap",
-   "title": "18년 만에 꺼낸 10조 증안펀드 개미가 지금 볼 것",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-23-1037",
-   "blog_id": "2026-11-23_1030",
-   "vidiq_post_id": "fdbad32e-a38b-4199-9aaa-b4cba023a0c0",
-   "publish_at": "2026-11-24T12:50+09:00",
-   "url": "https://www.instagram.com/p/DgHB4h_Fkh9/",
-   "post_url": "https://www.instagram.com/p/DgHB4h_Fkh9/"
-  },
-  {
-   "id": "IC034",
-   "account": "issue.ap",
-   "title": "한전에서 또 털렸다 152만 명 카드번호까지",
-   "slides": 6,
-   "status": "published",
-   "run": "2026-11-23-1037",
-   "blog_id": "2026-11-23_1900",
-   "vidiq_post_id": "ef6a3db2-d977-46d0-8463-c8596fe939ed",
-   "publish_at": "2026-11-24T15:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgHWefglijc/"
-  },
-  {
-   "id": "LC021",
-   "account": "legendhumormeme",
-   "title": "비 두 딸 아빠 이거 캐비아 아닌데",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-23-1037",
-   "vidiq_post_id": "f397b842-3be2-4c17-acea-f083afce1eee",
-   "publish_at": "2026-11-24T12:50+09:00",
-   "url": "https://www.instagram.com/p/DgHB4FmANW0/"
-  },
-  {
-   "id": "LC022",
-   "account": "legendhumormeme",
-   "title": "해왕성 너머에 지구급 행성이 숨어 있다",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-23-1837",
-   "blog_id": "2026-11-23_X3",
-   "url": "https://www.instagram.com/p/DgGtGCbFrbX/"
-  },
-  {
-   "id": "IC035",
-   "account": "issue.ap",
-   "title": "최태원 9440억 다 주겠다 11년 다툼 끝나나",
-   "slides": 6,
-   "status": "published",
-   "run": "2026-11-23-1837",
-   "vidiq_post_id": "a06ef095-cc17-4e66-a5df-de5bd7423d57",
-   "url": "https://www.instagram.com/p/DgGtlkPDcu1/",
-   "post_url": "https://www.instagram.com/p/DgGtlkPDcu1/"
-  },
-  {
-   "id": "BLOG-2026-11-23_X1",
-   "account": "issue.ap",
-   "title": "오픈AI 개발 한계선 제안",
-   "status": "superseded",
-   "run": "2026-11-23-1837",
-   "blog_id": "2026-11-23_X1",
-   "note": "AI 업계(앤트로픽 포함) 직접 관련 - 이해상충 고지 후 사용자 결정 대기 → 사용자 \"유머로\" 지시, LC023/LC024로 제작"
-  },
-  {
-   "id": "BLOG-2026-11-23_X2",
-   "account": "issue.ap",
-   "title": "머스크 AI 현금 부족 경고",
-   "status": "superseded",
-   "run": "2026-11-23-1837",
-   "blog_id": "2026-11-23_X2",
-   "note": "앤트로픽 언급 - 이해상충 고지 후 사용자 결정 대기 → 사용자 \"유머로\" 지시, LC023/LC024로 제작"
-  },
-  {
-   "id": "LC023",
-   "account": "legendhumormeme",
-   "title": "AI 만드는 회사가 이제 같이 멈추자",
-   "slides": 6,
-   "status": "published",
-   "run": "2026-11-24-1037",
-   "blog_id": "2026-11-23_X1",
-   "vidiq_post_id": "39e5a1eb-3fc3-4785-a007-09901712a39c",
-   "publish_at": "2026-11-24T21:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgH_rg8FiGq/"
-  },
-  {
-   "id": "LC024",
-   "account": "legendhumormeme",
-   "title": "머스크 내년 AI 회사들 현금 부족 엄청날 것",
-   "slides": 5,
-   "status": "published",
-   "run": "2026-11-24-1037",
-   "blog_id": "2026-11-23_X2",
-   "vidiq_post_id": "4f69898d-4f7b-435a-bf43-4a950e58f9b4",
-   "publish_at": "2026-11-25T08:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgJLM3ODaMs/"
-  },
-  {
-   "id": "LC025",
-   "account": "legendhumormeme",
-   "title": "물러난 지 11일 만에 젠슨 황 돌아왔다",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-24-manual",
-   "blog_id": "2026-11-24_X1",
-   "vidiq_post_id": "c825199b-f605-4d07-ac2f-f7f09af10ab4",
-   "publish_at": "2026-11-24T15:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgHWesKlnhA/"
-  },
-  {
-   "id": "LC026",
-   "account": "legendhumormeme",
-   "title": "유조선 LNG선 최대 50척 해킹당했다",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-24-manual",
-   "blog_id": "2026-11-24_X3",
-   "vidiq_post_id": "0a0cfa8b-1881-410c-a6dc-a7418aba893b",
-   "publish_at": "2026-11-24T18:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgHrE_GFjKb/"
-  },
-  {
-   "id": "IC036",
-   "account": "issue.ap",
-   "title": "심장마비 뇌졸중 30년 전부터 신호 온다",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-24-1837",
-   "blog_id": "2026-11-24_X2",
-   "vidiq_post_id": "2d64fed1-ff1b-48b4-9afa-4f945a5f6240",
-   "publish_at": "2026-11-25T07:50+09:00",
-   "post_url": "https://www.instagram.com/p/DgJEVMsFERf/"
-  },
-  {
-   "id": "IC037",
-   "account": "issue.ap",
-   "title": "17억 로또에 5만 명 몰렸다? 잠실 줍줍, 당첨돼도 못 사는 이유",
-   "slides": 7,
-   "status": "published",
-   "run": "2026-11-25-1037",
-   "blog_id": "2026-11-25_1030",
-   "vidiq_post_id": "4d15b081-8eb8-4ccd-aad4-ba2a8488f3d4",
-   "publish_at": "2026-11-25T19:15+09:00",
-   "post_url": "https://www.instagram.com/p/DgKRJD9kdzH/"
-  },
-  {
-   "id": "IC038",
-   "account": "issue.ap",
-   "title": "연말정산 또 토해낼 뻔? 12월 31일 전 꼭 할 것",
-   "slides": 8,
-   "status": "scheduled",
-   "run": "2026-11-25-1037",
-   "blog_id": "2026-11-25_1900",
-   "vidiq_post_id": "96adf658-3c28-490a-95bc-a9512e8df929",
-   "publish_at": "2026-11-25T21:10+09:00"
-  },
-  {
-   "id": "IC039",
-   "account": "issue.ap",
-   "title": "24시간 전 세계 먹통 MS '코드 레드' 선포한 이유",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-25-1837",
-   "blog_id": "2026-11-25_X2",
-   "note": "사용자 지시로 유머밈 LC028로 변환"
-  },
-  {
-   "id": "IC040",
-   "account": "issue.ap",
-   "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-25-1837",
-   "blog_id": "2026-11-25_F1",
-   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC032 전환"
-  },
-  {
-   "id": "LC027",
-   "account": "legendhumormeme",
-   "title": "우주 탄생 6억 년 만에 태양 3억6천만 배 블랙홀?",
-   "slides": 8,
-   "status": "scheduled",
-   "run": "2026-11-25-1837",
-   "blog_id": "2026-11-25_X3",
-   "vidiq_post_id": "fc09b387-8828-48c1-99e4-ea629dc6c3ac",
-   "publish_at": "2026-11-25T21:50+09:00"
-  },
-  {
-   "id": "BLOG-2026-11-25_X1",
-   "account": "issue.ap",
-   "title": "젠슨 황 복귀·엔비디아 31% 폭등",
-   "status": "superseded",
-   "run": "2026-11-25-1837",
-   "blog_id": "2026-11-25_X1",
-   "note": "LC025(젠슨 황 복귀)와 같은 주제라 제작 안 함"
-  },
-  {
-   "id": "LC028",
-   "account": "legendhumormeme",
-   "title": "아웃룩·팀즈 24시간 먹통 MS가 '코드 레드' 걸었다",
-   "slides": 8,
-   "status": "scheduled",
-   "blog_id": "2026-11-25_X2",
-   "note": "IC039 유머밈 버전",
-   "vidiq_post_id": "3e8e696c-7ea0-4ed7-83f6-19488143b72c",
-   "publish_at": "2026-11-26T10:50+09:00"
-  },
-  {
-   "id": "LC029",
-   "account": "legendhumormeme",
-   "title": "'트로트 안 좋아해'던 엄마 임영웅한테 녹았다",
-   "slides": 8,
-   "status": "scheduled",
-   "run": "2026-11-26-1037",
-   "vidiq_post_id": "516a2ab9-8194-45da-b5be-2cf032b2c16d",
-   "publish_at": "2026-11-26T13:50+09:00"
-  },
-  {
-   "id": "BLOG-2026-11-25_F2",
-   "account": "issue.ap",
-   "title": "크리스마스이브 슈퍼문",
-   "status": "superseded",
-   "run": "2026-11-26-1037",
-   "blog_id": "2026-11-25_F2",
-   "note": "IC019(슈퍼문 24일, 진짜 큰 달은 크리스마스이브)와 같은 주제"
-  },
-  {
-   "id": "IC041",
-   "account": "issue.ap",
-   "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-26-1837",
-   "blog_id": "2026-11-26_X1",
-   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC033 전환"
-  },
-  {
-   "id": "IC042",
-   "account": "issue.ap",
-   "title": "종부세 고지서 73만 명 1주택자 42% 껑충",
-   "slides": 8,
-   "status": "published",
-   "run": "2026-11-27-1037",
-   "blog_id": "2026-11-27_1030",
-   "post_url": "https://www.instagram.com/p/DgPze52IPRj/",
-   "vidiq_post_id": "cb7c7c77-1fc0-4dbe-ba63-0b67ad6cc1b7"
-  },
-  {
-   "id": "LC030",
-   "account": "legendhumormeme",
-   "title": "머스크도 퇴짜? 뭘 더 해줄 건데",
-   "slides": 8,
-   "status": "scheduled",
-   "run": "2026-11-27-1037",
-   "blog_id": "2026-11-26_F2",
-   "vidiq_post_id": "e7e8e7ad-a480-41e5-83df-3df57c05089f",
-   "publish_at": "2026-11-29T09:00+09:00"
-  },
-  {
-   "id": "IC043",
-   "account": "issue.ap",
-   "title": "기준금리 또 올랐다 대출 4억이면 연 100만원 더",
-   "slides": 8,
-   "status": "scheduled",
-   "run": "2026-11-27-1837",
-   "blog_id": "2026-11-27_1900",
-   "publish_at": "2026-11-28T09:00+09:00",
-   "vidiq_post_id": "b4d1ff17-093f-4dd2-a753-c14beef461fc"
-  },
-  {
-   "id": "IC044",
-   "account": "issue.ap",
-   "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-28-1037",
-   "blog_id": "2026-11-27_X2",
-   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC034 전환"
-  },
-  {
-   "id": "LC031",
-   "account": "legendhumormeme",
-   "title": "374원 받던 통장에 4,601원이 꽂혔다",
-   "slides": 8,
-   "status": "published_pending_check",
-   "run": "2026-11-28-1037",
-   "blog_id": "2026-11-27_F1",
-   "vidiq_post_id": "5794524e-68e4-4e87-9ad3-674c72545573",
-   "publish_at": "2026-11-29T00:07+09:00"
-  },
-  {
-   "id": "IC045",
-   "account": "issue.ap",
-   "title": "인터넷우체국도 털렸다 하루치만 11만 명",
-   "slides": 8,
-   "status": "superseded",
-   "run": "2026-11-28-1837",
-   "blog_id": "2026-11-28_X2",
-   "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC035 전환"
-  },
-  {
-   "id": "LC032",
-   "account": "legendhumormeme",
-   "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
-   "slides": 8,
-   "status": "confirmed",
-   "blog_id": "2026-11-25_F1",
-   "note": "IC040 유머밈 버전"
-  },
-  {
-   "id": "LC033",
-   "account": "legendhumormeme",
-   "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
-   "slides": 8,
-   "status": "confirmed",
-   "blog_id": "2026-11-26_X1",
-   "note": "IC041 유머밈 버전"
-  },
-  {
-   "id": "LC034",
-   "account": "legendhumormeme",
-   "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
-   "slides": 8,
-   "status": "confirmed",
-   "blog_id": "2026-11-27_X2",
-   "note": "IC044 유머밈 버전"
-  },
-  {
-   "id": "LC035",
-   "account": "legendhumormeme",
-   "title": "인터넷우체국도 털렸다 하루치만 11만 명",
-   "slides": 8,
-   "status": "confirmed",
-   "blog_id": "2026-11-28_X2",
-   "note": "IC045 유머밈 버전"
-  },
-  {
-   "id": "LC036",
-   "account": "legendhumormeme",
-   "title": "19년 만에 디워 역주행 잘되면 2천만 원 준다",
-   "slides": 8,
-   "status": "delivered_for_review",
-   "note": "사용자 요청 MSN 기사 주제"
-  }
- ],
- "pending_blogs": [
-  {
-   "blog_id": "2026-11-26_F1",
-   "plan": "LC030 비 강남빌딩(유머밈)",
-   "reason": "사진 소스(Openverse) 429 제한"
-  },
-  {
-   "blog_id": "2026-11-26_X2",
-   "plan": "IC042 뉴럴링크",
-   "reason": "사진 소스 429"
-  },
-  {
-   "blog_id": "2026-11-26_X3",
-   "plan": "IC043 5G SA",
-   "reason": "사진 소스 429"
-  },
-  {
-   "blog_id": "2026-11-27_F2",
-   "reason": "이번 회차 분량"
-  },
-  {
-   "blog_id": "2026-11-27_X1",
-   "reason": "이번 회차 분량"
-  },
-  {
-   "blog_id": "2026-11-27_X3",
-   "reason": "이번 회차 분량"
-  },
-  {
-   "blog_id": "2026-11-28_F1",
-   "reason": "이번 회차 분량"
-  },
-  {
-   "blog_id": "2026-11-28_X1",
-   "reason": "이번 회차 분량"
-  },
-  {
-   "blog_id": "2026-11-28_X3",
-   "reason": "이번 회차 분량"
-  }
- ]
+  "updated_at": "2026-11-25T18:37+09:00",
+  "note": "공용 대기열. 상태: draft|review|approved|in_progress|published|hold. vidIQ social_post_list가 게시 사실의 기준.",
+  "items": [
+    {
+      "id": "L003",
+      "account": "legendhumormeme",
+      "title": "김해준 딸 이름",
+      "version": "ece6b2a125f6",
+      "status": "published",
+      "published_at": "2026-11-14T12:44:59+09:00",
+      "url": "https://www.instagram.com/p/DftRS0GDTne/",
+      "music": false,
+      "by": "codex"
+    },
+    {
+      "id": "L001",
+      "account": "legendhumormeme",
+      "title": "박진영",
+      "version": "b6c8303a04bf",
+      "status": "hold",
+      "hold_reason": "원영상 직접확인 미완료 / 방송 사진 재사용조건 확인 필요 (Codex 기록 기준). 이미지·본문 파일은 Codex 쪽 /workspace에만 있음",
+      "by": "codex"
+    },
+    {
+      "id": "L002",
+      "account": "legendhumormeme",
+      "title": "오은영",
+      "version": "4ed8ece2ce09",
+      "status": "hold",
+      "hold_reason": "L001과 동일",
+      "by": "codex"
+    },
+    {
+      "id": "I-OLO",
+      "account": "issue.ap",
+      "title": "올로: 실험 참가자 5명만 본 색",
+      "status": "scheduled",
+      "by": "claude",
+      "vidiq_postId": "00db8fa9-4dca-462e-8720-8367eee4f7ea",
+      "revision": "515b731c",
+      "planned": "2026-11-14T20:00:00+09:00",
+      "evidence": "ops/evidence/I-OLO.md",
+      "music": false,
+      "note": null,
+      "publicationId": "df956141-8403-4809-8129-539cdad29844",
+      "scheduled_for": "2026-11-15T09:00:00+09:00",
+      "size": "1080x1350"
+    },
+    {
+      "id": "I-CHIPLEAK",
+      "account": "issue.ap",
+      "title": "반도체 기술유출 전 삼성 부장 형량",
+      "status": "scheduled",
+      "by": "claude",
+      "vidiq_postId": "7ec177d4-bf09-48c4-a524-3182202357e5",
+      "revision": "686500cc",
+      "planned": "2026-11-15T08:00:00+09:00",
+      "evidence": "ops/evidence/I-CHIPLEAK.md",
+      "music": false,
+      "note": "확정 사실은 뉴시스 단일 출처 → 귀속 표기",
+      "scheduled_for": "2026-11-14T20:32:00+09:00",
+      "size": "1080x1350",
+      "approved_by_user": "2026-11-14",
+      "failure": null,
+      "publicationId": "6a3673e4-6e18-4bb3-9db5-7a0bf4181489"
+    },
+    {
+      "id": "L-ATTACH",
+      "account": "legendhumormeme",
+      "title": "읽씹 3시간 애착유형별 반응",
+      "status": "published",
+      "by": "claude",
+      "vidiq_postId": "148aeb59-1b2e-4901-a9dd-486a0c691c1f",
+      "revision": "efde1c3e",
+      "planned": "2026-11-14T21:00:00+09:00",
+      "evidence": "ops/evidence/L-ATTACH.md",
+      "music": false,
+      "scheduled_for": "2026-11-14T19:45:00+09:00",
+      "size": "1080x1350",
+      "approved_by_user": "2026-11-14",
+      "url": "https://www.instagram.com/p/DfuBa-nlrOO/",
+      "published_at": "2026-11-14T19:45:00+09:00"
+    },
+    {
+      "id": "LC001",
+      "account": "legendhumormeme",
+      "platformAccountId": "29028458450154197",
+      "title": "시청률 17.7% 그 드라마 장나라 새 파트너는 김혜윤",
+      "version": "33d27642ea1a",
+      "slides": 6,
+      "status": "published",
+      "by": "claude",
+      "created_kst": "2026-11-18T09:30",
+      "proposed_slot": "2026-11-18T12:37:00+09:00",
+      "music": false,
+      "evidence": "ops/evidence/LC001.md",
+      "prev_versions": [
+        "526dcc9eeb0c",
+        "7a41e65f6ffc",
+        "cf93d3001ee7"
+      ],
+      "rights_hold": "표지 포스터·5장 스틸(SBS), 2장 썸네일(TEO) 재사용 허락 미확인",
+      "approved_by_user": "2026-11-18 v4 33d27642ea1a",
+      "vidiq_postId": "ebc5a979-bb7c-4928-bafc-d15660b9b6bd",
+      "publicationId": "51d4e219-df89-4673-9ddf-b24b5b6e0980",
+      "url": "https://www.instagram.com/p/Df3P_VkiTON/",
+      "published_at": "2026-11-18T09:47+09:00"
+    },
+    {
+      "id": "IC001",
+      "account": "issue.ap",
+      "title": "단추로 찍고 AI가 풀고 이어폰으로 받았다 세무사 시험 수석",
+      "version": "cabc994c1eb5",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "by": "claude",
+      "created_kst": "2026-11-18T12:20",
+      "delivery": "manual_upload (vidIQ issue.ap 토큰 만료)",
+      "music": {
+        "pick": "Hans Zimmer - Time",
+        "alt": "Ludwig Göransson - Can You Hear The Music",
+        "applied": false
+      },
+      "evidence": "ops/evidence/IC001.md"
+    },
+    {
+      "id": "IC002",
+      "account": "issue.ap",
+      "title": "내일 오후 1시 10분 비행기 이착륙이 멈추는 이유",
+      "version": "d2107f01765c",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "by": "claude",
+      "created_kst": "2026-11-18T18:55",
+      "music": {
+        "pick": "DAY6 - 한 페이지가 될 수 있게",
+        "alt": "볼빨간사춘기 - 여행",
+        "applied": false
+      },
+      "evidence": "ops/evidence/IC002.md"
+    },
+    {
+      "id": "LC002-held",
+      "account": "legendhumormeme",
+      "title": "김강우 처가 사위 라인업(옥문아)",
+      "status": "held",
+      "reason": "원방송 클립·독립 출처 미확보(마이데일리 단일+재가공 영상), CC 인물사진 없음(위키미디어 429)"
+    },
+    {
+      "id": "IC003",
+      "account": "issue.ap",
+      "title": "운전대 없는 테슬라 사이버캡 판매 시작 과연 내 차가 될까?",
+      "version": "c611220b050c",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "by": "claude",
+      "requested_by_user": true,
+      "created_kst": "2026-11-18T19:45",
+      "music": {
+        "pick": "Daft Punk - Robot Rock",
+        "alt": "Kraftwerk - Autobahn",
+        "applied": false
+      },
+      "evidence": "ops/evidence/IC003.md"
+    },
+    {
+      "id": "IC004",
+      "account": "issue.ap",
+      "title": "운전대 없는 사이버캡 얼마고 언제 나오고 한국엔 언제? (10장 총정리)",
+      "version": "810f16639b4c",
+      "slides": 10,
+      "status": "delivered_for_manual_upload",
+      "by": "claude",
+      "requested_by_user": true,
+      "note": "IC003과 같은 소재 확장판 — 둘 중 하나만 게시 권장",
+      "created_kst": "2026-11-18T20:30",
+      "music": {
+        "pick": "Daft Punk - Robot Rock",
+        "alt": "Kraftwerk - Autobahn",
+        "applied": false
+      },
+      "evidence": "ops/evidence/IC004.md"
+    },
+    {
+      "id": "IC005",
+      "account": "issue.ap",
+      "title": "1억4500만원 사이버트럭 내년 여름 생산 종료 지금 사도 될까?",
+      "version": "cad259aaf0fd",
+      "slides": 8,
+      "status": "published",
+      "by": "claude",
+      "requested_by_user": true,
+      "created_kst": "2026-11-18T21:30",
+      "music": {
+        "pick": "AC/DC - Thunderstruck",
+        "alt": "Imagine Dragons - Thunder",
+        "applied": false
+      },
+      "evidence": "ops/evidence/IC005.md",
+      "prev_versions": [
+        "d9cc38e39538"
+      ],
+      "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)",
+      "vidiq_postId": "3123d05a-fd81-4d55-8c99-dde8443cec61",
+      "scheduledFor": "2026-11-19T08:00+09:00",
+      "failure": "Instagram could not process the media (ERROR), 2 attempts, 2026-11-19 08:00 KST",
+      "url": "https://www.instagram.com/p/Df5ovTZCfVf/"
+    },
+    {
+      "id": "IC006",
+      "account": "issue.ap",
+      "title": "GTA6 사전예약 2조원",
+      "slides": 10,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-18",
+      "files": "ops/items/IC006",
+      "zip": "downloads/이슈압축_GTA6.zip"
+    },
+    {
+      "id": "IC007",
+      "account": "issue.ap",
+      "title": "네안데르탈인 DNA 조현병",
+      "slides": 10,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC007",
+      "zip": "downloads/이슈압축_네안데르탈인.zip"
+    },
+    {
+      "id": "LC003",
+      "account": "legendhumormeme",
+      "title": "배종옥 밴에 꿀 + 송혜교",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/LC003",
+      "zip": "downloads/유머밈_밴에꿀.zip",
+      "by": "claude"
+    },
+    {
+      "id": "IC008",
+      "account": "issue.ap",
+      "title": "술 종류별 심장병 사망 위험",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC008",
+      "zip": "downloads/이슈압축_와인.zip",
+      "by": "claude"
+    },
+    {
+      "id": "LC004",
+      "account": "legendhumormeme",
+      "title": "와인 심장병 위험 (IC008 유머밈 버전)",
+      "slides": 6,
+      "status": "published",
+      "vidiq_postId": "18f47a0e-2f40-4516-9035-8381eeb12ed2",
+      "revision": "1e59d3f3",
+      "date": "2026-11-19",
+      "files": "ops/items/LC004",
+      "zip": "downloads/유머밈_와인.zip",
+      "by": "claude",
+      "url": "https://www.instagram.com/p/Df6QONNjVX3/",
+      "published_at": "2026-11-19T13:50+09:00"
+    },
+    {
+      "id": "IC009",
+      "account": "issue.ap",
+      "title": "주담대 금리 14년 만에 최고",
+      "slides": 8,
+      "status": "published",
+      "date": "2026-11-19",
+      "files": "ops/items/IC009",
+      "zip": "downloads/이슈압축_주담대.zip",
+      "blog_id": "2026-11-19_1030",
+      "source": "blog",
+      "by": "claude",
+      "vidiq_post_id": "f49ecc92-48fc-4bc5-aaf7-c444f408b5e4",
+      "failure": "Instagram could not process the media (ERROR), attempts 2",
+      "url": "https://www.instagram.com/p/Df991rsFvZX/",
+      "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)"
+    },
+    {
+      "id": "IC010",
+      "account": "issue.ap",
+      "title": "앤트로픽 상장 공모가 83달러",
+      "slides": 8,
+      "status": "updated_post_ipo_delivered",
+      "date": "2026-11-19",
+      "files": "ops/items/IC010",
+      "zip": "downloads/이슈압축_앤트로픽.zip",
+      "blog_id": "2026-11-19_1900",
+      "source": "blog",
+      "by": "claude"
+    },
+    {
+      "id": "IC011",
+      "account": "issue.ap",
+      "title": "수능 재난문자 폰 22대",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC011",
+      "zip": "downloads/이슈압축_수능재난문자.zip",
+      "blog_id": "2026-11-19_F1",
+      "source": "blog",
+      "by": "claude"
+    },
+    {
+      "id": "IC007-blog-link",
+      "note": "IC007 네안데르탈인 = blog 2026-11-18_X3, IC006 GTA6 ≈ blog 2026-11-17_F1",
+      "blog_id": [
+        "2026-11-18_X3",
+        "2026-11-17_F1"
+      ],
+      "status": "reference"
+    },
+    {
+      "id": "IC012",
+      "account": "issue.ap",
+      "title": "리트 만점자 숨진 채 발견 (뉴스 요약, 추모)",
+      "slides": 5,
+      "status": "published",
+      "date": "2026-11-19",
+      "files": "ops/items/IC012",
+      "zip": "downloads/이슈압축_리트만점자.zip",
+      "by": "claude",
+      "vidiq_postId": "4bab2817-507e-4b5f-a69a-d8d94ac26531",
+      "failure": "Instagram could not process the media (ERROR) + rate limit, 2 attempts — issue.ap 계정 반복 증상",
+      "url": "https://www.instagram.com/p/Df62WdLoDLF/",
+      "note": "vidIQ는 failed(could not process media)로 표시했지만 실제 Instagram에는 게시됨 (owner insights로 확인)"
+    },
+    {
+      "id": "IC013",
+      "account": "issue.ap",
+      "title": "엔진엑스 취약점 AI 90분",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC013",
+      "zip": "downloads/이슈압축_엔진엑스.zip",
+      "by": "claude",
+      "blog_id": "2026-11-19_X1",
+      "source": "blog"
+    },
+    {
+      "id": "IC014",
+      "account": "issue.ap",
+      "title": "우주 핵폭발 위성 98%",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC014",
+      "zip": "downloads/이슈압축_우주핵폭발.zip",
+      "by": "claude",
+      "blog_id": "2026-11-19_X2",
+      "source": "blog"
+    },
+    {
+      "id": "IC015",
+      "account": "issue.ap",
+      "title": "탈모 전자빗 98%",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/IC015",
+      "zip": "downloads/이슈압축_전자빗.zip",
+      "by": "claude",
+      "blog_id": "2026-11-19_X3",
+      "source": "blog"
+    },
+    {
+      "id": "LC005",
+      "account": "legendhumormeme",
+      "title": "김연자 컬투쇼 재난문자",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-19",
+      "files": "ops/items/LC005",
+      "zip": "downloads/유머밈_김연자.zip",
+      "by": "claude"
+    },
+    {
+      "id": "RUN-2026-11-19-1837-issue-pick",
+      "status": "skipped",
+      "note": "블로그 이슈 캐러셀 3건이 같은 회차에 있어 네이버 이슈 별도 제작 생략 (리트 만점자 관련은 IC012로 이미 전달)"
+    },
+    {
+      "id": "IC016",
+      "account": "issue.ap",
+      "title": "실손보험 반값 할인",
+      "slides": 8,
+      "status": "published",
+      "date": "2026-11-20",
+      "files": "ops/items/IC016",
+      "zip": "downloads/이슈압축_실손보험.zip",
+      "by": "claude",
+      "blog_id": "2026-11-20_1030",
+      "source": "blog",
+      "scheduled_for": "2026-11-21T02:00+09:00",
+      "vidiq_post_id": "6fee3a2b-5fff-442e-a8b3-f46aa055d743",
+      "note": "수정본 게시. vidIQ는 failed 표시, owner insights로 실제 게시 확인(2026-11-20T17:02:03Z)",
+      "url": "https://www.instagram.com/p/Df-JSlvicZH/"
+    },
+    {
+      "id": "IC017",
+      "account": "issue.ap",
+      "title": "재초환 1인당 2억2천",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-20",
+      "files": "ops/items/IC017",
+      "zip": "downloads/이슈압축_재초환.zip",
+      "by": "claude",
+      "blog_id": "2026-11-20_1900",
+      "source": "blog"
+    },
+    {
+      "id": "IC018",
+      "account": "issue.ap",
+      "title": "AI 수능 8분 만점",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-20",
+      "files": "ops/items/IC018",
+      "zip": "downloads/이슈압축_AI수능.zip",
+      "by": "claude",
+      "blog_id": "2026-11-20_F1",
+      "source": "blog"
+    },
+    {
+      "id": "LC006",
+      "account": "legendhumormeme",
+      "title": "도경완 요리학원 엄마 반응",
+      "slides": 6,
+      "status": "published",
+      "date": "2026-11-20",
+      "files": "ops/items/LC006",
+      "zip": "downloads/유머밈_도경완.zip",
+      "by": "claude",
+      "scheduled_for": "2026-11-20T15:00+09:00",
+      "vidiq_post_id": "ad1e4b43-e4bc-4078-8cd5-c2d3a130cfc5",
+      "url": "https://www.instagram.com/p/Df89mFPkeli/"
+    },
+    {
+      "id": "RUN-2026-11-20-1037-issue-pick",
+      "status": "skipped",
+      "note": "블로그 이슈 캐러셀 3건으로 대체"
+    },
+    {
+      "id": "LC007",
+      "account": "legendhumormeme",
+      "title": "GTA6 사전예약 2조원 (IC006 유머밈 버전)",
+      "slides": 10,
+      "status": "published",
+      "url": "https://www.instagram.com/p/Df8qbdxjc3u/",
+      "vidiq_postId": "29732612-6e18-4492-a20d-655ae6e59f09",
+      "date": "2026-11-20",
+      "files": "ops/items/LC007",
+      "by": "claude"
+    },
+    {
+      "id": "LC008",
+      "account": "legendhumormeme",
+      "title": "탈모 전자빗 98% (IC015 유머밈 버전)",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "date": "2026-11-20",
+      "files": "ops/items/LC008",
+      "zip": "downloads/유머밈_전자빗.zip",
+      "by": "claude"
+    },
+    {
+      "id": "LC009",
+      "account": "legendhumormeme",
+      "title": "독박투어 450만원 독박 아내들 답장",
+      "slides": 7,
+      "status": "published",
+      "date": "2026-11-20",
+      "files": "ops/items/LC009",
+      "zip": "downloads/유머밈_독박아내.zip",
+      "by": "claude",
+      "vidiq_post_id": "9c56d769-f367-4515-b6f5-588369a08cd6",
+      "url": "https://www.instagram.com/p/Df8180fFtlh/"
+    },
+    {
+      "id": "IC019",
+      "account": "issue.ap",
+      "title": "슈퍼문 24일, 진짜 큰 달은 크리스마스이브",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837",
+      "blog_id": "2026-11-20_F2"
+    },
+    {
+      "id": "IC020",
+      "account": "issue.ap",
+      "title": "폰 잠갔더니 1년에 2주 더 공부한 효과",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837",
+      "blog_id": "2026-11-20_X1"
+    },
+    {
+      "id": "IC021",
+      "account": "issue.ap",
+      "title": "김범수 2심도 무죄",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837",
+      "blog_id": "2026-11-20_X2"
+    },
+    {
+      "id": "IC022",
+      "account": "issue.ap",
+      "title": "운전대 없는 7인승 모델Y",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837",
+      "blog_id": "2026-11-20_X3"
+    },
+    {
+      "id": "IC023",
+      "account": "issue.ap",
+      "title": "수능 세계사 2번 오답률 92.6%",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837"
+    },
+    {
+      "id": "LC010",
+      "account": "legendhumormeme",
+      "title": "신동엽 이경영 vs 이효리 원본",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "created": "2026-11-20T19:00+09:00",
+      "run": "2026-11-20-1837"
+    },
+    {
+      "id": "LC011",
+      "account": "legendhumormeme",
+      "title": "앤트로픽 상장 직원 1인당 평균 640억 (IC010 유머밈 버전)",
+      "slides": 8,
+      "status": "published",
+      "url": "https://www.instagram.com/p/Df99Lr9FCbr/",
+      "vidiq_post_id": "3a07d56f-5daf-4c38-a925-8163657360c9"
+    },
+    {
+      "id": "IC024",
+      "account": "issue.ap",
+      "title": "뚱냥이도 맞는다? 위고비 계열 고양이 비만약",
+      "blog_id": "2026-11-20_F3",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "run": "2026-11-21-1037"
+    },
+    {
+      "id": "LC012",
+      "account": "legendhumormeme",
+      "title": "월세만 2억 김종국 회사에 이서진 동공지진",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-21-1037",
+      "note": "6장 갤럭시코퍼레이션 3분할 추가",
+      "url": "https://www.instagram.com/p/Df_lMuIEYkn/",
+      "vidiq_post_id": "44fa0383-403b-49f0-bf2f-12f62451e101"
+    },
+    {
+      "id": "RUN-2026-11-21-1037-issue-pick",
+      "status": "skipped",
+      "note": "댓글많은뉴스 상위: 정치(탄핵·김건희), 세운4구역(서울시-국가유산청 대립), 나스닥 폭락(앤트로픽 이해상충), 수능 관련(최근 3건) → 블로그 IC024로 이슈 슬롯 대체"
+    },
+    {
+      "id": "LC013",
+      "account": "legendhumormeme",
+      "title": "뚱냥이도 맞는다? 위고비 계열 고양이 비만약 (IC024 유머밈 버전)",
+      "slides": 8,
+      "status": "published",
+      "url": "https://www.instagram.com/p/Df_jqcOEUVi/",
+      "vidiq_post_id": "75cd9e5b-7278-46a5-b579-070c0ad14668"
+    },
+    {
+      "id": "IC025",
+      "account": "issue.ap",
+      "title": "손정의, SK하이닉스를 1,346조에 사려 했다?",
+      "blog_id": "2026-11-21_X1",
+      "slides": 8,
+      "status": "published",
+      "run": "2026-11-21-1837",
+      "vidiq_post_id": "5f669124-e49d-4fdc-9cd6-d9f134348e98",
+      "url": "https://www.instagram.com/p/DgAqYCwlNLG/",
+      "note": "vidIQ failed 표시, owner insights로 실제 게시 확인"
+    },
+    {
+      "id": "IC026",
+      "account": "issue.ap",
+      "title": "달 흙에서 감자가 자랐다, 영화 마션이 실화?",
+      "blog_id": "2026-11-21_X3",
+      "slides": 8,
+      "status": "superseded",
+      "run": "2026-11-21-1837",
+      "note": "LC015(유머밈)로 교체 게시"
+    },
+    {
+      "id": "LC014",
+      "account": "legendhumormeme",
+      "title": "새 양푼 닦았더니 저렇게 검은 게 나온다고??",
+      "slides": 6,
+      "status": "published",
+      "run": "2026-11-21-1837",
+      "note": "사용자 요청 수정: 표지 기안84 제거, 3장 제목 전현무 제거, 4장 코쿤 제목 교체",
+      "url": "https://www.instagram.com/p/DgArIn1FlWe/",
+      "vidiq_post_id": "60cf13d5-5718-4787-bdae-fda0854cdce7"
+    },
+    {
+      "id": "BLOG-2026-11-21_F1",
+      "blog_id": "2026-11-21_F1",
+      "status": "pending_user_decision",
+      "note": "리만 가설 AI(클로드) 증명 주장 — 작성 AI(Claude) 이해상충, 사용자 확인 후 제작"
+    },
+    {
+      "id": "BLOG-2026-11-21_X2",
+      "blog_id": "2026-11-21_X2",
+      "status": "pending_user_decision",
+      "note": "엔비디아 폭락·앤트로픽 주가 — 이해상충, 사용자 확인 후 제작"
+    },
+    {
+      "id": "LC015",
+      "account": "legendhumormeme",
+      "title": "달 흙에서 감자가 자랐다 (IC026 유머밈 버전)",
+      "slides": 8,
+      "status": "published",
+      "vidiq_post_id": "2e6d64bb-5abb-4105-86c2-dcd1455345c5",
+      "url": "https://www.instagram.com/p/DgAqmGdCaSq/"
+    },
+    {
+      "id": "IC027",
+      "account": "issue.ap",
+      "title": "눈에 끼는 AI 렌즈, 번역·길안내까지? 언제 나오나",
+      "slides": 6,
+      "status": "superseded",
+      "note": "LC016(유머밈)로 게시"
+    },
+    {
+      "id": "LC016",
+      "account": "legendhumormeme",
+      "title": "눈에 끼는 AI 렌즈 (IC027 유머밈 버전)",
+      "slides": 6,
+      "status": "published",
+      "url": "https://www.instagram.com/p/DgBf8vdDbVO/",
+      "vidiq_post_id": "0c539402-dc18-4262-8dfa-1cfb649a4fb0"
+    },
+    {
+      "id": "IC028",
+      "account": "issue.ap",
+      "title": "장판 상했으니 83만원 뺄게요, 집주인 마음대로 못 한다",
+      "blog_id": "2026-11-22_1900",
+      "slides": 7,
+      "status": "delivered_for_manual_upload",
+      "run": "2026-11-22-1037"
+    },
+    {
+      "id": "IC029",
+      "account": "issue.ap",
+      "title": "40대 마이너스통장 연체 10달 만에 82% 폭증",
+      "blog_id": "2026-11-22_1030",
+      "slides": 8,
+      "status": "delivered_for_manual_upload",
+      "run": "2026-11-22-1037"
+    },
+    {
+      "id": "LC017",
+      "account": "legendhumormeme",
+      "title": "은퇴전 끝나고 딸에게 사랑아 이번엔 용돈 없다",
+      "slides": 6,
+      "status": "delivered_for_manual_upload",
+      "run": "2026-11-22-1037"
+    },
+    {
+      "id": "IC030",
+      "account": "issue.ap",
+      "title": "지금 지구 곁에 달이 하나 더 돌고 있다",
+      "slides": 6,
+      "status": "superseded",
+      "run": "2026-11-22-1837",
+      "blog_id": "2026-11-22_X1",
+      "note": "우주 소재 유머밈 이동 → LC019"
+    },
+    {
+      "id": "IC031",
+      "account": "issue.ap",
+      "title": "밟히고 눌리는 자리의 암 더 잘 퍼질 수 있다",
+      "slides": 5,
+      "status": "published",
+      "run": "2026-11-22-1837",
+      "blog_id": "2026-11-22_X2",
+      "vidiq_post_id": "c47f866a-54af-4b35-a044-e9f5c952f2dd",
+      "url": "https://www.instagram.com/p/DgDP8yPCW3s/"
+    },
+    {
+      "id": "IC032",
+      "account": "issue.ap",
+      "title": "8년간 100억km 돌아 드디어 수성 도착",
+      "slides": 7,
+      "status": "superseded",
+      "run": "2026-11-22-1837",
+      "blog_id": "2026-11-22_X3",
+      "note": "우주 소재 유머밈 이동 → LC020"
+    },
+    {
+      "id": "LC018",
+      "account": "legendhumormeme",
+      "title": "54세 션 관절이 20대로 나왔어 근데 라면은",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-22-1837",
+      "vidiq_post_id": "c99eb142-e02e-47a8-9e4a-dc116307e800",
+      "publish_at": "2026-11-23T07:35+09:00",
+      "url": "https://www.instagram.com/p/DgD5C10lhSQ/"
+    },
+    {
+      "id": "LC019",
+      "account": "legendhumormeme",
+      "title": "지금 지구 곁에 달이 하나 더 돌고 있다",
+      "slides": 6,
+      "status": "published",
+      "run": "2026-11-22-1837",
+      "blog_id": "2026-11-22_X1",
+      "vidiq_post_id": "281bcad4-935b-49b5-bb63-47b181b5653d",
+      "url": "https://www.instagram.com/p/DgDP9b6iW1b/"
+    },
+    {
+      "id": "LC020",
+      "account": "legendhumormeme",
+      "title": "8년간 100억km 돌아 드디어 수성 도착",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-22-1837",
+      "blog_id": "2026-11-22_X3",
+      "vidiq_post_id": "d1b441f9-6535-4f55-9cdf-dd4e83756792",
+      "publish_at": "2026-11-23T04:35+09:00",
+      "url": "https://www.instagram.com/p/DgDkcWklNGK/"
+    },
+    {
+      "id": "IC033",
+      "account": "issue.ap",
+      "title": "18년 만에 꺼낸 10조 증안펀드 개미가 지금 볼 것",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-23-1037",
+      "blog_id": "2026-11-23_1030",
+      "vidiq_post_id": "fdbad32e-a38b-4199-9aaa-b4cba023a0c0",
+      "publish_at": "2026-11-24T12:50+09:00",
+      "url": "https://www.instagram.com/p/DgHB4h_Fkh9/",
+      "post_url": "https://www.instagram.com/p/DgHB4h_Fkh9/"
+    },
+    {
+      "id": "IC034",
+      "account": "issue.ap",
+      "title": "한전에서 또 털렸다 152만 명 카드번호까지",
+      "slides": 6,
+      "status": "published",
+      "run": "2026-11-23-1037",
+      "blog_id": "2026-11-23_1900",
+      "vidiq_post_id": "ef6a3db2-d977-46d0-8463-c8596fe939ed",
+      "publish_at": "2026-11-24T15:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgHWefglijc/"
+    },
+    {
+      "id": "LC021",
+      "account": "legendhumormeme",
+      "title": "비 두 딸 아빠 이거 캐비아 아닌데",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-23-1037",
+      "vidiq_post_id": "f397b842-3be2-4c17-acea-f083afce1eee",
+      "publish_at": "2026-11-24T12:50+09:00",
+      "url": "https://www.instagram.com/p/DgHB4FmANW0/"
+    },
+    {
+      "id": "LC022",
+      "account": "legendhumormeme",
+      "title": "해왕성 너머에 지구급 행성이 숨어 있다",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-23-1837",
+      "blog_id": "2026-11-23_X3",
+      "url": "https://www.instagram.com/p/DgGtGCbFrbX/"
+    },
+    {
+      "id": "IC035",
+      "account": "issue.ap",
+      "title": "최태원 9440억 다 주겠다 11년 다툼 끝나나",
+      "slides": 6,
+      "status": "published",
+      "run": "2026-11-23-1837",
+      "vidiq_post_id": "a06ef095-cc17-4e66-a5df-de5bd7423d57",
+      "url": "https://www.instagram.com/p/DgGtlkPDcu1/",
+      "post_url": "https://www.instagram.com/p/DgGtlkPDcu1/"
+    },
+    {
+      "id": "BLOG-2026-11-23_X1",
+      "account": "issue.ap",
+      "title": "오픈AI 개발 한계선 제안",
+      "status": "superseded",
+      "run": "2026-11-23-1837",
+      "blog_id": "2026-11-23_X1",
+      "note": "AI 업계(앤트로픽 포함) 직접 관련 - 이해상충 고지 후 사용자 결정 대기 → 사용자 \"유머로\" 지시, LC023/LC024로 제작"
+    },
+    {
+      "id": "BLOG-2026-11-23_X2",
+      "account": "issue.ap",
+      "title": "머스크 AI 현금 부족 경고",
+      "status": "superseded",
+      "run": "2026-11-23-1837",
+      "blog_id": "2026-11-23_X2",
+      "note": "앤트로픽 언급 - 이해상충 고지 후 사용자 결정 대기 → 사용자 \"유머로\" 지시, LC023/LC024로 제작"
+    },
+    {
+      "id": "LC023",
+      "account": "legendhumormeme",
+      "title": "AI 만드는 회사가 이제 같이 멈추자",
+      "slides": 6,
+      "status": "published",
+      "run": "2026-11-24-1037",
+      "blog_id": "2026-11-23_X1",
+      "vidiq_post_id": "39e5a1eb-3fc3-4785-a007-09901712a39c",
+      "publish_at": "2026-11-24T21:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgH_rg8FiGq/"
+    },
+    {
+      "id": "LC024",
+      "account": "legendhumormeme",
+      "title": "머스크 내년 AI 회사들 현금 부족 엄청날 것",
+      "slides": 5,
+      "status": "published",
+      "run": "2026-11-24-1037",
+      "blog_id": "2026-11-23_X2",
+      "vidiq_post_id": "4f69898d-4f7b-435a-bf43-4a950e58f9b4",
+      "publish_at": "2026-11-25T08:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgJLM3ODaMs/"
+    },
+    {
+      "id": "LC025",
+      "account": "legendhumormeme",
+      "title": "물러난 지 11일 만에 젠슨 황 돌아왔다",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-24-manual",
+      "blog_id": "2026-11-24_X1",
+      "vidiq_post_id": "c825199b-f605-4d07-ac2f-f7f09af10ab4",
+      "publish_at": "2026-11-24T15:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgHWesKlnhA/"
+    },
+    {
+      "id": "LC026",
+      "account": "legendhumormeme",
+      "title": "유조선 LNG선 최대 50척 해킹당했다",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-24-manual",
+      "blog_id": "2026-11-24_X3",
+      "vidiq_post_id": "0a0cfa8b-1881-410c-a6dc-a7418aba893b",
+      "publish_at": "2026-11-24T18:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgHrE_GFjKb/"
+    },
+    {
+      "id": "IC036",
+      "account": "issue.ap",
+      "title": "심장마비 뇌졸중 30년 전부터 신호 온다",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-24-1837",
+      "blog_id": "2026-11-24_X2",
+      "vidiq_post_id": "2d64fed1-ff1b-48b4-9afa-4f945a5f6240",
+      "publish_at": "2026-11-25T07:50+09:00",
+      "post_url": "https://www.instagram.com/p/DgJEVMsFERf/"
+    },
+    {
+      "id": "IC037",
+      "account": "issue.ap",
+      "title": "17억 로또에 5만 명 몰렸다? 잠실 줍줍, 당첨돼도 못 사는 이유",
+      "slides": 7,
+      "status": "published",
+      "run": "2026-11-25-1037",
+      "blog_id": "2026-11-25_1030",
+      "vidiq_post_id": "4d15b081-8eb8-4ccd-aad4-ba2a8488f3d4",
+      "publish_at": "2026-11-25T19:15+09:00",
+      "post_url": "https://www.instagram.com/p/DgKRJD9kdzH/"
+    },
+    {
+      "id": "IC038",
+      "account": "issue.ap",
+      "title": "연말정산 또 토해낼 뻔? 12월 31일 전 꼭 할 것",
+      "slides": 8,
+      "status": "scheduled",
+      "run": "2026-11-25-1037",
+      "blog_id": "2026-11-25_1900",
+      "vidiq_post_id": "96adf658-3c28-490a-95bc-a9512e8df929",
+      "publish_at": "2026-11-25T21:10+09:00"
+    },
+    {
+      "id": "IC039",
+      "account": "issue.ap",
+      "title": "24시간 전 세계 먹통 MS '코드 레드' 선포한 이유",
+      "slides": 8,
+      "status": "superseded",
+      "run": "2026-11-25-1837",
+      "blog_id": "2026-11-25_X2",
+      "note": "사용자 지시로 유머밈 LC028로 변환"
+    },
+    {
+      "id": "IC040",
+      "account": "issue.ap",
+      "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
+      "slides": 8,
+      "status": "superseded",
+      "run": "2026-11-25-1837",
+      "blog_id": "2026-11-25_F1",
+      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC032 전환"
+    },
+    {
+      "id": "LC027",
+      "account": "legendhumormeme",
+      "title": "우주 탄생 6억 년 만에 태양 3억6천만 배 블랙홀?",
+      "slides": 8,
+      "status": "scheduled",
+      "run": "2026-11-25-1837",
+      "blog_id": "2026-11-25_X3",
+      "vidiq_post_id": "fc09b387-8828-48c1-99e4-ea629dc6c3ac",
+      "publish_at": "2026-11-25T21:50+09:00"
+    },
+    {
+      "id": "BLOG-2026-11-25_X1",
+      "account": "issue.ap",
+      "title": "젠슨 황 복귀·엔비디아 31% 폭등",
+      "status": "superseded",
+      "run": "2026-11-25-1837",
+      "blog_id": "2026-11-25_X1",
+      "note": "LC025(젠슨 황 복귀)와 같은 주제라 제작 안 함"
+    },
+    {
+      "id": "LC028",
+      "account": "legendhumormeme",
+      "title": "아웃룩·팀즈 24시간 먹통 MS가 '코드 레드' 걸었다",
+      "slides": 8,
+      "status": "scheduled",
+      "blog_id": "2026-11-25_X2",
+      "note": "IC039 유머밈 버전",
+      "vidiq_post_id": "3e8e696c-7ea0-4ed7-83f6-19488143b72c",
+      "publish_at": "2026-11-26T10:50+09:00"
+    },
+    {
+      "id": "LC029",
+      "account": "legendhumormeme",
+      "title": "'트로트 안 좋아해'던 엄마 임영웅한테 녹았다",
+      "slides": 8,
+      "status": "scheduled",
+      "run": "2026-11-26-1037",
+      "vidiq_post_id": "516a2ab9-8194-45da-b5be-2cf032b2c16d",
+      "publish_at": "2026-11-26T13:50+09:00"
+    },
+    {
+      "id": "BLOG-2026-11-25_F2",
+      "account": "issue.ap",
+      "title": "크리스마스이브 슈퍼문",
+      "status": "superseded",
+      "run": "2026-11-26-1037",
+      "blog_id": "2026-11-25_F2",
+      "note": "IC019(슈퍼문 24일, 진짜 큰 달은 크리스마스이브)와 같은 주제"
+    },
+    {
+      "id": "IC041",
+      "account": "issue.ap",
+      "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
+      "slides": 8,
+      "status": "superseded",
+      "run": "2026-11-26-1837",
+      "blog_id": "2026-11-26_X1",
+      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC033 전환"
+    },
+    {
+      "id": "IC042",
+      "account": "issue.ap",
+      "title": "종부세 고지서 73만 명 1주택자 42% 껑충",
+      "slides": 8,
+      "status": "published",
+      "run": "2026-11-27-1037",
+      "blog_id": "2026-11-27_1030",
+      "post_url": "https://www.instagram.com/p/DgPze52IPRj/",
+      "vidiq_post_id": "cb7c7c77-1fc0-4dbe-ba63-0b67ad6cc1b7"
+    },
+    {
+      "id": "LC030",
+      "account": "legendhumormeme",
+      "title": "머스크도 퇴짜? 뭘 더 해줄 건데",
+      "slides": 8,
+      "status": "scheduled",
+      "run": "2026-11-27-1037",
+      "blog_id": "2026-11-26_F2",
+      "vidiq_post_id": "e7e8e7ad-a480-41e5-83df-3df57c05089f",
+      "publish_at": "2026-11-29T09:00+09:00"
+    },
+    {
+      "id": "IC043",
+      "account": "issue.ap",
+      "title": "기준금리 또 올랐다 대출 4억이면 연 100만원 더",
+      "slides": 8,
+      "status": "scheduled",
+      "run": "2026-11-27-1837",
+      "blog_id": "2026-11-27_1900",
+      "publish_at": "2026-11-28T09:00+09:00",
+      "vidiq_post_id": "b4d1ff17-093f-4dd2-a753-c14beef461fc"
+    },
+    {
+      "id": "IC044",
+      "account": "issue.ap",
+      "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
+      "slides": 8,
+      "status": "superseded",
+      "run": "2026-11-28-1037",
+      "blog_id": "2026-11-27_X2",
+      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC034 전환"
+    },
+    {
+      "id": "LC031",
+      "account": "legendhumormeme",
+      "title": "374원 받던 통장에 4,601원이 꽂혔다",
+      "slides": 8,
+      "status": "published_pending_check",
+      "run": "2026-11-28-1037",
+      "blog_id": "2026-11-27_F1",
+      "vidiq_post_id": "5794524e-68e4-4e87-9ad3-674c72545573",
+      "publish_at": "2026-11-29T00:07+09:00"
+    },
+    {
+      "id": "IC045",
+      "account": "issue.ap",
+      "title": "인터넷우체국도 털렸다 하루치만 11만 명",
+      "slides": 8,
+      "status": "draft_ready",
+      "run": "2026-11-28-1837",
+      "blog_id": "2026-11-28_X2",
+      "note": "사용자 지시(11/29 \"웬만한 건 다 유머밈으로\")로 LC035 전환 / 사용자 \"우체국도 올리자\"(11/29) → 이슈압축 초안 생성, 최종 OK 대기",
+      "vidiq_post_id": "889b6039-e9aa-4db8-853c-81118f9d5965",
+      "revision": "f52d77fc",
+      "planned_at": "2026-11-29T12:00+09:00"
+    },
+    {
+      "id": "LC032",
+      "account": "legendhumormeme",
+      "title": "대만 전 국민 81만원? AI 보너스 진짜 받을까",
+      "slides": 8,
+      "status": "confirmed",
+      "blog_id": "2026-11-25_F1",
+      "note": "IC040 유머밈 버전"
+    },
+    {
+      "id": "LC033",
+      "account": "legendhumormeme",
+      "title": "아이폰16 AI 광고 속였다? 과징금 최대 536억",
+      "slides": 8,
+      "status": "confirmed",
+      "blog_id": "2026-11-26_X1",
+      "note": "IC041 유머밈 버전"
+    },
+    {
+      "id": "LC034",
+      "account": "legendhumormeme",
+      "title": "AI 안경 쓰고 15분 8문제 전부 정답?",
+      "slides": 8,
+      "status": "confirmed",
+      "blog_id": "2026-11-27_X2",
+      "note": "IC044 유머밈 버전"
+    },
+    {
+      "id": "LC035",
+      "account": "legendhumormeme",
+      "title": "인터넷우체국도 털렸다 하루치만 11만 명",
+      "slides": 8,
+      "status": "confirmed",
+      "blog_id": "2026-11-28_X2",
+      "note": "IC045 유머밈 버전"
+    },
+    {
+      "id": "LC036",
+      "account": "legendhumormeme",
+      "title": "19년 만에 디워 역주행 잘되면 2천만 원 준다",
+      "slides": 8,
+      "status": "delivered_for_review",
+      "note": "사용자 요청 MSN 기사 주제"
+    }
+  ],
+  "pending_blogs": [
+    {
+      "blog_id": "2026-11-26_F1",
+      "plan": "LC030 비 강남빌딩(유머밈)",
+      "reason": "사진 소스(Openverse) 429 제한"
+    },
+    {
+      "blog_id": "2026-11-26_X2",
+      "plan": "IC042 뉴럴링크",
+      "reason": "사진 소스 429"
+    },
+    {
+      "blog_id": "2026-11-26_X3",
+      "plan": "IC043 5G SA",
+      "reason": "사진 소스 429"
+    },
+    {
+      "blog_id": "2026-11-27_F2",
+      "reason": "이번 회차 분량"
+    },
+    {
+      "blog_id": "2026-11-27_X1",
+      "reason": "이번 회차 분량"
+    },
+    {
+      "blog_id": "2026-11-27_X3",
+      "reason": "이번 회차 분량"
+    },
+    {
+      "blog_id": "2026-11-28_F1",
+      "reason": "이번 회차 분량"
+    },
+    {
+      "blog_id": "2026-11-28_X1",
+      "reason": "이번 회차 분량"
+    },
+    {
+      "blog_id": "2026-11-28_X3",
+      "reason": "이번 회차 분량"
+    }
+  ]
 }
