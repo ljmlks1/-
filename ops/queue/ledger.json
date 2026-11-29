@@ -1105,6 +1105,36 @@
       "note": "사용자 요청 MSN 기사 주제",
       "publish_at": "2026-11-29T12:00+09:00",
       "vidiq_post_id": "5d561857-7f5b-4dca-b218-fe5a8105f1f9"
+    },
+    {
+      "id": "LC037",
+      "account": "legendhumormeme",
+      "title": "아버지 산 보자마자 유재석이 \"형!\" 부른 배우",
+      "slides": 8,
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DgT6ao-FlBl/",
+      "vidiq_post_id": "f93c02bd-aa65-4097-9010-41eb9dd8f04b",
+      "run": "2026-11-29 예능픽"
+    },
+    {
+      "id": "LC038",
+      "account": "legendhumormeme",
+      "title": "노라조 이혁 계약서 사인하고 노래 듣고 당황",
+      "slides": 8,
+      "status": "scheduled",
+      "publish_at": "2026-11-30T18:30+09:00",
+      "vidiq_post_id": "ef0dd725-8c7f-43c1-8882-e964136331d7",
+      "run": "2026-11-29-1037"
+    },
+    {
+      "id": "LC039",
+      "account": "legendhumormeme",
+      "title": "핑클 vs S.E.S 완전체 사진",
+      "slides": 8,
+      "status": "scheduled",
+      "publish_at": "2026-11-30T21:30+09:00",
+      "vidiq_post_id": "96e15de6-7acb-4fbf-a43d-c595852cc6f6",
+      "run": "2026-11-29-1037"
     }
   ],
   "pending_blogs": [
@@ -1181,7 +1211,8 @@
       "id": "LC037",
       "title": "아버지 산 보자마자 유재석이 \"형!\" 부른 배우",
       "vidiq_post_id": "f93c02bd-aa65-4097-9010-41eb9dd8f04b",
-      "status": "publishing"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DgT6ao-FlBl/"
     }
   ]
 }
