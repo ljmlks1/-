@@ -1,0 +1,61 @@
+{
+  "brand": "humor",
+  "slug": "humor-inkigayo-ai-no1",
+  "cover": {
+    "photo": "/home/user/-/ops/items/LC041/photos/album.png",
+    "pos": "center 40%",
+    "tag": "음악방송 / 인기가요",
+    "title": "AI가 부른 노래가<br><a>인기가요 1위</a> 했다",
+    "credit": "사진 · 글로리웨이브 사운드"
+  },
+  "pages": [
+    {
+      "photo": "/home/user/-/ops/items/LC041/photos/ink.png",
+      "pos": "center 40%",
+      "cap": "SBS '인기가요' 11월 29일",
+      "title": "투바투·아일릿 <a>제쳤다</a>",
+      "body": "오늘 1위 후보는 투모로우바이투게더,<br>아일릿, 그리고 머무르.<br>머무르 '꿈꾸던 어른이 되었나요?' 총점 4997점,<br>아일릿 4834점, 투바투 4720점.",
+      "teaser": "점수 뜯어보면 →",
+      "credit": "사진 · SBS '인기가요' 방송 캡처"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC041/photos/ink.png",
+      "pos": "right 40%",
+      "cap": "점수표",
+      "title": "음원 점수만 <a>4883점</a>",
+      "body": "음반·SNS 0점, 사전투표 1점, 실시간 투표 0점.<br>그런데 온라인 음원 점수가 4883점.<br>팬덤 투표 없이 음원만으로 1위를 가져갔어요.",
+      "teaser": "어떻게 만든 곡? →",
+      "credit": "사진 · SBS '인기가요' 방송 캡처"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC041/photos/meomuru.png",
+      "pos": "center 40%",
+      "cap": "머무르 '꿈꾸던 어른이 되었나요?'",
+      "title": "작사는 사람, <a>노래는 AI</a>",
+      "body": "프로듀싱팀 글로리웨이브의 AI 프로젝트.<br>기획·작사는 사람이 직접,<br>멜로디·편곡·보컬은 AI 수노(SUNO)로<br>만든 걸로 알려졌어요.",
+      "teaser": "차트 기록은 →",
+      "credit": "사진 · 멜론"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC041/photos/melon.png",
+      "pos": "left 40%",
+      "cap": "멜론 TOP100 (11월 29일)",
+      "title": "멜론도 <a>AI곡 최초 1위</a>",
+      "body": "6월 발매, 숏폼 배경음악으로 입소문.<br>11월 13일 AI 활용곡 최초로<br>멜론 TOP100 1위에 오른 뒤<br>정상권을 지키고 있어요.",
+      "teaser": "그런데 저작권료는 →",
+      "credit": "사진 · 멜론 차트 갈무리(경향신문)"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC041/photos/album.png",
+      "pos": "center 40%",
+      "cap": "머무르",
+      "title": "1위인데 저작권료 <a>0원</a>?",
+      "body": "한국음악저작권협회에 신탁 등록이 안 돼<br>작사·작곡 저작권료를 못 받는 상태로 알려졌어요.<br>누리꾼 반응도 갈려요.<br>\"순위에서 빼야\" vs \"시대가 바뀌었다\"",
+      "teaser": "",
+      "credit": "사진 · 글로리웨이브 사운드"
+    }
+  ],
+  "end": {
+    "body2": "AI 1위 인정 vs 순위 제외, <a>댓글</a>로 투표!"
+  }
+}
