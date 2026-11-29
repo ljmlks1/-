@@ -1135,6 +1135,16 @@
       "publish_at": "2026-11-30T21:30+09:00",
       "vidiq_post_id": "96e15de6-7acb-4fbf-a43d-c595852cc6f6",
       "run": "2026-11-29-1037"
+    },
+    {
+      "id": "LC040",
+      "account": "legendhumormeme",
+      "title": "김병만 정글 2개 다 끊겼어, 이수근은 안 불러줬다",
+      "slides": 6,
+      "status": "scheduled",
+      "publish_at": "2026-12-01T07:30+09:00",
+      "vidiq_post_id": "cf479d04-dbda-4d79-8eb4-2389e8a7a589",
+      "run": "2026-11-29-1037"
     }
   ],
   "pending_blogs": [
