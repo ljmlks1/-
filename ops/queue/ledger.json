@@ -1145,6 +1145,26 @@
       "publish_at": "2026-12-01T07:30+09:00",
       "vidiq_post_id": "cf479d04-dbda-4d79-8eb4-2389e8a7a589",
       "run": "2026-11-29-1037"
+    },
+    {
+      "id": "LC042",
+      "account": "legendhumormeme",
+      "title": "'서프라이즈 장동건' 50살에 베트남 신입",
+      "slides": 8,
+      "status": "scheduled",
+      "publish_at": "2026-12-01T12:10+09:00",
+      "vidiq_post_id": "41d673e1-19ea-40a3-9ad5-d236210c5f74",
+      "run": "2026-11-29-1837"
+    },
+    {
+      "id": "LC043",
+      "account": "legendhumormeme",
+      "title": "'아빠 어디가' 민국이 정작 1화도 안 봤다",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-01T18:30+09:00",
+      "vidiq_post_id": "328305cb-bb80-478c-a553-1005892202cb",
+      "run": "2026-11-29-1837"
     }
   ],
   "pending_blogs": [
@@ -1231,7 +1251,8 @@
       "id": "LC041",
       "title": "AI가 부른 노래가 인기가요 1위 했다",
       "vidiq_post_id": "8e60a79f-4b2f-4810-bf16-9072ec7c84e4",
-      "status": "publishing"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DgUZUSWFhzC/"
     }
   ]
 }
