@@ -1201,10 +1201,31 @@
       "account": "issue.ap",
       "title": "2027년 달라지는 지원금",
       "slides": 7,
-      "status": "publishing",
+      "status": "published",
       "vidiq_post_id": "8a99af16-5428-4198-98fb-4f95835833fa",
       "source": "moa-pick changes-2027",
-      "run": "2026-11-30-1037"
+      "run": "2026-11-30-1037",
+      "post_url": "https://www.instagram.com/p/DgWV7K0AFBt/"
+    },
+    {
+      "id": "LC048",
+      "account": "legendhumormeme",
+      "title": "이 81세 할머니 사실 김유정",
+      "slides": 6,
+      "status": "scheduled",
+      "publish_at": "2026-12-02T18:30+09:00",
+      "vidiq_post_id": "200ca9a3-95dc-41a7-96c6-4336111476c0",
+      "run": "2026-11-30-1837"
+    },
+    {
+      "id": "LC049",
+      "account": "legendhumormeme",
+      "title": "오후 4시 시작한 공연 자정에 끝났다 (김남길)",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-02T21:30+09:00",
+      "vidiq_post_id": "53ac2ac4-5bb7-4083-805b-f0015c2c9e31",
+      "run": "2026-11-30-1837"
     }
   ],
   "pending_blogs": [
