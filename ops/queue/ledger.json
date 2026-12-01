@@ -1300,6 +1300,44 @@
       "run": "2026-12-01-1337",
       "vidiq_post_id": "62522f31-c216-46e9-b1e6-e20e0fed44d3",
       "post_url": "https://www.instagram.com/p/DgZKBOujSTe/"
+    },
+    {
+      "id": "LC061",
+      "account": "legendhumormeme",
+      "title": "키 176cm 로봇 내년 삼성 공장 출근",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-03T21:30+09:00",
+      "vidiq_post_id": "bb9f7cec-ba7b-488b-b30a-8717bf2e23ce",
+      "blog_id": "2026-11-29_X1",
+      "run": "2026-12-01-1837"
+    },
+    {
+      "id": "LC062",
+      "account": "legendhumormeme",
+      "title": "스페이스X+테슬라 합병? 시총 3.4조 달러",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-04T07:30+09:00",
+      "vidiq_post_id": "4e4f2fc5-f067-4434-a78c-6cf4ddfe1f95",
+      "blog_id": "2026-11-30_X1",
+      "run": "2026-12-01-1837"
+    },
+    {
+      "id": "LC058",
+      "account": "legendhumormeme",
+      "title": "AI 노래 음방 1위에 김재중 인간 존재 가치",
+      "slides": 8,
+      "status": "example_waiting_user",
+      "source": "인스티즈 인기글(커뮤 레이더)"
+    },
+    {
+      "id": "LC059",
+      "account": "legendhumormeme",
+      "title": "64세 김장훈 결정사 갔다",
+      "slides": 7,
+      "status": "example_waiting_user",
+      "source": "네이트판 인기글(커뮤 레이더)"
     }
   ],
   "pending_blogs": [
