@@ -75,6 +75,14 @@ rehearse.
 a hook past 3 seconds, any beat over 4 seconds, a run of beats with nothing
 concrete in them, no loop. Re-run until it is clean.
 
+**4b. Title / first-5-seconds check.** Run `/title-first-five-check` on the
+title, the on-screen text and the first 5 seconds of the script (screen,
+spoken line, caption). The payoff the title promises must be visible in those
+5 seconds; move greetings and background after it. If the verdict is "기대가
+안 보임" or "확인할 자료 부족", fix the opening or narrow the title to what
+the video actually delivers, then re-check. Never invent results or numbers
+to make it pass. Put the verdict in the REEL READY block.
+
 **5. Humanize it.** Run the script through `/ig-human` before showing it. A
 written-sounding line is obvious the moment someone says it out loud.
 
@@ -86,6 +94,7 @@ REEL READY
 hook:       #3 Nobody Tells You, scored 86 STRONG
 length:     28.4s across 9 beats at 165 wpm
 on-screen:  6 cards
+first 5s:   기대가 보임 (0-2s shows the result named in the title)
 humanizer:  4 artefacts stripped, human score 81 PASS
 caption:    run /ig-caption next
 

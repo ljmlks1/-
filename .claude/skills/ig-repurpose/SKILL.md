@@ -62,6 +62,11 @@ If the source is the user's own video, **use the actual footage**. The clip
 where they said the thing, with the real reaction in it, beats a re-record
 every time. Cut on the sentence, not on the breath.
 
+Every reel in the week gets `/title-first-five-check` before it is drafted:
+the clip's first 5 seconds must show what its title promises. Start the clip
+on the payoff moment, not on the lead-in, and narrow any title the clip does
+not actually deliver.
+
 Order across the week so the strongest claim goes first, the story lands
 midweek, and the mechanism goes last, when the people who liked the earlier
 ones are watching for it.
