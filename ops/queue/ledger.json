@@ -1226,6 +1226,36 @@
       "publish_at": "2026-12-02T21:30+09:00",
       "vidiq_post_id": "53ac2ac4-5bb7-4083-805b-f0015c2c9e31",
       "run": "2026-11-30-1837"
+    },
+    {
+      "id": "LC051",
+      "account": "legendhumormeme",
+      "title": "60억 아파트 사는 전현무 진짜 꿈은 따로",
+      "slides": 6,
+      "status": "scheduled",
+      "publish_at": "2026-12-03T07:30+09:00",
+      "vidiq_post_id": "1ed100cd-12a6-457f-b0fd-20206a67bb40",
+      "run": "2026-12-01-1037"
+    },
+    {
+      "id": "LC052",
+      "account": "legendhumormeme",
+      "title": "정가 1360만 원 샤넬 시계 이지혜 515만 원",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-03T12:10+09:00",
+      "vidiq_post_id": "8e58b629-23ec-4b6b-8f50-f671a06afd19",
+      "run": "2026-12-01-1037"
+    },
+    {
+      "id": "LC053",
+      "account": "legendhumormeme",
+      "title": "이혼 1년 린 재혼 조건 술 잘 아는 사람",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-03T18:30+09:00",
+      "vidiq_post_id": "62d4efbc-f65c-4c7c-a845-29b34e1acf85",
+      "run": "2026-12-01-1037"
     }
   ],
   "pending_blogs": [
@@ -1332,7 +1362,8 @@
       "id": "LC050",
       "title": "배우 된 스윙스 페이 보고 깜짝 놀랐다",
       "vidiq_post_id": "968bef43-f485-4762-9ee8-5ef37bc42763",
-      "status": "publishing"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DgYtkmrid4P/"
     }
   ]
 }
