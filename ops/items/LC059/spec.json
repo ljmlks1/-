@@ -1,0 +1,61 @@
+{
+  "brand": "humor",
+  "slug": "humor-kimjanghoon-matchmaking",
+  "cover": {
+    "photo": "/home/user/-/ops/items/LC059/photos/k1.png",
+    "pos": "center 40%",
+    "tag": "예능 / 미우새",
+    "title": "64세 김장훈 결정사 갔다<br>\"초혼 중 <a>최고령</a>이에요?\"",
+    "credit": "사진 · SBS '미운 우리 새끼'"
+  },
+  "pages": [
+    {
+      "photo": "/home/user/-/ops/items/LC059/photos/oldest.jpg",
+      "pos": "center 40%",
+      "cap": "김장훈·영탁",
+      "title": "초혼 중 <a>최고령</a> 고객",
+      "body": "29일 '미우새', 후배 영탁과 결혼정보회사에 간 김장훈.<br>\"64세에도 결정사 오는 사람이 있나요?\"<br>\"초혼 중에서는 제가 최고령인 거죠?\"",
+      "teaser": "재산 공개 →",
+      "credit": "사진 · SBS '미운 우리 새끼'"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC059/photos/money.jpg",
+      "pos": "center 40%",
+      "cap": "김장훈",
+      "title": "재산은 <a>6300만 원</a>",
+      "body": "보증금 3000만 원 + 정산받은 3300만 원.<br>매니저: \"현재 스코어로는<br>매칭이 쉽지 않을 것 같아요\"",
+      "teaser": "가입비는 →",
+      "credit": "사진 · SBS '미운 우리 새끼'"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC059/photos/pricey.jpg",
+      "pos": "center 40%",
+      "cap": "김장훈",
+      "title": "가입비는 <a>\"매우 높은 가격\"</a>",
+      "body": "이유는 조건 때문.<br>\"나이를 또래로 안 보시고 아래로 보시고,<br>자기 분야와 커리어가 확실해야 하고\"",
+      "teaser": "그래도 김장훈은 →",
+      "credit": "사진 · SBS '미운 우리 새끼'"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC059/photos/k6.jpg",
+      "pos": "center 40%",
+      "cap": "김장훈",
+      "title": "\"<a>시니어 우대</a> 없나요?\"",
+      "body": "\"밥 안 해도 된다. 내가 요리를 잘한다\"<br>\"괜찮은 여자를 만난다면 (비용) 상관없어요\"<br>시니어 우대를 묻자 매니저:<br>\"공로 우대 혜택 정도는 제안드려 볼 수 있다\"",
+      "teaser": "마무리는 →",
+      "credit": "사진 · SBS '미운 우리 새끼'"
+    },
+    {
+      "photo": "/home/user/-/ops/items/LC059/photos/first.jpg",
+      "pos": "center 40%",
+      "cap": "김장훈·영탁",
+      "title": "\"뭐든지 <a>1등</a>이 좋은 거야\"",
+      "body": "초혼 최고령이라는 말에 돌아온 한마디(방송 자막)<br>\"뭐든지 1등이 좋은 거야\"<br>64세 김장훈의 결혼 도전, 응원합니다.",
+      "teaser": "",
+      "credit": "사진 · SBS '미운 우리 새끼'"
+    }
+  ],
+  "end": {
+    "body2": "결정사 가본다 vs 자만추, <a>댓글</a>로! 결혼 미루는 친구 태그"
+  }
+}
