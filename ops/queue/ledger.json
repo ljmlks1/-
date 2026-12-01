@@ -1295,10 +1295,11 @@
       "account": "issue.ap",
       "title": "오늘부터 병원비 10%→7% 12월 달라지는 돈",
       "slides": 7,
-      "status": "publishing",
+      "status": "published",
       "blog_id": "2026-12-01_1030",
       "run": "2026-12-01-1337",
-      "vidiq_post_id": "62522f31-c216-46e9-b1e6-e20e0fed44d3"
+      "vidiq_post_id": "62522f31-c216-46e9-b1e6-e20e0fed44d3",
+      "post_url": "https://www.instagram.com/p/DgZKBOujSTe/"
     }
   ],
   "pending_blogs": [
@@ -1417,7 +1418,8 @@
       "id": "LC057",
       "title": "세븐♥이다해 오늘 첫 딸 만난다",
       "vidiq_post_id": "2a729cd5-8331-462b-99ac-2f30a9c868cb",
-      "status": "publishing"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DgZLWvTABZJ/"
     }
   ]
 }
