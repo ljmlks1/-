@@ -1,12 +1,22 @@
 #!/usr/bin/env python3
 """릴스 템플릿 — 이 폼으로 고정, 절대 변형 금지 (사용자 확정 2026-11-24, 굵은 폰트 Noto Sans KR 900, 줄은 항상 한 줄 단위로 맞춤(출처는 \\n으로 줄 나눔, 줄마다 자동 축소), 실제 영상만·이모티콘 금지·캐러셀 슬라이드 사용 금지): 1080x1920 검은 배경, 위 제목 2줄(1줄 흰색 / 2줄 주황), 가운데 원본 영상(비율 유지, 원본 소리 그대로), 아래 출처 한 줄.
 사용: python3 reel.py spec.json out.mp4
-spec = {"src":"원본.mp4","start":22,"dur":30,"line1":"흰 줄","line2":"주황 줄","credit":"영상: NASA"}"""
+spec = {"src":"원본.mp4","start":22,"dur":30,"line1":"흰 줄","line2":"주황 줄","credit":"영상: NASA","check5":{"verdict":"기대가 보임",...}}
+렌더 전 필수: python3 first5.py spec.json → 제목·첫 5초 검사 → spec "check5" 기록 (없으면 중단)."""
 import json, sys, subprocess, pathlib, base64, os, tempfile
 s = json.load(open(sys.argv[1])); out = sys.argv[2]
 import re
 EMO = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D\u2B00-\u2BFF\u2190-\u21FF\u2300-\u23FF]")
 for k in ("line1", "line2", "credit"): s[k] = EMO.sub("", s.get(k, "")).strip()  # 릴스 이모티콘 절대 금지(사용자 확정)
+# 제목·첫 5초 검사 관문 (2026-12-01, ops/REELS.md): first5.py → title-first-five-check → spec "check5" 기록 후에만 렌더.
+# 화면 폼은 그대로, 검사 기록만 확인한다. 예전 릴스 재렌더 등 예외만 REEL_SKIP_CHECK5=1.
+_c5 = s.get("check5") or {}; _v = str(_c5.get("verdict", "")).strip()
+if os.environ.get("REEL_SKIP_CHECK5") != "1":
+    if _v not in ("기대가 보임", "일부만 보임"):
+        sys.exit(f"[check5] 렌더 중단: 제목·첫 5초 검사 판정이 '{_v or '없음'}'. "
+                 "python3 ops/templates/first5.py spec.json 으로 첫 5초를 보고 title-first-five-check 결과를 spec \"check5\"에 넣거나, "
+                 "수정 제목·start 조정 후 다시 검사하세요.")
+    if _v == "일부만 보임": print("[check5] 경고: 첫 5초에 기대가 일부만 보임 — 수정안:", _c5.get("first5_fix", "(없음)"), file=sys.stderr)
 HERE = pathlib.Path(__file__).resolve().parent
 font = lambda w: base64.b64encode((HERE / "fonts" / f"nskr-{w}.woff2").read_bytes()).decode()
 esc = lambda t: str(t).replace("&", "&amp;").replace("<", "&lt;")
