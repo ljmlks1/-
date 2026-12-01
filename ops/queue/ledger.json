@@ -1256,6 +1256,17 @@
       "publish_at": "2026-12-03T18:30+09:00",
       "vidiq_post_id": "62d4efbc-f65c-4c7c-a845-29b34e1acf85",
       "run": "2026-12-01-1037"
+    },
+    {
+      "id": "LC054",
+      "account": "legendhumormeme",
+      "title": "동묘 2만5천 원 아재 패딩 러시아에선 최고 46만 원",
+      "slides": 7,
+      "status": "scheduled",
+      "publish_at": "2026-12-01T15:30+09:00",
+      "vidiq_post_id": "89edb44c-04e5-483c-9153-bfaec34165bf",
+      "blog_id": "2026-11-29_F2",
+      "run": "2026-12-01 사용자 요청"
     }
   ],
   "pending_blogs": [
