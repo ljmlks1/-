@@ -1384,6 +1384,26 @@
    "status": "delivered_waiting_user",
    "blog_id": "2026-12-01_1900",
    "run": "2026-12-02-1337"
+  },
+  {
+   "id": "LC067",
+   "account": "legendhumormeme",
+   "title": "아폴로13 선장 이름 화물선",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-05T09:00+09:00",
+   "blog_id": "2026-11-30_X3",
+   "run": "2026-12-02-1837"
+  },
+  {
+   "id": "LC066",
+   "account": "legendhumormeme",
+   "title": "화사 마이크 관객석",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-05T12:00+09:00",
+   "source": "연예 랭킹",
+   "run": "2026-12-02-1837"
   }
  ],
  "pending_blogs": [
