@@ -1342,6 +1342,15 @@
    "source": "네이트판 인기글(커뮤 레이더)",
    "publish_at": "2026-12-04T15:30+09:00",
    "vidiq_post_id": "b0b39eb2-2dd9-4939-920c-94f35d577dfa"
+  },
+  {
+   "id": "LC063",
+   "account": "legendhumormeme",
+   "title": "전도연 뉴욕비평가협회 아시아 최초 여우주연상",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-02T12:50+09:00",
+   "source": "속보"
   }
  ],
  "pending_blogs": [
@@ -1470,6 +1479,12 @@
    "title": "지창욱♥김지원 열애설 알고 보니 AI 사진",
    "vidiq_post_id": "96f05b82-0aed-4212-a1f1-ed52f0e85dbd",
    "status": "publishing"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "속보",
+   "title": "전도연 NYFCC 아시아 최초 여우주연상",
+   "item": "LC063"
   }
  ]
 }
