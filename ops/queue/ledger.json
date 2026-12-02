@@ -1393,7 +1393,8 @@
    "status": "scheduled",
    "publish_at": "2026-12-05T09:00+09:00",
    "blog_id": "2026-11-30_X3",
-   "run": "2026-12-02-1837"
+   "run": "2026-12-02-1837",
+   "vidiq_post_id": "41ee3597-ab07-4623-bed6-c80c3366097c"
   },
   {
    "id": "LC066",
@@ -1403,7 +1404,8 @@
    "status": "scheduled",
    "publish_at": "2026-12-05T12:00+09:00",
    "source": "연예 랭킹",
-   "run": "2026-12-02-1837"
+   "run": "2026-12-02-1837",
+   "vidiq_post_id": "f965a48c-e0cc-40ab-9d63-ab62d1df7478"
   }
  ],
  "pending_blogs": [
