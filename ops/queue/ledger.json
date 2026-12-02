@@ -1415,7 +1415,28 @@
    "status": "published",
    "source": "사용자 요청",
    "vidiq_post_id": "c130d571-bb1e-41cf-9786-b3abe95d942d",
-   "post_url": "https://www.instagram.com/p/DgcZ17rET6m/"
+   "post_url": "https://www.instagram.com/p/DgcZ17rET6m/",
+   "blog_id": "2026-12-02_X1"
+  },
+  {
+   "id": "LC069",
+   "account": "legendhumormeme",
+   "title": "달 시계 하루 17km 오차",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-05T15:00+09:00",
+   "blog_id": "2026-12-02_X3",
+   "run": "2026-12-03-0837"
+  },
+  {
+   "id": "LC070",
+   "account": "legendhumormeme",
+   "title": "엔비디아 우주 AI 서버",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-05T18:00+09:00",
+   "blog_id": "2026-12-02_X2",
+   "run": "2026-12-03-0837"
   }
  ],
  "pending_blogs": [

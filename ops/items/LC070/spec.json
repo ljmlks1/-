@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-nvidia-space-server",
+"cover":{"photo":"/home/user/-/ops/items/LC070/photos/v3.jpg","pos":"center 50%","tag":"IT / 엔비디아 × 머스크","title":"500kg AI 서버가<br><a>우주로</a> 간다","credit":"이미지 · 엔비디아(조선일보 게재)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC070/photos/v3.jpg","pos":"left 50%","cap":"우주용 AI 서버 '카이버 갤럭시'","title":"GPU <a>72개</a> 싣고 하늘로","body":"엔비디아가 1일(현지) GTC에서 공개.<br>루빈 GPU 72개 + 베라 CPU 36개,<br>지상용 성능 그대로 부피·무게는 3분의 1,<br>무게 약 500kg. 같이 만든 곳은 스페이스X.","teaser":"왜 하필 우주? →","credit":"이미지 · 엔비디아(조선일보 게재)"},
+{"photo":"/home/user/-/ops/items/LC070/photos/v2.jpg","pos":"center 50%","cap":"궤도 AI 연산 상상도","title":"전기 공짜, <a>냉각탑</a> 필요 없음","body":"지상 데이터센터 골칫거리는 전기와 냉각.<br>위성은 100% 태양광, 열은 방열판으로 우주에 버려요.<br>머스크: \"컴퓨팅 자원을 두기에<br>경제적으로 가장 매력적인 곳은 우주\"","teaser":"위성 몇 기냐면 →","credit":"이미지 · 엔비디아(조선일보 게재)"},
+{"photo":"/home/user/-/ops/items/LC070/photos/v4.jpg","pos":"center 50%","cap":"발사대의 팰컨9(자료)","title":"위성 <a>100만 기</a> 허가","body":"스페이스X는 FCC에서 데이터센터용<br>'스타마인드' 위성 최대 100만 기 허가를 받았어요.<br>엔비디아는 내년 카이버 갤럭시를<br>이 위성에 실어 첫 발사할 계획.","teaser":"경쟁자도 있다 →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC070/photos/v1.png","pos":"center 50%","cap":"엔비디아 우주 컴퓨팅","title":"구글도 <a>뛰어들었다</a>","body":"구글: 10월 시험 위성에서 자체 칩(TPU)으로 AI 구동.<br>스타클라우드: 작년 H100 1개로 모델 학습.<br>다만 구글 연구진은 2030년대 중반쯤에야<br>운영비가 지상과 비슷해질 수 있다고 봤어요.","teaser":"","credit":"이미지 · 엔비디아(파이낸셜뉴스 게재)"}],
+"end":{"body2":"우주 데이터센터, 된다 vs 돈낭비 <a>댓글</a>로!"}}

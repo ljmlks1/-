@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-moon-time",
+"cover":{"photo":"/home/user/-/ops/items/LC069/photos/c1.jpg","pos":"center 40%","tag":"과학 / 달 표준시","title":"달에선 시계가 더 빨리 간다<br>그냥 두면 하루 <a>17km</a> 오차","credit":"이미지 · NASA(조선일보 게재)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC069/photos/m5.jpg","pos":"center 50%","cap":"달","title":"하루 <a>56마이크로초</a> 빠르다","body":"중력이 약할수록 시간은 빨리 흘러요(상대성이론).<br>미국 NIST 계산으로 달 시계는 지구보다<br>하루 56.02마이크로초 빨라요.<br>100만분의 56초, 근데 이게 왜 문제냐면","teaser":"17km가 되는 계산 →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC069/photos/m3.jpg","pos":"center 50%","cap":"NASA 심우주 원자시계","title":"시계 1μs 틀리면 <a>300m</a>","body":"GPS는 '전파가 걸린 시간 × 전파 속도'로 거리를 재요.<br>전파는 1초에 약 30만km.<br>시계가 100만분의 1초 틀리면 약 300m,<br>하루 56μs면 약 17km 엇나가요.","teaser":"아폴로 땐 어떻게? →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC069/photos/m4.jpg","pos":"center 30%","cap":"아폴로 11호 (1969)","title":"아폴로 땐 <a>휴스턴 시간</a>","body":"달에 잠깐 머물다 왔던 아폴로 우주인들은<br>휴스턴 관제센터에 맞춰 미국 중부 시간을 썼어요.<br>그런데 NASA·ESA가 2029년<br>달 궤도에 항법 위성(달 GPS)을 띄울 계획.","teaser":"그래서 싸움 중 →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC069/photos/m2.jpg","pos":"center 40%","cap":"아르테미스 3호 승무원 훈련","title":"기준점은 어디? <a>두 편</a>으로 갈렸다","body":"국제도량형총회가 10월 달 표준시 결의안은 채택.<br>기준점은 못 정했어요.<br>달 표면 기준(NASA·JAXA·중국) vs<br>달 중심 기준(천문학자·계량학자).","teaser":"","credit":"사진 · NASA"}],
+"end":{"body2":"달 표준시, 표면 기준 vs 중심 기준 <a>댓글</a>로!"}}
