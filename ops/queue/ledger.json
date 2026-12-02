@@ -1423,20 +1423,22 @@
    "account": "legendhumormeme",
    "title": "달 시계 하루 17km 오차",
    "slides": 6,
-   "status": "scheduled",
+   "status": "blocked_reconnect",
    "publish_at": "2026-12-05T15:00+09:00",
    "blog_id": "2026-12-02_X3",
-   "run": "2026-12-03-0837"
+   "run": "2026-12-03-0837",
+   "vidiq_post_id": "5e176c4e-1a21-454a-953e-ec2136ff34bb"
   },
   {
    "id": "LC070",
    "account": "legendhumormeme",
    "title": "엔비디아 우주 AI 서버",
    "slides": 6,
-   "status": "scheduled",
+   "status": "blocked_reconnect",
    "publish_at": "2026-12-05T18:00+09:00",
    "blog_id": "2026-12-02_X2",
-   "run": "2026-12-03-0837"
+   "run": "2026-12-03-0837",
+   "vidiq_post_id": "65848fc7-6017-4718-a631-f756b29d8208"
   }
  ],
  "pending_blogs": [
