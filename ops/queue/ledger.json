@@ -1412,9 +1412,10 @@
    "account": "legendhumormeme",
    "title": "워런 버핏 별세",
    "slides": 6,
-   "status": "submitted",
+   "status": "published",
    "source": "사용자 요청",
-   "vidiq_post_id": "c130d571-bb1e-41cf-9786-b3abe95d942d"
+   "vidiq_post_id": "c130d571-bb1e-41cf-9786-b3abe95d942d",
+   "post_url": "https://www.instagram.com/p/DgcZ17rET6m/"
   }
  ],
  "pending_blogs": [
@@ -1550,6 +1551,13 @@
    "title": "전도연 NYFCC 아시아 최초 여우주연상",
    "item": "LC063",
    "post_url": "https://www.instagram.com/p/DgboO58jUy1/"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "속보",
+   "title": "워런 버핏 별세(사용자 요청)",
+   "item": "LC068",
+   "post_url": "https://www.instagram.com/p/DgcZ17rET6m/"
   }
  ]
 }
