@@ -1374,6 +1374,15 @@
    "blog_id": "2026-12-01_X2",
    "run": "2026-12-02-1337",
    "vidiq_post_id": "017239b2-55b3-489b-ad6f-21bb0734abc0"
+  },
+  {
+   "id": "IC048",
+   "account": "issue.ap",
+   "title": "종부세 실거주 14억·비거주 12억",
+   "slides": 6,
+   "status": "delivered_waiting_user",
+   "blog_id": "2026-12-01_1900",
+   "run": "2026-12-02-1337"
   }
  ],
  "pending_blogs": [
