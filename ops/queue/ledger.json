@@ -1330,7 +1330,8 @@
    "slides": 8,
    "status": "scheduled",
    "source": "인스티즈 인기글(커뮤 레이더)",
-   "publish_at": "2026-12-04T12:10+09:00"
+   "publish_at": "2026-12-04T12:10+09:00",
+   "vidiq_post_id": "2499e8f7-7e3f-4377-b99a-e67e4b1a113a"
   },
   {
    "id": "LC059",
@@ -1339,7 +1340,8 @@
    "slides": 7,
    "status": "scheduled",
    "source": "네이트판 인기글(커뮤 레이더)",
-   "publish_at": "2026-12-04T15:30+09:00"
+   "publish_at": "2026-12-04T15:30+09:00",
+   "vidiq_post_id": "b0b39eb2-2dd9-4939-920c-94f35d577dfa"
   }
  ],
  "pending_blogs": [
