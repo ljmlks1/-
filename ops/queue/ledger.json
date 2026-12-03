@@ -1232,11 +1232,12 @@
    "account": "legendhumormeme",
    "title": "60억 아파트 사는 전현무 진짜 꿈은 따로",
    "slides": 6,
-   "status": "reposted_after_reconnect",
+   "status": "published",
    "publish_at": "2026-12-03T07:30+09:00",
    "vidiq_post_id": "1ed100cd-12a6-457f-b0fd-20206a67bb40",
    "run": "2026-12-01-1037",
-   "note": "07:30 실패(연결 만료) → 12/3 오후 즉시 재게시"
+   "note": "07:30 실패(연결 만료) → 12/3 오후 즉시 재게시",
+   "post_url": "https://www.instagram.com/p/DgeW4nfgMta/"
   },
   {
    "id": "LC052",
@@ -1447,9 +1448,11 @@
    "account": "legendhumormeme",
    "title": "종부세 실거주 14억 국회 통과",
    "slides": 6,
-   "status": "posting_now",
+   "status": "scheduled",
    "blog_id": "2026-12-01_1900",
-   "source": "IC048 교체(사용자 요청)"
+   "source": "IC048 교체(사용자 요청)",
+   "publish_at": "2026-12-03T16:40+09:00",
+   "vidiq_post_id": "20e2ca56-5e6f-495c-afdb-f27b4c4d587b"
   }
  ],
  "pending_blogs": [
