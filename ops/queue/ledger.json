@@ -1453,6 +1453,14 @@
    "source": "IC048 교체(사용자 요청)",
    "publish_at": "2026-12-03T16:40+09:00",
    "vidiq_post_id": "20e2ca56-5e6f-495c-afdb-f27b4c4d587b"
+  },
+  {
+   "id": "IC049",
+   "account": "issue.ap",
+   "title": "서울 아파트값 95주 만에 하락",
+   "slides": 6,
+   "status": "delivered_waiting_user",
+   "route": "upload-post"
   }
  ],
  "pending_blogs": [
