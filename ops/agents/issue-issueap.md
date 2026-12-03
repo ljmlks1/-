@@ -64,3 +64,9 @@
 - 엔딩·캡션에 CTA 2개 이상: 저장/공유("○○한테 보내기"), 댓글 질문(찬반·내 경험), 친구 태그, 팔로우("매일 ○○ 정리").
 - 캡션 첫 줄 = 더보기 전에 끝나는 훅. 해시태그는 검색량 큰 인물명·사건명 위주.
 - 한계: 없는 사실·조작 수치·가짜 인용은 쓰지 않는다(들키면 계정 신뢰·도달 하락). 과장은 표현으로, 사실은 그대로.
+
+## 게시 경로 변경 (2026-12-03, 사용자 지시 "이슈압축은 upload post로 올려")
+- @issue.ap 게시는 vidIQ가 아니라 Upload-Post MCP로 한다.
+- upload_photos(user "default", platforms ["instagram"] 만, photosPathsOrUrls = raw.githubusercontent.com/ljmlks1/-/<SHA>/ops/items/<ID>/*.jpg 순서대로, title=캡션). default 프로필에 TikTok·YouTube·LinkedIn도 있으니 platforms는 반드시 instagram 하나만.
+- 사용자 '올려' 후: confirmed 없이 미리보기 → confirmed:true로 게시 → get_status로 완료·링크 확인. 예약은 scheduledDate+timezone "Asia/Seoul".
+- 유머밈(@legendhumormeme)은 계속 vidIQ.
