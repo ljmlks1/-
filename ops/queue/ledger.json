@@ -1383,7 +1383,7 @@
    "account": "issue.ap",
    "title": "종부세 실거주 14억·비거주 12억",
    "slides": 6,
-   "status": "delivered_waiting_user",
+   "status": "replaced_by_LC071",
    "blog_id": "2026-12-01_1900",
    "run": "2026-12-02-1337"
   },
@@ -1441,6 +1441,15 @@
    "blog_id": "2026-12-02_X2",
    "run": "2026-12-03-0837",
    "vidiq_post_id": "65848fc7-6017-4718-a631-f756b29d8208"
+  },
+  {
+   "id": "LC071",
+   "account": "legendhumormeme",
+   "title": "종부세 실거주 14억 국회 통과",
+   "slides": 6,
+   "status": "posting_now",
+   "blog_id": "2026-12-01_1900",
+   "source": "IC048 교체(사용자 요청)"
   }
  ],
  "pending_blogs": [
