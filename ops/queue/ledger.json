@@ -1459,8 +1459,17 @@
    "account": "issue.ap",
    "title": "서울 아파트값 95주 만에 하락",
    "slides": 6,
-   "status": "delivered_waiting_user",
+   "status": "replaced_by_LC072",
    "route": "upload-post"
+  },
+  {
+   "id": "LC072",
+   "account": "legendhumormeme",
+   "title": "서울 아파트값 95주 만에 하락",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-05T23:00+09:00",
+   "source": "IC049 교체(사용자 요청)"
   }
  ],
  "pending_blogs": [
