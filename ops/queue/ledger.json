@@ -1232,10 +1232,11 @@
    "account": "legendhumormeme",
    "title": "60억 아파트 사는 전현무 진짜 꿈은 따로",
    "slides": 6,
-   "status": "scheduled",
+   "status": "reposted_after_reconnect",
    "publish_at": "2026-12-03T07:30+09:00",
    "vidiq_post_id": "1ed100cd-12a6-457f-b0fd-20206a67bb40",
-   "run": "2026-12-01-1037"
+   "run": "2026-12-01-1037",
+   "note": "07:30 실패(연결 만료) → 12/3 오후 즉시 재게시"
   },
   {
    "id": "LC052",
@@ -1243,9 +1244,10 @@
    "title": "정가 1360만 원 샤넬 시계 이지혜 515만 원",
    "slides": 7,
    "status": "scheduled",
-   "publish_at": "2026-12-03T12:10+09:00",
+   "publish_at": "2026-12-03T20:00+09:00",
    "vidiq_post_id": "8e58b629-23ec-4b6b-8f50-f671a06afd19",
-   "run": "2026-12-01-1037"
+   "run": "2026-12-01-1037",
+   "note": "12:10 실패(연결 만료) → 20:00 재예약"
   },
   {
    "id": "LC053",
@@ -1423,7 +1425,7 @@
    "account": "legendhumormeme",
    "title": "달 시계 하루 17km 오차",
    "slides": 6,
-   "status": "blocked_reconnect",
+   "status": "scheduled",
    "publish_at": "2026-12-05T15:00+09:00",
    "blog_id": "2026-12-02_X3",
    "run": "2026-12-03-0837",
@@ -1434,7 +1436,7 @@
    "account": "legendhumormeme",
    "title": "엔비디아 우주 AI 서버",
    "slides": 6,
-   "status": "blocked_reconnect",
+   "status": "scheduled",
    "publish_at": "2026-12-05T18:00+09:00",
    "blog_id": "2026-12-02_X2",
    "run": "2026-12-03-0837",
