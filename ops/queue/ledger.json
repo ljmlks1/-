@@ -1471,6 +1471,26 @@
    "publish_at": "2026-12-05T23:00+09:00",
    "source": "IC049 교체(사용자 요청)",
    "vidiq_post_id": "aa36ac4d-e833-4f36-b7b0-d1cf99783867"
+  },
+  {
+   "id": "LC073",
+   "account": "legendhumormeme",
+   "title": "오픈AI 초지능 상한",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-06T09:30+09:00",
+   "blog_id": "2026-12-01_X1",
+   "run": "2026-12-03-1837"
+  },
+  {
+   "id": "LC074",
+   "account": "legendhumormeme",
+   "title": "박정수 유퀴즈 갑상샘암",
+   "slides": 6,
+   "status": "scheduled",
+   "publish_at": "2026-12-06T12:30+09:00",
+   "source": "연예 랭킹",
+   "run": "2026-12-03-1837"
   }
  ],
  "pending_blogs": [
