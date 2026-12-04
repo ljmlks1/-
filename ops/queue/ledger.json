@@ -1510,6 +1510,15 @@
    "publish_at": "2026-12-06T18:30+09:00",
    "status": "scheduled",
    "vidiq_post_id": "84a2d6ab-c229-4394-b01b-58c201d8a61a"
+  },
+  {
+   "id": "LC077",
+   "title": "AI 가수 머무르 인기가요 1위",
+   "blog_id": "2026-12-01_X3",
+   "publish_at": "2026-12-06T21:30+09:00",
+   "status": "drafted_awaiting_publish",
+   "vidiq_post_id": "fac42829-44b1-4e61-bd7c-dbd686c3eb6c",
+   "revision": "f57cf5db"
   }
  ],
  "pending_blogs": [
