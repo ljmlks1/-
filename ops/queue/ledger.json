@@ -1516,7 +1516,7 @@
    "title": "AI 가수 머무르 인기가요 1위",
    "blog_id": "2026-12-01_X3",
    "publish_at": "2026-12-06T21:30+09:00",
-   "status": "drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "fac42829-44b1-4e61-bd7c-dbd686c3eb6c",
    "revision": "f57cf5db"
   },
@@ -1525,7 +1525,7 @@
    "title": "하하·별 옥문아 셋째·정관수술·김종국 유니콘설",
    "blog_id": null,
    "publish_at": "2026-12-07T07:30+09:00",
-   "status": "drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "d009330c-810d-4d7d-92f9-1865098bc75c",
    "revision": "1d4e1c2c"
   }
