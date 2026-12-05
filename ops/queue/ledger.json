@@ -1695,8 +1695,17 @@
    "id": "EV1205MB",
    "vidiq_post_id": "76429f89-03b1-4086-bdc8-b96ef4c95bb9",
    "revision": "39c662d7",
-   "status": "drafted_awaiting_publish",
-   "post_url": null
+   "status": "scheduled",
+   "post_url": null,
+   "publish_at": "2026-12-06T11:00+09:00"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "로또",
+   "program": "로또 1253회",
+   "title": "6 12 16 20 32 41 +18, 1등 16명 16.81억",
+   "id": "LOTTO1253",
+   "post_url": "https://www.instagram.com/p/DgkQeJjlLxc/"
   }
  ]
 }
