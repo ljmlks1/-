@@ -1534,7 +1534,7 @@
    "title": "다이어울프 새끼 베어·고스트",
    "blog_id": "2026-12-04_F1",
    "publish_at": "2026-12-07T12:10+09:00",
-   "status": "drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "af592de3-bb6a-4957-bd01-ee8563c50a86",
    "revision": "571eb3e6"
   },
@@ -1543,7 +1543,7 @@
    "title": "NASA 달 바퀴 중고장터",
    "blog_id": "2026-12-04_X2",
    "publish_at": "2026-12-07T15:30+09:00",
-   "status": "drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "4eb67be8-70e7-48b0-9b4c-0bc68b38c8ae",
    "revision": "0fce8643"
   }
