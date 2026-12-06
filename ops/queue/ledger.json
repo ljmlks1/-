@@ -1555,6 +1555,24 @@
    "publish_at": "2026-12-07T18:30+09:00",
    "status": "scheduled",
    "vidiq_post_id": "04a3583a-bfc8-45fe-9eb7-74a64b6a2851"
+  },
+  {
+   "id": "LC082",
+   "account": "legendhumormeme",
+   "topic": "AI부업 론 13만원→4억",
+   "blog": "2026-12-05_F2",
+   "publishAt": "2026-12-07T21:30+09:00",
+   "postId": "95973d92-1a0c-4391-b18a-2e9260ffc0b8",
+   "status": "drafted_awaiting_publish"
+  },
+  {
+   "id": "LC083",
+   "account": "legendhumormeme",
+   "topic": "물곰 세포 비밀(네이처)",
+   "blog": "2026-12-04_X3",
+   "publishAt": "2026-12-08T07:30+09:00",
+   "postId": "5d5ec727-9056-44e9-a600-1ff3938e021d",
+   "status": "drafted_awaiting_publish"
   }
  ],
  "pending_blogs": [
