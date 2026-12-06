@@ -1563,7 +1563,7 @@
    "blog": "2026-12-05_F2",
    "publishAt": "2026-12-07T21:30+09:00",
    "postId": "95973d92-1a0c-4391-b18a-2e9260ffc0b8",
-   "status": "drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "LC083",
@@ -1572,7 +1572,7 @@
    "blog": "2026-12-04_X3",
    "publishAt": "2026-12-08T07:30+09:00",
    "postId": "5d5ec727-9056-44e9-a600-1ff3938e021d",
-   "status": "drafted_awaiting_publish"
+   "status": "scheduled"
   }
  ],
  "pending_blogs": [
