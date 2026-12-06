@@ -1546,6 +1546,15 @@
    "status": "scheduled",
    "vidiq_post_id": "4eb67be8-70e7-48b0-9b4c-0bc68b38c8ae",
    "revision": "0fce8643"
+  },
+  {
+   "id": "LC081",
+   "title": "동남아 메탄올 술 경고(발리 2009·라오스 2024)",
+   "blog_id": null,
+   "source": "user IG link global_story_kr DgjkRLRpeLu",
+   "publish_at": "2026-12-07T18:30+09:00",
+   "status": "scheduled",
+   "vidiq_post_id": "04a3583a-bfc8-45fe-9eb7-74a64b6a2851"
   }
  ],
  "pending_blogs": [
@@ -1732,9 +1741,9 @@
    "title": "아일릿 체포하겠어 6552점",
    "id": "EV1206IG",
    "vidiq_post_id": "c740b6f8-1f80-4b41-8025-46408cbfe0a5",
-   "revision": "ec7b651b",
-   "status": "drafted_awaiting_publish",
-   "publish_at": "2026-12-06T19:40+09:00"
+   "revision": "0a4824ff",
+   "status": "scheduled",
+   "publish_at": "2026-12-06T22:30+09:00"
   }
  ]
 }
