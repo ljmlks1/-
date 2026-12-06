@@ -1744,6 +1744,15 @@
    "revision": "0a4824ff",
    "status": "scheduled",
    "publish_at": "2026-12-06T22:30+09:00"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "속보",
+   "title": "음문석 AAA 공개 프러포즈 김하얀",
+   "id": "BK1206",
+   "vidiq_post_id": "e0527ec0-c96b-41f8-bf7a-5e779a612797",
+   "publish_at": "2026-12-06T23:30+09:00",
+   "status": "scheduled"
   }
  ]
 }
