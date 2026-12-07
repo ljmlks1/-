@@ -1601,6 +1601,24 @@
    "blog_id": "2026-12-05_1900",
    "run": "2026-12-07-1337",
    "route": "upload-post"
+  },
+  {
+   "id": "LC086",
+   "account": "legendhumormeme",
+   "title": "AI가 다 만든 노래, 이제 유튜브에서 구독료 0원",
+   "blog_id": "2026-12-06_X2",
+   "publish_at": "2026-12-08T18:30+09:00",
+   "vidiq_post_id": "9f434a8d-b5a1-46db-a287-d8e843bd6d5e",
+   "status": "scheduled"
+  },
+  {
+   "id": "LC087",
+   "account": "legendhumormeme",
+   "title": "한국 억만장자 1년 만에 31명→52명",
+   "blog_id": "2026-12-05_F1",
+   "publish_at": "2026-12-08T21:30+09:00",
+   "vidiq_post_id": "07032557-c5a9-4e14-bd97-ad00f571a01f",
+   "status": "scheduled"
   }
  ],
  "pending_blogs": [
