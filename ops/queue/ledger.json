@@ -1573,6 +1573,24 @@
    "publishAt": "2026-12-08T07:30+09:00",
    "postId": "5d5ec727-9056-44e9-a600-1ff3938e021d",
    "status": "scheduled"
+  },
+  {
+   "id": "LC084",
+   "account": "legendhumormeme",
+   "title": "말 한마디 없이 토스트만 구웠는데 1,580만 뷰",
+   "blog_id": "2026-12-06_F1",
+   "publish_at": "2026-12-08T12:10+09:00",
+   "vidiq_post_id": "15c32a1e-7a68-41da-a42a-b7495a789a20",
+   "status": "scheduled"
+  },
+  {
+   "id": "LC085",
+   "account": "legendhumormeme",
+   "title": "2년 전 목성 간다던 탐사선이 지구로 유턴?",
+   "blog_id": "2026-12-05_X3",
+   "publish_at": "2026-12-08T15:30+09:00",
+   "vidiq_post_id": "3028c63e-cb8b-4993-8104-61c13c8b67b0",
+   "status": "scheduled"
   }
  ],
  "pending_blogs": [
