@@ -1591,6 +1591,16 @@
    "publish_at": "2026-12-08T15:30+09:00",
    "vidiq_post_id": "3028c63e-cb8b-4993-8104-61c13c8b67b0",
    "status": "scheduled"
+  },
+  {
+   "id": "IC050",
+   "account": "issue.ap",
+   "title": "월급에서 꼬박꼬박 뗐는데 내 연금은 0원? 13만 명 날벼락",
+   "slides": 6,
+   "status": "sent_awaiting_upload",
+   "blog_id": "2026-12-05_1900",
+   "run": "2026-12-07-1337",
+   "route": "upload-post"
   }
  ],
  "pending_blogs": [
