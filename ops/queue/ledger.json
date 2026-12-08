@@ -1646,6 +1646,35 @@
    "revision": "09880f3c",
    "status": "scheduled",
    "threads_upload_post_job": "aae3b75b02b0424bafd9e411e32c67ee"
+  },
+  {
+   "id": "LC090",
+   "account": "legendhumormeme",
+   "title": "32살까지 결혼한 남자 83년생 4명→92년생 2명",
+   "blog_id": "2026-12-08_F2",
+   "publish_at": "2026-12-09T15:30+09:00",
+   "vidiq_post_id": "d683cd6d-c342-4245-a0a2-cddd2546c425",
+   "threads_upload_post_job": "d04ab17153b647ce93842dc8da3b794c",
+   "status": "scheduled"
+  },
+  {
+   "id": "LC091",
+   "account": "legendhumormeme",
+   "title": "100년 수학 난제 마지막 빈칸 AI가 채웠다?",
+   "blog_id": "2026-12-06_X1",
+   "publish_at": "2026-12-09T18:30+09:00",
+   "vidiq_post_id": "4cad4be0-2d94-4562-b54a-381b4e7e0b53",
+   "threads_upload_post_job": "8b0a9a64554f4fc28d84add2678b7402",
+   "status": "scheduled"
+  },
+  {
+   "id": "IC051",
+   "account": "issue.ap",
+   "title": "집값은 꺾였는데 전셋값은 올해만 9.68%↑ 갱신권 안 쓰면 12%",
+   "blog_id": "2026-12-07_1030",
+   "run": "2026-12-08-1337",
+   "route": "upload-post",
+   "status": "sent_awaiting_upload"
   }
  ],
  "pending_blogs": [
