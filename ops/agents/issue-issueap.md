@@ -74,3 +74,5 @@
 ## 쓰레드 동시 게시 (2026-12-08 사용자 지시, 오늘부터)
 - Upload-Post upload_photos의 platforms를 ["instagram","threads"]로(default 프로필에 이슈압축 Threads 연결 후). Threads 캡션은 platformOptions.threadsTitle로 500자 이내 버전.
 - 연결 전에는 instagram만, 연결 링크 https://app.upload-post.com/manage-users 안내.
+
+- (2026-12-08) 현재 default 프로필의 threads는 유머밈 계정이다. 이슈압축 쓰레드는 별도 Upload-Post 프로필에 연결해야 함(미연결). 연결 전에는 이슈압축 게시에 threads를 넣지 않는다.

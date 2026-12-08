@@ -116,5 +116,6 @@
 - 운영 방향: ① 매주 게시물별 도달·저장·공유 확인(인사이트) → 잘 된 유형·시간대 2배로 ② 공유를 부르는 소재 우선(황당·반전·공감·연예 실시간 화제) ③ 표지 1초 훅·첫 장 정답 숨기기·마지막 장 친구 태그 ④ 화제 터지면 속보 즉시 대응 ⑤ 같은 포맷 시리즈화(음방 1위, 로또, 예능 픽).
 
 ## 쓰레드 동시 게시 (2026-12-08 사용자 지시 "이슈압축이랑 유머밈어워드 쓰레드도 같이 올리자", "오늘부터")
-- 유머밈 게시 때 vidIQ draft_create에 THREADS 목적지(유머밈 쓰레드 계정 platformAccountId)를 같이 넣는다. 캡션은 500자 이내로 줄인 버전을 Threads text로, 이미지 최대 20장.
-- 쓰레드 계정 연결 전(vidiq_social_account_list THREADS 비어 있음)에는 인스타만 올리고 연결을 요청한다.
+- (확정 2026-12-08 "캐러셀 올릴때마다 쓰레드 다 올려") 유머밈 쓰레드(@legendhumormeme)는 Upload-Post 'default' 프로필에 연결됨(vidIQ엔 없음).
+- 인스타(vidIQ) 예약·게시할 때마다 같은 이미지·같은 시각으로 Upload-Post upload_photos(user "default", platforms ["threads"] 만!, scheduledDate+timezone "Asia/Seoul", 즉시 게시면 confirmed:true)도 같이 건다. default 프로필의 instagram은 issue.ap이므로 platforms에 instagram 넣지 말 것.
+- Threads 캡션은 500자 이내 요약(해시태그 생략 가능).
