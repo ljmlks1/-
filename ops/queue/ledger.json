@@ -1675,6 +1675,28 @@
    "run": "2026-12-08-1337",
    "route": "upload-post",
    "status": "sent_awaiting_upload"
+  },
+  {
+   "id": "LC092",
+   "account": "legendhumormeme",
+   "title": "해킹 한 번에 전 세계 공장 15곳 멈췄다",
+   "blog_id": "2026-12-07_X1",
+   "publish_at": "2026-12-09T21:30+09:00",
+   "vidiq_post_id": "6a3e52a0-62c6-45a8-9c2e-d73a885109f6",
+   "revision": "3e577ae8",
+   "threads_upload_post_job": "87706a638e9a42d583215057b5e4cb74",
+   "status": "ig_drafted_awaiting_publish"
+  },
+  {
+   "id": "LC093",
+   "account": "legendhumormeme",
+   "title": "미국 주식, 점심시간에도 정규 거래소로",
+   "blog_id": "2026-12-06_F2",
+   "publish_at": "2026-12-10T07:30+09:00",
+   "vidiq_post_id": "e61288a3-aa29-4afe-8889-70027b38a2e7",
+   "revision": "ce053e3e",
+   "threads_upload_post_job": "e76809f122ba4e6d93a2e62f59a2979c",
+   "status": "ig_drafted_awaiting_publish"
   }
  ],
  "pending_blogs": [
