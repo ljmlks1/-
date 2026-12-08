@@ -1,0 +1,9 @@
+{"brand":"humor","slug":"humor-ai-poincare",
+"cover":{"photo":"/home/user/-/ops/items/LC091/photos/sbs_001.jpg","pos":"center 50%","tag":"과학 / AI vs 수학자","title":"100년 넘은 수학 난제<br>마지막 빈칸을<br><a>AI가 채웠다?</a>","credit":"이미지 · SBS 스브스프리미엄(오그랲)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC091/photos/bust.png","pos":"center 40%","cap":"앙리 푸앵카레 흉상(1909)","title":"1904년의 <a>질문</a>","body":"프랑스 수학자 푸앵카레가 1904년에 던진 질문.<br>“모든 고리가 한 점으로 줄어드는 닫힌 공간이면<br>결국 구면과 같은 모양인가?”<br>3차원 버전은 밀레니엄 문제 7개 중 하나.","teaser":"고무줄로 설명하면 →","credit":"사진 · 동아사이언스"},
+{"photo":"/home/user/-/ops/items/LC091/photos/donut.png","pos":"center 50%","cap":"도넛 위의 고리","title":"공 vs <a>도넛</a>","body":"공 표면에 두른 고무줄은 쭉 밀면 한 점으로 줄어듦.<br>도넛 구멍을 통과해 감은 고리는 아무리 해도 못 줄임.<br>이 차이로 ‘모양’을 구분하자는 게 핵심 아이디어.","teaser":"100년 동안 누가 풀었냐면 →","credit":"이미지 · 동아사이언스"},
+{"photo":"/home/user/-/ops/items/LC091/photos/sbs_002.jpg","pos":"center 50%","cap":"AI의 잇단 수학 도전","title":"딱 <a>하나</a> 남아 있던 문제","body":"5차원 이상(1961), 4차원(1982), 3차원은 페렐만(2002~03)이 증명.<br>페렐만은 상금까지 거절한 걸로 유명.<br>마지막 남은 게 ‘4차원 매끄러운’ 버전.<br>오픈AI: 우리 AI가 이걸 반증했다(12월 4일 발표).","teaser":"근데 진짜냐면 →","credit":"이미지 · SBS 스브스프리미엄(오그랲)"},
+{"photo":"/home/user/-/ops/items/LC091/photos/epa.jpg","pos":"center 50%","cap":"자료사진 · 앤트로픽 ‘클로드’","title":"경쟁사도 <a>비슷한 결과</a>","body":"AI가 구면과 같은 듯 다른 4차원 공간(이국적 구면)을 무한히 만들었다는 주장.<br>앤트로픽 소속 수학자도 비슷한 결과를 얻었지만 공개는 안 했다고.<br>스탠퍼드 마놀레스쿠 교수: 새 아이디어가 있다면서도<br>기존 후보와 얼마나 다른지는 아직 불분명.","teaser":"그래서 믿어도 되냐면 →","credit":"사진 · EPA/연합뉴스(헤럴드경제)"},
+{"photo":"/home/user/-/ops/items/LC091/photos/sbs_005.jpg","pos":"center 50%","cap":"자료 · AI의 수학 도전(리만 가설 편)","title":"아직은 <a>검증 대기</a>","body":"논문 원고 6편 공개, 독립 검증 전 단계.<br>수학에서 ‘풀었다’는 다른 수학자들이 한 줄씩 확인해야 확정.<br>검증엔 몇 달~몇 년.<br>그래도 AI가 수학 최전선에서 반례를 만드는 시대가 옴.","teaser":"","credit":"이미지 · SBS 스브스프리미엄(오그랲)"}],
+"end":{"body2":"AI가 수학자 이긴다 vs 아직 멀었다 <a>댓글</a>로! 수포자 친구 태그"}}
