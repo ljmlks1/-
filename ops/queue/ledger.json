@@ -1705,6 +1705,29 @@
    "source": "user image (FACT SHEET)",
    "route": "upload-post",
    "status": "sent_awaiting_upload"
+  },
+  {
+   "id": "LC094",
+   "account": "legendhumormeme",
+   "title": "사진 한 장에 별이 3억 개, NASA 로먼 첫 사진",
+   "blog_id": "2026-12-08_F3",
+   "blog_id_also": "2026-12-08_X2",
+   "publish_at": "2026-12-10T12:10+09:00",
+   "vidiq_post_id": "48bb2996-60b9-415f-a879-bf8b85c4bf49",
+   "revision": "6afb503c",
+   "threads_upload_post_job": "43df584a7fa44e8b984341ff211adb91",
+   "status": "ig_drafted_awaiting_publish"
+  },
+  {
+   "id": "LC095",
+   "account": "legendhumormeme",
+   "title": "사장이 같은데 합병이 깨졌다? 테슬라·스페이스X",
+   "blog_id": "2026-12-08_X1",
+   "publish_at": "2026-12-10T15:30+09:00",
+   "vidiq_post_id": "5404a734-68bf-48f5-a204-4925809c4a6a",
+   "revision": "d261c863",
+   "threads_upload_post_job": "8289c3ec881041838ee988c308885c7f",
+   "status": "ig_drafted_awaiting_publish"
   }
  ],
  "pending_blogs": [
