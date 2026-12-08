@@ -1697,6 +1697,14 @@
    "revision": "ce053e3e",
    "threads_upload_post_job": "e76809f122ba4e6d93a2e62f59a2979c",
    "status": "ig_drafted_awaiting_publish"
+  },
+  {
+   "id": "IC052",
+   "account": "issue.ap",
+   "title": "팩트체크: 이제 중국인도 한국 정치활동 가능?",
+   "source": "user image (FACT SHEET)",
+   "route": "upload-post",
+   "status": "sent_awaiting_upload"
   }
  ],
  "pending_blogs": [
