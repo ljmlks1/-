@@ -70,3 +70,7 @@
 - upload_photos(user "default", platforms ["instagram"] 만, photosPathsOrUrls = raw.githubusercontent.com/ljmlks1/-/<SHA>/ops/items/<ID>/*.jpg 순서대로, title=캡션). default 프로필에 TikTok·YouTube·LinkedIn도 있으니 platforms는 반드시 instagram 하나만.
 - 사용자 '올려' 후: confirmed 없이 미리보기 → confirmed:true로 게시 → get_status로 완료·링크 확인. 예약은 scheduledDate+timezone "Asia/Seoul".
 - 유머밈(@legendhumormeme)은 계속 vidIQ.
+
+## 쓰레드 동시 게시 (2026-12-08 사용자 지시, 오늘부터)
+- Upload-Post upload_photos의 platforms를 ["instagram","threads"]로(default 프로필에 이슈압축 Threads 연결 후). Threads 캡션은 platformOptions.threadsTitle로 500자 이내 버전.
+- 연결 전에는 instagram만, 연결 링크 https://app.upload-post.com/manage-users 안내.
