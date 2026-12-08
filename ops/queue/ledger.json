@@ -1597,10 +1597,12 @@
    "account": "issue.ap",
    "title": "월급에서 꼬박꼬박 뗐는데 내 연금은 0원? 13만 명 날벼락",
    "slides": 6,
-   "status": "sent_awaiting_upload",
+   "status": "published",
    "blog_id": "2026-12-05_1900",
    "run": "2026-12-07-1337",
-   "route": "upload-post"
+   "route": "upload-post",
+   "post_url": "https://www.instagram.com/p/Dgq62TsCAwR/",
+   "upload_post_request_id": "7aa77a077bea4244ab8fc58d903387f4"
   },
   {
    "id": "LC086",
@@ -1628,7 +1630,7 @@
    "publish_at": "2026-12-09T07:30+09:00",
    "vidiq_post_id": "3f1d06cf-0eee-469f-abde-57db6e2930a0",
    "revision": "6fb8962b",
-   "status": "drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "LC088",
@@ -1638,7 +1640,7 @@
    "publish_at": "2026-12-09T12:10+09:00",
    "vidiq_post_id": "88effc41-badf-4cd7-82a9-9e647c8ce2e4",
    "revision": "09880f3c",
-   "status": "drafted_awaiting_publish"
+   "status": "scheduled"
   }
  ],
  "pending_blogs": [
@@ -1858,7 +1860,8 @@
    "title": "10년 만에 돌아온 클라라, 첫 고민이 새치?",
    "postId": "7b3a924d-3ce7-4b83-979c-94875da038f7",
    "revision": "5bd6f7f1",
-   "status": "drafted_awaiting_publish"
+   "status": "published",
+   "post_url": "https://www.instagram.com/p/Dgq6xrxiSsY/"
   }
  ]
 }
