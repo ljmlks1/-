@@ -1619,6 +1619,26 @@
    "publish_at": "2026-12-08T21:30+09:00",
    "vidiq_post_id": "07032557-c5a9-4e14-bd97-ad00f571a01f",
    "status": "scheduled"
+  },
+  {
+   "id": "LC089",
+   "account": "legendhumormeme",
+   "title": "로켓이 다시 내려앉는 기지, 고흥이냐 제주냐",
+   "blog_id": "2026-12-07_X3",
+   "publish_at": "2026-12-09T07:30+09:00",
+   "vidiq_post_id": "3f1d06cf-0eee-469f-abde-57db6e2930a0",
+   "revision": "6fb8962b",
+   "status": "drafted_awaiting_publish"
+  },
+  {
+   "id": "LC088",
+   "account": "legendhumormeme",
+   "title": "골든글로브 한국 배우 최초 전도연 여우주연상 후보",
+   "blog_id": "2026-12-08_F1",
+   "publish_at": "2026-12-09T12:10+09:00",
+   "vidiq_post_id": "88effc41-badf-4cd7-82a9-9e647c8ce2e4",
+   "revision": "09880f3c",
+   "status": "drafted_awaiting_publish"
   }
  ],
  "pending_blogs": [
@@ -1829,6 +1849,16 @@
    "postId": "80eee5db-16c6-4e36-83b6-a433c4b242d9",
    "post_url": "https://www.instagram.com/p/DgoE7UHlsR3/",
    "status": "published"
+  },
+  {
+   "id": "EV1208SL",
+   "date": "2026-12-08",
+   "type": "예능픽",
+   "program": "솔로라서2 첫 방송(12/7)",
+   "title": "10년 만에 돌아온 클라라, 첫 고민이 새치?",
+   "postId": "7b3a924d-3ce7-4b83-979c-94875da038f7",
+   "revision": "5bd6f7f1",
+   "status": "drafted_awaiting_publish"
   }
  ]
 }
