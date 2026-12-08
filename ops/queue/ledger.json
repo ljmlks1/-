@@ -1590,7 +1590,8 @@
    "blog_id": "2026-12-05_X3",
    "publish_at": "2026-12-08T15:30+09:00",
    "vidiq_post_id": "3028c63e-cb8b-4993-8104-61c13c8b67b0",
-   "status": "scheduled"
+   "status": "scheduled",
+   "threads_upload_post_job": "35db0e405a7a4797bc3eee899f60a34e"
   },
   {
    "id": "IC050",
@@ -1611,7 +1612,8 @@
    "blog_id": "2026-12-06_X2",
    "publish_at": "2026-12-08T18:30+09:00",
    "vidiq_post_id": "9f434a8d-b5a1-46db-a287-d8e843bd6d5e",
-   "status": "scheduled"
+   "status": "scheduled",
+   "threads_upload_post_job": "5b51ee735d44425b92dad3d75bae2f5e"
   },
   {
    "id": "LC087",
@@ -1620,7 +1622,8 @@
    "blog_id": "2026-12-05_F1",
    "publish_at": "2026-12-08T21:30+09:00",
    "vidiq_post_id": "07032557-c5a9-4e14-bd97-ad00f571a01f",
-   "status": "scheduled"
+   "status": "scheduled",
+   "threads_upload_post_job": "6801a165588e4f95809b30068b331140"
   },
   {
    "id": "LC089",
@@ -1630,7 +1633,8 @@
    "publish_at": "2026-12-09T07:30+09:00",
    "vidiq_post_id": "3f1d06cf-0eee-469f-abde-57db6e2930a0",
    "revision": "6fb8962b",
-   "status": "scheduled"
+   "status": "scheduled",
+   "threads_upload_post_job": "2bd5524554644562b8636d9302d960e5"
   },
   {
    "id": "LC088",
@@ -1640,7 +1644,8 @@
    "publish_at": "2026-12-09T12:10+09:00",
    "vidiq_post_id": "88effc41-badf-4cd7-82a9-9e647c8ce2e4",
    "revision": "09880f3c",
-   "status": "scheduled"
+   "status": "scheduled",
+   "threads_upload_post_job": "aae3b75b02b0424bafd9e411e32c67ee"
   }
  ],
  "pending_blogs": [

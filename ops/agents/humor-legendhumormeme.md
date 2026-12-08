@@ -119,3 +119,4 @@
 - (확정 2026-12-08 "캐러셀 올릴때마다 쓰레드 다 올려") 유머밈 쓰레드(@legendhumormeme)는 Upload-Post 'default' 프로필에 연결됨(vidIQ엔 없음).
 - 인스타(vidIQ) 예약·게시할 때마다 같은 이미지·같은 시각으로 Upload-Post upload_photos(user "default", platforms ["threads"] 만!, scheduledDate+timezone "Asia/Seoul", 즉시 게시면 confirmed:true)도 같이 건다. default 프로필의 instagram은 issue.ap이므로 platforms에 instagram 넣지 말 것.
 - Threads 캡션은 500자 이내 요약(해시태그 생략 가능).
+- (2026-12-08 사용자 지시) 쓰레드 말투: 쓰레드에서 사람들이 쓰는 친근한 반말·구어체("~래", "~임", "ㅋㅋ", "근데", "진짜", 질문형 마무리). 팩트(숫자·날짜·출처 사실)는 그대로 넣고 말투만 친근하게. 500자 미만으로 압축, 해시태그 없이 마지막 줄은 댓글 유도 질문.
