@@ -1763,6 +1763,22 @@
    "status": "scheduled",
    "publish_at": "2026-12-10T08:00+09:00",
    "upload_post_job": "7f55e6e158884104abb1755e39176cab"
+  },
+  {
+   "id": "LC098",
+   "account": "legendhumormeme",
+   "title": "넥쏘 기네스 1,468km",
+   "blog_id": "2026-12-09_X2",
+   "publish_at": "2026-12-11T07:30+09:00",
+   "status": "building"
+  },
+  {
+   "id": "LC099",
+   "account": "legendhumormeme",
+   "title": "삼성 AI 안경 65만원",
+   "blog_id": "2026-12-09_X1",
+   "publish_at": "2026-12-11T12:10+09:00",
+   "status": "building"
   }
  ],
  "pending_blogs": [
