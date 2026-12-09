@@ -1806,7 +1806,10 @@
    "title": "이삭토스트 영상에 이삭엔지니어링 상한가",
    "blog_id": "2026-12-09_F1",
    "publish_at": "2026-12-11T15:30+09:00",
-   "status": "building"
+   "status": "ig_drafted_awaiting_publish",
+   "vidiq_post_id": "8a8c9ffb-1b36-44ef-aa24-5471eb7fa832",
+   "revision": "36b417ee",
+   "threads_upload_post_job": "2654befe822141de81a1bd40f3c1aa44"
   },
   {
    "id": "LC101",
@@ -1814,7 +1817,10 @@
    "title": "페이코 606만 개인정보 유출",
    "blog_id": "2026-12-09_1900",
    "publish_at": "2026-12-11T18:30+09:00",
-   "status": "building"
+   "status": "ig_drafted_awaiting_publish",
+   "vidiq_post_id": "94fefa1b-b91d-4001-90f5-4dd6c0611d14",
+   "revision": "5b6fd296",
+   "threads_upload_post_job": "325e6fd98c144c52b0b4fc7ac081e95e"
   }
  ],
  "pending_blogs": [
