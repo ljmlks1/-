@@ -1674,7 +1674,8 @@
    "blog_id": "2026-12-07_1030",
    "run": "2026-12-08-1337",
    "route": "upload-post",
-   "status": "sent_awaiting_upload"
+   "status": "published_pending",
+   "upload_post_request": "36a995cb73c14152ae21fc7943d4899c"
   },
   {
    "id": "LC092",
@@ -1685,7 +1686,7 @@
    "vidiq_post_id": "6a3e52a0-62c6-45a8-9c2e-d73a885109f6",
    "revision": "3e577ae8",
    "threads_upload_post_job": "87706a638e9a42d583215057b5e4cb74",
-   "status": "ig_drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "LC093",
@@ -1696,7 +1697,7 @@
    "vidiq_post_id": "e61288a3-aa29-4afe-8889-70027b38a2e7",
    "revision": "ce053e3e",
    "threads_upload_post_job": "e76809f122ba4e6d93a2e62f59a2979c",
-   "status": "ig_drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "IC052",
@@ -1704,7 +1705,9 @@
    "title": "팩트체크: 이제 중국인도 한국 정치활동 가능?",
    "source": "user image (FACT SHEET)",
    "route": "upload-post",
-   "status": "sent_awaiting_upload"
+   "status": "scheduled",
+   "publish_at": "2026-12-09T21:00+09:00",
+   "upload_post_job": "6c6929c625c240e8afde6aa793f9f147"
   },
   {
    "id": "LC094",
@@ -1716,7 +1719,7 @@
    "vidiq_post_id": "48bb2996-60b9-415f-a879-bf8b85c4bf49",
    "revision": "6afb503c",
    "threads_upload_post_job": "43df584a7fa44e8b984341ff211adb91",
-   "status": "ig_drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "LC095",
@@ -1727,7 +1730,7 @@
    "vidiq_post_id": "5404a734-68bf-48f5-a204-4925809c4a6a",
    "revision": "d261c863",
    "threads_upload_post_job": "8289c3ec881041838ee988c308885c7f",
-   "status": "ig_drafted_awaiting_publish"
+   "status": "scheduled"
   },
   {
    "id": "LC096",
@@ -1735,7 +1738,7 @@
    "title": "삼성 모덱서스 19조 역대 최대 인수",
    "blog_id": "2026-12-05_X1",
    "publish_at": "2026-12-10T18:30+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "f65520f8-81c9-4953-86e5-713bd973855d",
    "revision": "2468cabc",
    "threads_upload_post_job": "e5d9cc4a90534301ab9ade43b30883a2"
@@ -1746,7 +1749,7 @@
    "title": "중국 위성 우주 미사일 요격 첫 시도",
    "blog_id": "2026-12-06_X3",
    "publish_at": "2026-12-10T21:30+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "d153fda4-b5d4-4c0a-9f4b-fa26e6c46ee8",
    "revision": "f46d917e",
    "threads_upload_post_job": "8795178e3a494819a46443b788fdf438"
@@ -1756,7 +1759,9 @@
    "account": "issue.ap",
    "title": "청년임대 결혼해도 1회 재계약",
    "blog_id": "2026-12-09_1030",
-   "status": "sent_awaiting_upload"
+   "status": "scheduled",
+   "publish_at": "2026-12-10T08:00+09:00",
+   "upload_post_job": "7f55e6e158884104abb1755e39176cab"
   }
  ],
  "pending_blogs": [
@@ -1985,31 +1990,34 @@
    "type": "속보",
    "title": "뉴진스 새 앨범 해린·혜인 둘만 컴백",
    "vidiq_post_id": "5771171d-13c6-4a90-ac4b-827c3eb6e567",
-   "revision": "7fa5046b",
-   "instagram_status": "drafted_awaiting_publish",
-   "threads_url": "https://www.threads.com/@legendhumormeme/post/Dgrb6clDCSy"
+   "revision": "aaba02ea",
+   "instagram_status": "scheduled",
+   "threads_url": "https://www.threads.com/@legendhumormeme/post/Dgrb6clDCSy",
+   "publish_at": "2026-12-09T23:00+09:00"
   },
   {
    "id": "EV1209DS",
    "date": "2026-12-09",
    "type": "전날예능픽",
    "title": "동상이몽2 장현성·양희정 3년 안에 이혼할 뻔",
-   "instagram_status": "drafted_awaiting_publish",
+   "instagram_status": "scheduled",
    "vidiq_post_id": "69d354b1-5437-43d3-85d4-91eee62faa28",
-   "revision": "9eceedd8",
+   "revision": "53e047a2",
    "threads_job": "b232c060bb254620bd81ec53324d0749",
-   "threads_scheduled": "2026-12-09T09:00:00+09:00"
+   "threads_scheduled": "2026-12-09T09:00:00+09:00",
+   "publish_at": "2026-12-09T20:00+09:00"
   },
   {
    "id": "BK1209GH",
    "date": "2026-12-09",
    "type": "속보",
    "title": "고현정 15년 만 예능 MC 컴백 최애로그",
-   "instagram_status": "drafted_awaiting_publish",
+   "instagram_status": "published",
    "vidiq_post_id": "2227398c-877b-4577-a162-9f6b0236ca74",
    "revision": "e78b2ece",
    "threads_job": "30abe21b26f44e258fd03a67eacd1484",
-   "threads_scheduled": "2026-12-09T16:10:00+09:00"
+   "threads_scheduled": "2026-12-09T16:10:00+09:00",
+   "instagram_url": "https://www.instagram.com/p/DguQ2cBG3nE/"
   }
  ]
 }
