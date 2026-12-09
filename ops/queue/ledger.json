@@ -1674,8 +1674,9 @@
    "blog_id": "2026-12-07_1030",
    "run": "2026-12-08-1337",
    "route": "upload-post",
-   "status": "published_pending",
-   "upload_post_request": "36a995cb73c14152ae21fc7943d4899c"
+   "status": "published",
+   "upload_post_request": "36a995cb73c14152ae21fc7943d4899c",
+   "instagram_url": "https://www.instagram.com/p/DguRFbvjObx/"
   },
   {
    "id": "LC092",
