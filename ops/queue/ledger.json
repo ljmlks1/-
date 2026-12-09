@@ -1685,9 +1685,10 @@
    "blog_id": "2026-12-07_X1",
    "publish_at": "2026-12-09T21:30+09:00",
    "vidiq_post_id": "6a3e52a0-62c6-45a8-9c2e-d73a885109f6",
-   "revision": "3e577ae8",
+   "revision": "e1b8edf5",
    "threads_upload_post_job": "87706a638e9a42d583215057b5e4cb74",
-   "status": "scheduled"
+   "status": "scheduled",
+   "note": "12/9 18:50 재가동 업데이트 반영(슬라이드2·5, 캡션, 쓰레드)"
   },
   {
    "id": "LC093",
@@ -2013,10 +2014,11 @@
    "type": "속보",
    "title": "뉴진스 새 앨범 해린·혜인 둘만 컴백",
    "vidiq_post_id": "5771171d-13c6-4a90-ac4b-827c3eb6e567",
-   "revision": "aaba02ea",
+   "revision": "4b78e949",
    "instagram_status": "scheduled",
    "threads_url": "https://www.threads.com/@legendhumormeme/post/Dgrb6clDCSy",
-   "publish_at": "2026-12-09T23:00+09:00"
+   "publish_at": "2026-12-09T23:00+09:00",
+   "note": "하루 지연 게시라 캡션 [속보] 제거"
   },
   {
    "id": "EV1209DS",
