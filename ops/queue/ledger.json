@@ -1735,7 +1735,10 @@
    "title": "삼성 모덱서스 19조 역대 최대 인수",
    "blog_id": "2026-12-05_X1",
    "publish_at": "2026-12-10T18:30+09:00",
-   "status": "building"
+   "status": "ig_drafted_awaiting_publish",
+   "vidiq_post_id": "f65520f8-81c9-4953-86e5-713bd973855d",
+   "revision": "2468cabc",
+   "threads_upload_post_job": "e5d9cc4a90534301ab9ade43b30883a2"
   },
   {
    "id": "LC097",
@@ -1743,7 +1746,10 @@
    "title": "중국 위성 우주 미사일 요격 첫 시도",
    "blog_id": "2026-12-06_X3",
    "publish_at": "2026-12-10T21:30+09:00",
-   "status": "building"
+   "status": "ig_drafted_awaiting_publish",
+   "vidiq_post_id": "d153fda4-b5d4-4c0a-9f4b-fa26e6c46ee8",
+   "revision": "f46d917e",
+   "threads_upload_post_job": "8795178e3a494819a46443b788fdf438"
   },
   {
    "id": "IC053",
