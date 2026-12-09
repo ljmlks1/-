@@ -1770,7 +1770,10 @@
    "title": "넥쏘 기네스 1,468km",
    "blog_id": "2026-12-09_X2",
    "publish_at": "2026-12-11T07:30+09:00",
-   "status": "building"
+   "status": "scheduled",
+   "vidiq_post_id": "c44a010a-9161-44e8-ba3d-f2de23e0c24f",
+   "revision": "08c2862d",
+   "threads_upload_post_job": "80f6dae048694202aab4ddcbda856035"
   },
   {
    "id": "LC099",
@@ -1778,7 +1781,10 @@
    "title": "삼성 AI 안경 65만원",
    "blog_id": "2026-12-09_X1",
    "publish_at": "2026-12-11T12:10+09:00",
-   "status": "building"
+   "status": "scheduled",
+   "vidiq_post_id": "86336e4c-9f2c-4119-ab82-921a2f911bc4",
+   "revision": "b3cd7790",
+   "threads_upload_post_job": "8bbfc43a016e408a9d542241f5ba1df2"
   }
  ],
  "pending_blogs": [
