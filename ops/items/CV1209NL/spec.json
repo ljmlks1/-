@@ -1,4 +1,9 @@
-{"brand":"humor","slug":"humor-bci-drink-cover",
-"cover":{"photo":"/home/user/-/ops/items/CV1209NL/src.jpg","pos":"center 40%","tag":"과학 / 뇌에 칩","title":"사지마비 남성,<br>뇌에 칩 넣고<br><a>생각만으로</a> 음료를 마셨다","credit":"사진 · AC Media 게시물"},
-"pages":[],
-"end":{"body2":"x"}}
+{"brand":"humor","slug":"humor-bci-drink",
+"cover":{"photo":"/home/user/-/ops/items/CV1209NL/photos/../src.jpg","pos":"center 40%","tag":"과학 / 뇌에 칩","title":"마비 환자,<br>뇌에 칩 넣고<br><a>생각만으로</a> 음료를 마셨다","credit":"사진 · AC Media 게시물"},
+"pages":[
+{"photo":"/home/user/-/ops/items/CV1209NL/photos/296-0000093734_001_20251013140111204.jpg","pos":"center 40%","cap":"뉴럴링크 임상 참가자 닉 레이","title":"손 대신 <a>생각</a>으로 로봇팔","body":"뉴럴링크 뇌 칩 ‘텔레파시’를 이식받은 루게릭병 환자 닉 레이(8번째 참가자).<br>생각만으로 로봇팔을 움직여 컵을 들고 빨대로 음료를 마시는 영상 공개.<br>본인 소감: “인생에서 가장 놀라운 경험”.","teaser":"그가 처음 한 일들은 →","credit":"사진 · X @Telepath_8 갈무리(아이뉴스24)"},
+{"photo":"/home/user/-/ops/items/CV1209NL/photos/030-0003490536_001_20261127060115053.png","pos":"center 40%","cap":"뉴럴링크 로봇팔","title":"몇 년 만에 <a>내 힘으로</a>","body":"“병 진단 후 몇 년 만에 처음으로 내 힘으로 냉장고를 열고, 모자를 쓰고, 전자레인지를 작동했다.”<br>“이 모든 것이 뉴럴링크의 칩 덕분.”<br>컴퓨터 조작을 넘어 현실의 물건을 움직인 사례.","teaser":"어떻게 되는 거냐면 →","credit":"사진 · 뉴럴링크 X(전자신문)"},
+{"photo":"/home/user/-/ops/items/CV1209NL/photos/011-0004686728_002_20261127062811079.jpg","pos":"center 50%","cap":"뉴럴링크","title":"뇌 신호를 <a>번역</a>한다","body":"수술로 장치 N1을 두개골에 넣고, 수술 로봇 R1이 가늘고 유연한 전극 실을 뇌에 심음.<br>움직이려고 ‘생각’할 때 나오는 뇌 신호를 AI가 해석해 기기 명령으로 바꿈.<br>이 기술이 BCI(뇌-컴퓨터 인터페이스).","teaser":"벌써 몇 명이냐면 →","credit":"사진 · 로이터연합뉴스(서울경제)"},
+{"photo":"/home/user/-/ops/items/CV1209NL/photos/296-0000096234_002_20260102161913372.jpg","pos":"center 40%","cap":"1호 이식자 놀런드 아르보","title":"이식자 <a>30명</a> 돌파","body":"2024년 1월 첫 인간 이식(놀런드 아르보, 생각으로 체스).<br>올해 1월 21명 → 머스크 “30명 넘었다”(11월 18일).<br>11월 20일엔 생각만으로 게임 GTA6 속 비행기 조종 영상도 공개.","teaser":"다음 단계는 →","credit":"사진 · 뉴럴링크 X(아이뉴스24)"},
+{"photo":"/home/user/-/ops/items/CV1209NL/photos/296-0000096234_001_20260102161913325.jpg","pos":"center 30%","cap":"일론 머스크","title":"FDA <a>핵심 임상</a> 승인","body":"11월 25일(현지시간) 뉴럴링크, 미국 첫 이식형 BCI 핵심 임상 ‘링크’ FDA 승인 발표.<br>루게릭병 환자도 참여 가능.<br>단, 임상이 끝나도 바로 판매되는 건 아님.","teaser":"","credit":"사진 · 연합뉴스(아이뉴스24)"}],
+"end":{"body2":"뇌에 칩, 너라면 넣는다 vs 안 넣는다? <a>댓글</a>로! 공대생 친구 태그"}}
