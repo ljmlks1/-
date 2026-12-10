@@ -2233,6 +2233,18 @@
       "program": "엠카운트다운",
       "date": "2026-12-10",
       "status": "skipped_no_article(결방 추정, 22:17까지 1위 기사 없음)"
+    },
+    {
+      "id": "EV1211CS",
+      "type": "예능픽",
+      "program": "편스토랑",
+      "account": "legendhumormeme",
+      "title": "차승원, 이광수 명절 사과 투정·여의도 밥차",
+      "vidiq_post_id": "eae7e164-6468-4d88-b856-b313227126b1",
+      "revision": "bb6e6429",
+      "threads_upload_post_job": "7e37ef4c7a4a4b40869debe1d85c784b",
+      "threads_at": "2026-12-11T09:10+09:00",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
