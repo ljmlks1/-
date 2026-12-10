@@ -2204,6 +2204,13 @@
       "vidiq_post_id": "fed26f2f-4603-4446-bdbf-4441a2e09c27",
       "revision": "33e1666b",
       "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "MC1210",
+      "type": "음악방송1위",
+      "program": "엠카운트다운",
+      "date": "2026-12-10",
+      "status": "skipped_no_article(결방 추정, 22:17까지 1위 기사 없음)"
     }
   ]
 }
