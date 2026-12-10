@@ -1847,7 +1847,7 @@
    "title": "일본 다케벤토 625만 개",
    "blog_id": "2026-12-10_F1",
    "publish_at": "2026-12-11T21:30+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "a01a0782-702d-4201-b7e8-dc4c9720dd80",
    "revision": "7a8bb6b6",
    "threads_upload_post_job": "7139a470a5df4d5ca9dc63b28dfaa8c9"
@@ -1858,7 +1858,7 @@
    "title": "美 금리 인상 한미 금리차 1%p",
    "blog_id": "2026-12-10_1900",
    "publish_at": "2026-12-12T09:00+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "acbed730-17b1-472e-8d4f-9bd1b4f29528",
    "revision": "f67104a8",
    "threads_upload_post_job": "f2bef69e6fec4e33b09a54ade1add884"
@@ -2144,7 +2144,11 @@
    "date": "2026-12-10",
    "type": "속보",
    "title": "지예은♥바타 12일 결혼 사회 유재석 축가 김종국",
-   "instagram_status": "building"
+   "instagram_status": "scheduled",
+   "vidiq_post_id": "0e4ea05f-d6bf-46e4-81fe-bedb4d976c8f",
+   "revision": "2cf7ea68",
+   "publish_at": "2026-12-10T16:30+09:00",
+   "threads_job": "63d72e6da614491cb8ad74bd4d495978"
   }
  ]
 }
