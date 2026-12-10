@@ -1891,6 +1891,28 @@
       "revision": "a83f464a",
       "threads_upload_post_job": "609d1f41c2f74e6183131693ea911ea4",
       "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC106",
+      "account": "legendhumormeme",
+      "title": "36초 충전 100C 레이싱 배터리",
+      "blog_id": "2026-12-10_X3",
+      "publish_at": "2026-12-12T18:00+09:00",
+      "vidiq_post_id": "39ebfaf4-0ed4-4efe-9a3f-e085df614ba4",
+      "revision": "8e9c9846",
+      "threads_upload_post_job": "39f59099f0984105ac9827a3389033f2",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC107",
+      "account": "legendhumormeme",
+      "title": "반차 날 휴게 없이 1시 칼퇴",
+      "blog_id": "2026-12-09_F2",
+      "publish_at": "2026-12-12T23:00+09:00",
+      "vidiq_post_id": "b806f4e7-e10f-4ca4-9dec-bf551911c585",
+      "revision": "b3e4d2a0",
+      "threads_upload_post_job": "181d3c3f614245308617bf4a43914945",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
