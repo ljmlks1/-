@@ -2195,6 +2195,15 @@
       "revision": "1713b8cf",
       "threads_upload_post_job": "2b4bbc112cf2487fbab1e3518c44050f",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "PEN345",
+      "type": "연금복권",
+      "account": "legendhumormeme",
+      "title": "연금복권720+ 345회 4조 408182 / 보너스 682465",
+      "vidiq_post_id": "fed26f2f-4603-4446-bdbf-4441a2e09c27",
+      "revision": "33e1666b",
+      "status": "ig_drafted_awaiting_publish"
     }
   ]
 }
