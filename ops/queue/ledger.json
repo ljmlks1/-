@@ -2162,6 +2162,17 @@
       "revision": "12be2370",
       "threads_upload_post_job": "eb48791736024d07bb68b2b82d02d4fd",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "BK1210SZ",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "수지 11년 만 토크쇼, 데뷔 후 첫 유퀴즈(23일 방송)",
+      "publish_at": "2026-12-10T19:30:00+09:00",
+      "vidiq_post_id": "9232c01e-a0e5-4da6-866e-1b6b1742044a",
+      "revision": "1713b8cf",
+      "threads_upload_post_job": "2b4bbc112cf2487fbab1e3518c44050f",
+      "status": "ig_scheduled+threads_scheduled"
     }
   ]
 }
