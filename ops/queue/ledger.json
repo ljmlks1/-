@@ -1806,7 +1806,7 @@
    "title": "이삭토스트 영상에 이삭엔지니어링 상한가",
    "blog_id": "2026-12-09_F1",
    "publish_at": "2026-12-11T15:30+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "8a8c9ffb-1b36-44ef-aa24-5471eb7fa832",
    "revision": "36b417ee",
    "threads_upload_post_job": "2654befe822141de81a1bd40f3c1aa44"
@@ -1817,7 +1817,7 @@
    "title": "페이코 606만 개인정보 유출",
    "blog_id": "2026-12-09_1900",
    "publish_at": "2026-12-11T18:30+09:00",
-   "status": "ig_drafted_awaiting_publish",
+   "status": "scheduled",
    "vidiq_post_id": "94fefa1b-b91d-4001-90f5-4dd6c0611d14",
    "revision": "5b6fd296",
    "threads_upload_post_job": "325e6fd98c144c52b0b4fc7ac081e95e"
@@ -1827,14 +1827,19 @@
    "account": "legendhumormeme",
    "title": "성동일 딸 성빈 성균관대 합격(사용자 제공 표지)",
    "blog_id": null,
-   "status": "sent_awaiting_upload"
+   "status": "scheduled",
+   "publish_at": "2026-12-10T14:30+09:00",
+   "vidiq_post_id": "8d71664d-b6f1-4d69-be4a-3a4faf19ef4e",
+   "revision": "7a1cae92",
+   "threads_upload_post_job": "fce2c41574b245c298ed5d13c886d7e0"
   },
   {
    "id": "IC054",
    "account": "issue.ap",
    "title": "팩트체크 트리마제 경매 설경구·김재중",
    "blog_id": null,
-   "status": "sent_awaiting_upload"
+   "status": "published",
+   "instagram_url": "https://www.instagram.com/p/DgwRfwljN6D/"
   }
  ],
  "pending_blogs": [
@@ -2098,11 +2103,12 @@
    "date": "2026-12-10",
    "type": "전날예능픽",
    "title": "내 새끼의 연애3 이종혁 아들 0표",
-   "instagram_status": "drafted_awaiting_publish",
+   "instagram_status": "scheduled",
    "vidiq_post_id": "be950ccc-a29e-42c9-9cf7-d060d20298f6",
-   "revision": "7eb19387",
+   "revision": "abc95653",
    "threads_job": "936b771f16eb4fd194f7f89626497d8d",
-   "threads_scheduled": "2026-12-10T09:10:00+09:00"
+   "threads_scheduled": "2026-12-10T09:10:00+09:00",
+   "publish_at": "2026-12-10T13:25+09:00"
   }
  ]
 }
