@@ -1869,6 +1869,28 @@
       "title": "새출발기금 1년 연장",
       "blog_id": "2026-12-10_1030",
       "status": "sent_awaiting_upload"
+    },
+    {
+      "id": "LC104",
+      "account": "legendhumormeme",
+      "title": "구글 AI 동료 미니, 회사 이메일 계정",
+      "blog_id": "2026-12-10_X1",
+      "publish_at": "2026-12-12T12:00+09:00",
+      "vidiq_post_id": "6e95d24f-9e02-495e-b54a-a7be126942b6",
+      "revision": "4550abe1",
+      "threads_upload_post_job": "0709a1dd814c46a0b9e3d841ad79e8a7",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC105",
+      "account": "legendhumormeme",
+      "title": "하루 4분30초 숨차게 움직이면 치매 위험 절반",
+      "blog_id": "2026-12-09_X3",
+      "publish_at": "2026-12-12T15:00+09:00",
+      "vidiq_post_id": "42033b30-f574-4240-a2a9-1cb05583d6b9",
+      "revision": "a83f464a",
+      "threads_upload_post_job": "609d1f41c2f74e6183131693ea911ea4",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
