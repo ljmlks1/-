@@ -2291,6 +2291,17 @@
       "revision": "662ba481",
       "threads_upload_post_job": "92c2b42b479147beae4fe65054374ecf",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "BK1211HJ",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "하정우♥차정원 13일 결혼·황보라 미리 알았다",
+      "publish_at": "2026-12-11T14:40+09:00",
+      "vidiq_post_id": "348738f4-2ea3-40e6-b7c6-65854cfaa788",
+      "revision": "cc7f84ee",
+      "threads_upload_post_job": "50dfe673abca42c5bdf48b0f5d8eb47d",
+      "status": "ig_scheduled+threads_scheduled"
     }
   ]
 }
