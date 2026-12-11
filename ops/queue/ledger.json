@@ -2331,6 +2331,17 @@
       "program": "뮤직뱅크",
       "date": "2026-12-11",
       "status": "skipped_no_article(해외 뮤직뱅크 페스티벌 주간, 22:17까지 1위 기사 없음)"
+    },
+    {
+      "id": "BK1212JM",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "주진모♥민혜연 첫아이 아들",
+      "publish_at": "2026-12-12T10:30+09:00",
+      "vidiq_post_id": "f30a6d3a-1f1f-458a-af55-39847dda8181",
+      "revision": "6284dffb",
+      "threads_upload_post_job": "628cebfb7aa147269e62aeea4927f6ab",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
