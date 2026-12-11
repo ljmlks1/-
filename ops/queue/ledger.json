@@ -2324,6 +2324,13 @@
       "revision": "cc7f84ee",
       "threads_upload_post_job": "50dfe673abca42c5bdf48b0f5d8eb47d",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "MB1211",
+      "type": "음악방송1위",
+      "program": "뮤직뱅크",
+      "date": "2026-12-11",
+      "status": "skipped_no_article(해외 뮤직뱅크 페스티벌 주간, 22:17까지 1위 기사 없음)"
     }
   ]
 }
