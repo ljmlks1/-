@@ -1879,7 +1879,7 @@
       "vidiq_post_id": "6e95d24f-9e02-495e-b54a-a7be126942b6",
       "revision": "4550abe1",
       "threads_upload_post_job": "0709a1dd814c46a0b9e3d841ad79e8a7",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "ig_scheduled+threads_scheduled"
     },
     {
       "id": "LC105",
@@ -1890,7 +1890,7 @@
       "vidiq_post_id": "42033b30-f574-4240-a2a9-1cb05583d6b9",
       "revision": "a83f464a",
       "threads_upload_post_job": "609d1f41c2f74e6183131693ea911ea4",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "ig_scheduled+threads_scheduled"
     },
     {
       "id": "LC106",
@@ -1901,7 +1901,7 @@
       "vidiq_post_id": "39ebfaf4-0ed4-4efe-9a3f-e085df614ba4",
       "revision": "8e9c9846",
       "threads_upload_post_job": "39f59099f0984105ac9827a3389033f2",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "ig_scheduled+threads_scheduled"
     },
     {
       "id": "LC107",
@@ -1912,7 +1912,7 @@
       "vidiq_post_id": "b806f4e7-e10f-4ca4-9dec-bf551911c585",
       "revision": "b3e4d2a0",
       "threads_upload_post_job": "181d3c3f614245308617bf4a43914945",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "ig_scheduled+threads_scheduled"
     }
   ],
   "pending_blogs": [
@@ -2224,8 +2224,9 @@
       "account": "legendhumormeme",
       "title": "연금복권720+ 345회 4조 408182 / 보너스 682465",
       "vidiq_post_id": "fed26f2f-4603-4446-bdbf-4441a2e09c27",
-      "revision": "33e1666b",
-      "status": "ig_drafted_awaiting_publish"
+      "revision": "df5b9737",
+      "status": "ig_scheduled",
+      "publish_at": "2026-12-11T19:40+09:00"
     },
     {
       "id": "MC1210",
@@ -2241,21 +2242,22 @@
       "account": "legendhumormeme",
       "title": "차승원, 이광수 명절 사과 투정·여의도 밥차",
       "vidiq_post_id": "eae7e164-6468-4d88-b856-b313227126b1",
-      "revision": "bb6e6429",
+      "revision": "c8b39eed",
       "threads_upload_post_job": "7e37ef4c7a4a4b40869debe1d85c784b",
       "threads_at": "2026-12-11T09:10+09:00",
-      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+      "status": "ig_scheduled+threads_scheduled",
+      "publish_at": "2026-12-11T16:30+09:00"
     },
     {
       "id": "BK1211KD",
       "type": "속보",
       "account": "legendhumormeme",
       "title": "김다현 2027학년도 대학 진학 안 함(덤의 1년)",
-      "publish_at": "2026-12-11T12:50+09:00",
+      "publish_at": "2026-12-11T13:40+09:00",
       "vidiq_post_id": "76b9e158-ffbe-4d15-8dd1-8d5d2d75b6c6",
-      "revision": "e60f1bfd",
+      "revision": "662ba481",
       "threads_upload_post_job": "92c2b42b479147beae4fe65054374ecf",
-      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+      "status": "ig_scheduled+threads_scheduled"
     }
   ]
 }
