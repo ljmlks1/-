@@ -2366,6 +2366,18 @@
       "revision": "7ad474ae",
       "threads_upload_post_job": "8ff8405880ad4970a0a9e4c3d814fb3e",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "EV1212RH",
+      "type": "예능픽",
+      "program": "비서진",
+      "account": "legendhumormeme",
+      "title": "류현진 모교 후배 회식비 352만원·이서진 이상형",
+      "publish_at": "2026-12-12T13:30+09:00",
+      "vidiq_post_id": "4d069b34-06ad-4e10-b81d-94c66cfa150c",
+      "revision": "a6d4f0c8",
+      "threads_upload_post_job": "c9e2ddf1103e482e813af901bdd82c9e",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
