@@ -1970,6 +1970,17 @@
       "revision": "75339077",
       "threads_upload_post_job": "bb6d648db83e4a839d39d089d68dc3e3",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "LC112",
+      "account": "legendhumormeme",
+      "title": "50살 9급 첫 월급 150만원",
+      "blog_id": "2026-12-11_F2",
+      "publish_at": "2026-12-13T21:30+09:00",
+      "vidiq_post_id": "d08850e8-45b6-4517-bf7d-33c5b733e203",
+      "revision": "51848016",
+      "threads_upload_post_job": "fb085fd72f9944649042765ed0459616",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ],
   "pending_blogs": [
@@ -2344,6 +2355,17 @@
       "revision": "6284dffb",
       "threads_upload_post_job": "628cebfb7aa147269e62aeea4927f6ab",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "BK1212PK",
+      "type": "연예픽",
+      "account": "legendhumormeme",
+      "title": "박경혜 6평→14평 이사 89만뷰",
+      "publish_at": "2026-12-12T20:30+09:00",
+      "vidiq_post_id": "f9bc7cc8-fdfd-434d-82e1-e9b65b5d9fcb",
+      "revision": "7ad474ae",
+      "threads_upload_post_job": "8ff8405880ad4970a0a9e4c3d814fb3e",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
