@@ -1917,6 +1917,35 @@
       "revision": "b3e4d2a0",
       "threads_upload_post_job": "181d3c3f614245308617bf4a43914945",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "LC108",
+      "account": "legendhumormeme",
+      "title": "딸 5천만원→7년 뒤 6.6억, 증여세 0원",
+      "blog_id": "2026-12-11_F1",
+      "publish_at": "2026-12-13T09:30+09:00",
+      "vidiq_post_id": "e0541b3a-1ef8-4bf8-8204-2a0cac16fd10",
+      "revision": "244fc523",
+      "threads_upload_post_job": "331691af2c8e4cb089c1250377c2fdbd",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+    },
+    {
+      "id": "LC109",
+      "account": "legendhumormeme",
+      "title": "브로드컴 AI칩 245%",
+      "blog_id": "2026-12-10_X2",
+      "publish_at": "2026-12-13T12:30+09:00",
+      "vidiq_post_id": "8406da0e-e91a-4639-b110-a99c52fdf0e0",
+      "revision": "d13a6daf",
+      "threads_upload_post_job": "a8bd768f4f794d6286692493d352e195",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+    },
+    {
+      "id": "IC056",
+      "account": "issue.ap",
+      "title": "알바 국민연금 9만원 팩트체크",
+      "blog_id": "2026-12-11_1900",
+      "status": "sent_awaiting_upload"
     }
   ],
   "pending_blogs": [
