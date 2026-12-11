@@ -1980,7 +1980,7 @@
       "vidiq_post_id": "d08850e8-45b6-4517-bf7d-33c5b733e203",
       "revision": "51848016",
       "threads_upload_post_job": "fb085fd72f9944649042765ed0459616",
-      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+      "status": "ig_scheduled+threads_scheduled"
     }
   ],
   "pending_blogs": [
@@ -2365,7 +2365,7 @@
       "vidiq_post_id": "f9bc7cc8-fdfd-434d-82e1-e9b65b5d9fcb",
       "revision": "7ad474ae",
       "threads_upload_post_job": "8ff8405880ad4970a0a9e4c3d814fb3e",
-      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+      "status": "ig_scheduled+threads_scheduled"
     }
   ]
 }
