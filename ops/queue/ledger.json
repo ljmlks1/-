@@ -1946,6 +1946,28 @@
       "title": "알바 국민연금 9만원 팩트체크",
       "blog_id": "2026-12-11_1900",
       "status": "sent_awaiting_upload"
+    },
+    {
+      "id": "LC110",
+      "account": "legendhumormeme",
+      "title": "게이츠·올트먼 여권 정보 노출, 한국인 9,843건",
+      "blog_id": "2026-12-11_X1",
+      "publish_at": "2026-12-13T15:30+09:00",
+      "vidiq_post_id": "cea4c3e4-03aa-4ec7-935c-abb89670f3d1",
+      "revision": "41311b42",
+      "threads_upload_post_job": "53af5932bb56449ab401b5ba740506c4",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+    },
+    {
+      "id": "LC111",
+      "account": "legendhumormeme",
+      "title": "불멸의 해파리 회춘 스위치",
+      "blog_id": "2026-12-11_X3",
+      "publish_at": "2026-12-13T18:30+09:00",
+      "vidiq_post_id": "fe6c3ff5-c546-49ab-9fd5-0c1742214870",
+      "revision": "75339077",
+      "threads_upload_post_job": "bb6d648db83e4a839d39d089d68dc3e3",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ],
   "pending_blogs": [
