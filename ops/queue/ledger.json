@@ -2245,6 +2245,17 @@
       "threads_upload_post_job": "7e37ef4c7a4a4b40869debe1d85c784b",
       "threads_at": "2026-12-11T09:10+09:00",
       "status": "ig_drafted_awaiting_publish+threads_scheduled"
+    },
+    {
+      "id": "BK1211KD",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "김다현 2027학년도 대학 진학 안 함(덤의 1년)",
+      "publish_at": "2026-12-11T12:50+09:00",
+      "vidiq_post_id": "76b9e158-ffbe-4d15-8dd1-8d5d2d75b6c6",
+      "revision": "e60f1bfd",
+      "threads_upload_post_job": "92c2b42b479147beae4fe65054374ecf",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
