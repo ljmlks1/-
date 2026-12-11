@@ -1868,9 +1868,11 @@
       "account": "issue.ap",
       "title": "새출발기금 1년 연장",
       "blog_id": "2026-12-10_1030",
-      "status": "ig_uploading",
+      "status": "published",
       "upload_post_request": "8a1329a9ab8d4cb9bd51f55bc151a02c",
-      "upload_post_job": "8c767479dff6483c84503e92e2da2a37"
+      "upload_post_job": "8c767479dff6483c84503e92e2da2a37",
+      "post_url": "https://www.instagram.com/p/Dgy2iCzjOFd/",
+      "published_at": "2026-12-11T13:18+09:00"
     },
     {
       "id": "LC104",
