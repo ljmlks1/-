@@ -2006,6 +2006,28 @@
       "title": "이재용 딸 구글 입사 — 비공인 일반인이라 제작 보류",
       "blog_id": "2026-12-12_F1",
       "status": "skipped_privacy"
+    },
+    {
+      "id": "LC115",
+      "account": "legendhumormeme",
+      "title": "베피콜롬보 수성 앞 분리",
+      "blog_id": "2026-12-12_X3",
+      "publish_at": "2026-12-14T12:10:00+09:00",
+      "vidiq_post_id": "4cec8956-882d-4761-9809-d70499d1473a",
+      "revision": "96664895",
+      "threads_upload_post_job": "69eb7ddcc7f84b8e97cf2b0c1bc8e24b",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC116",
+      "account": "legendhumormeme",
+      "title": "GPT-6.3 아스트라 24시간",
+      "blog_id": "2026-12-12_X2",
+      "publish_at": "2026-12-14T15:30:00+09:00",
+      "vidiq_post_id": "3ba2bf6b-3280-4382-b33a-23ae63e04c0f",
+      "revision": "291b27ea",
+      "threads_upload_post_job": "fd0d999263384822ab54cbbc9eaabbce",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
