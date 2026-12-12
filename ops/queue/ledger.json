@@ -2378,6 +2378,17 @@
       "revision": "a6d4f0c8",
       "threads_upload_post_job": "c9e2ddf1103e482e813af901bdd82c9e",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "BK1212YJ",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "라붐 유정 12일 결혼",
+      "publish_at": "2026-12-12T16:30+09:00",
+      "vidiq_post_id": "1f6b4494-8ab8-48b8-86c9-050378a0a596",
+      "revision": "2e592137",
+      "threads_upload_post_job": "e8044f60e2694dd887ce49fa2a1bb78e",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
     }
   ]
 }
