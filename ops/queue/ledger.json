@@ -2436,6 +2436,13 @@
       "revision": "2e592137",
       "threads_upload_post_job": "e8044f60e2694dd887ce49fa2a1bb78e",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "MC1212",
+      "event": "쇼!음악중심 1위",
+      "date": "2026-12-12",
+      "status": "skipped_no_ranking_article",
+      "note": "19:47 최종 재검색까지 12/12 1위 기사 없음(순위 미발표). 최근 1위 기사는 12/6 아일릿."
     }
   ]
 }
