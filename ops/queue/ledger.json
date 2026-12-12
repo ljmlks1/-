@@ -1981,6 +1981,31 @@
       "revision": "51848016",
       "threads_upload_post_job": "fb085fd72f9944649042765ed0459616",
       "status": "ig_scheduled+threads_scheduled"
+    },
+    {
+      "id": "LC114",
+      "account": "legendhumormeme",
+      "title": "기름값 60원 인하, 주유소는 왜 그대로",
+      "blog_id": "2026-12-12_1900",
+      "publish_at": "2026-12-14T07:30+09:00",
+      "vidiq_post_id": "3b985c11-7867-4f36-9532-aa7073a77d13",
+      "revision": "cfffc7f7",
+      "threads_upload_post_job": "0a152a8ed1e649368741f05c9db6d55e",
+      "status": "ig_drafted_awaiting_publish+threads_scheduled"
+    },
+    {
+      "id": "IC057",
+      "account": "issue.ap",
+      "title": "서초 롯데캐슬 아트팰리스 청약 8억대·추첨60%",
+      "blog_id": "2026-12-12_1030",
+      "status": "sent_awaiting_upload"
+    },
+    {
+      "id": "SKIP-2026-12-12_F1",
+      "account": "-",
+      "title": "이재용 딸 구글 입사 — 비공인 일반인이라 제작 보류",
+      "blog_id": "2026-12-12_F1",
+      "status": "skipped_privacy"
     }
   ],
   "pending_blogs": [
