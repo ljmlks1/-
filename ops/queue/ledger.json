@@ -2028,6 +2028,19 @@
       "revision": "291b27ea",
       "threads_upload_post_job": "fd0d999263384822ab54cbbc9eaabbce",
       "status": "scheduled"
+    },
+    {
+      "id": "BK1212HJ",
+      "account": "legendhumormeme",
+      "title": "햄지 12년 연애 끝 결혼",
+      "type": "속보",
+      "publish_at": "2026-12-13T00:10:00+09:00",
+      "vidiq_post_id": "8a1555b6-2717-4d15-9341-17df717fa6f5",
+      "revision": "43455e4e",
+      "threads_upload_post_job": "9795065abaf94704b7a9504360ddd904",
+      "threads_publish_at": "2026-12-12T21:45:00+09:00",
+      "status": "scheduled",
+      "note": "IG 21:45 게시 승인이 두 번 끊겨 23:00 칸 뒤 00:10으로 재예약"
     }
   ],
   "pending_blogs": [
@@ -2443,6 +2456,33 @@
       "date": "2026-12-12",
       "status": "skipped_no_ranking_article",
       "note": "19:47 최종 재검색까지 12/12 1위 기사 없음(순위 미발표). 최근 1위 기사는 12/6 아일릿."
+    },
+    {
+      "id": "LOTTO1254",
+      "type": "로또",
+      "date": "2026-12-12",
+      "draw": 1254,
+      "nums": [
+        24,
+        33,
+        36,
+        39,
+        41,
+        43
+      ],
+      "bonus": 23,
+      "winners": 20,
+      "per_eok": "14.65",
+      "vidiq_post_id": "f1c1f8ea-09e6-4060-a620-3df0d9876e98",
+      "post_url": "https://www.instagram.com/p/Dg2WdrRFJ8l/",
+      "status": "published",
+      "note": "lotto.py 동행복권 파싱 실패 → 네이버 위젯+뉴스 대조. 21:45 넘어 게시(작업 끊김)"
+    },
+    {
+      "id": "BK1212HJ",
+      "type": "속보",
+      "date": "2026-12-12",
+      "title": "햄지 결혼"
     }
   ]
 }
