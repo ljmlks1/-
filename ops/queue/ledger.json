@@ -2105,6 +2105,28 @@
       "revision": "a2eed670",
       "threads_upload_post_job": "5b7a69f70b78469987e352cc584f6156",
       "status": "scheduled"
+    },
+    {
+      "id": "LC121",
+      "account": "legendhumormeme",
+      "title": "베누 시료 생명 재료 전부",
+      "blog_id": "2026-12-13_X3",
+      "publish_at": "2026-12-15T15:30:00+09:00",
+      "vidiq_post_id": "778ea465-2a76-4c69-b173-0ed35a33c960",
+      "revision": "d6ea93b4",
+      "threads_upload_post_job": "8339fb911a8b41c58343497f8e3237f4",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC122",
+      "account": "legendhumormeme",
+      "title": "HBM 격차 33%p→9%p",
+      "blog_id": "2026-12-13_X1",
+      "publish_at": "2026-12-15T18:30:00+09:00",
+      "vidiq_post_id": "75433179-3806-479d-920a-d91c222f4e10",
+      "revision": "00063986",
+      "threads_upload_post_job": "ac0bee90603f4c8aa992892cc58e5d68",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
