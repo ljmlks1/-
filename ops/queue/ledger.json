@@ -2127,6 +2127,28 @@
       "revision": "00063986",
       "threads_upload_post_job": "ac0bee90603f4c8aa992892cc58e5d68",
       "status": "scheduled"
+    },
+    {
+      "id": "LC123",
+      "account": "legendhumormeme",
+      "title": "젠슨 황 GPU 안 판다 빌려준다",
+      "blog_id": "2026-12-12_X1",
+      "publish_at": "2026-12-15T21:30:00+09:00",
+      "vidiq_post_id": "f117d52a-cc97-4719-8a26-0fd6d1a30dab",
+      "revision": "7dfe3734",
+      "threads_upload_post_job": "c2301ea765bb4fb1a55e927c3280a413",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC124",
+      "account": "legendhumormeme",
+      "title": "NHN 해킹 도미노 페이코·기아샵",
+      "blog_id": "2026-12-13_X2",
+      "publish_at": "2026-12-16T07:30:00+09:00",
+      "vidiq_post_id": "2d6efa88-f561-47db-abeb-31175eee05b5",
+      "revision": "73f43c4d",
+      "threads_upload_post_job": "d6b749750869470ab62940b6c32c5918",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
