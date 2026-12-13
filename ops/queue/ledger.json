@@ -2115,7 +2115,7 @@
       "vidiq_post_id": "778ea465-2a76-4c69-b173-0ed35a33c960",
       "revision": "d6ea93b4",
       "threads_upload_post_job": "8339fb911a8b41c58343497f8e3237f4",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     },
     {
       "id": "LC122",
@@ -2126,7 +2126,7 @@
       "vidiq_post_id": "75433179-3806-479d-920a-d91c222f4e10",
       "revision": "00063986",
       "threads_upload_post_job": "ac0bee90603f4c8aa992892cc58e5d68",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
@@ -2575,6 +2575,13 @@
       "type": "속보",
       "date": "2026-12-13",
       "title": "심정은 결혼"
+    },
+    {
+      "id": "IK1213",
+      "event": "SBS 인기가요 1위",
+      "date": "2026-12-13",
+      "status": "skipped_no_ranking_article",
+      "note": "16:47·17:20·17:52·19:47 재검색까지 오늘 1위 기사 없음. 다음날 오전 기사로 뜰 수 있음(12/12 음중 사례)"
     }
   ]
 }
