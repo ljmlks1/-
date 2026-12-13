@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-hack-domino",
+"cover":{"photo":"/home/user/-/ops/items/LC124/photos/020_0003769470_0.jpg","pos":"center 50%","tag":"IT / 보안","title":"데이터센터 한 곳 뚫리자<br>페이코·기아샵까지<br><a>해킹 도미노</a>","credit":"그래픽 · 동아일보"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC124/photos/020_0003769470_1.jpg","pos":"center 15%","cap":"시작","title":"NHN클라우드 <a>광주</a> 데이터센터","body":"11월 29일 공격자가 GPU 드라이버 취약점으로 첫 침입 시도.<br>고객사 가상 서버를 관리하는 ‘하이퍼바이저’가 뚫림.<br>NHN클라우드는 12월 6일 공개.","teaser":"어디까지 번졌냐면 →","credit":"그래픽 · 동아일보"},
+{"photo":"/home/user/-/ops/items/LC124/photos/020_0003769470_1.jpg","pos":"center 60%","cap":"피해","title":"페이코 <a>606만</a> 명","body":"개인회원 약 570만 + 가맹점 약 36만.<br>로그인 비번·결제 비번·카드 정보는 지금까지 조사로는 유출 안 됨.<br>정산계좌·주민번호 등은 암호화 상태, 키는 안 샜다는 설명.","teaser":"기아 차주라면 →","credit":"그래픽 · 동아일보"},
+{"photo":"/home/user/-/ops/items/LC124/photos/023_0004015172_0.jpg","pos":"center 50%","cap":"기아샵·티딜","title":"차량번호까지 <a>90만</a> 명","body":"기아샵: 이름·아이디·차대번호·차량번호·계약번호.<br>SKT 쇼핑 ‘티딜’: 내부 식별값·포인트 적립·사용 내역.<br>‘리콜 안내’ 사칭 문자 특히 조심.","teaser":"일본까지 →","credit":"사진 · NHN 제공(조선일보)"},
+{"photo":"/home/user/-/ops/items/LC124/photos/020_0003769470_0.jpg","pos":"75% 50%","cap":"할 일","title":"문자 속 <a>링크</a> 누르지 말기","body":"공식 앱·홈페이지에서 직접 공지 확인.<br>‘유출 확인·보상 신청’ 링크는 사칭일 수 있음.<br>가맹점은 계좌 변경 요구 전화·문자 고객센터로 되묻기.<br>일본선 NHN테코러스 해킹으로 게임 5종 중단.","teaser":"","credit":"그래픽 · 동아일보"}],
+"end":{"body2":"유출 문자 받은 적 있다 vs 없다 <a>댓글</a>로! 기아 타는 친구 태그"}}
