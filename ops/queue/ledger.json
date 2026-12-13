@@ -2094,6 +2094,17 @@
       "title": "재초환 첫 부과 1인당 2억",
       "blog_id": "2026-12-13_1030",
       "status": "sent_awaiting_upload"
+    },
+    {
+      "id": "BK1213SJ",
+      "account": "legendhumormeme",
+      "title": "무도 주모 심정은 20일 결혼",
+      "type": "속보",
+      "publish_at": "2026-12-13T16:40:00+09:00",
+      "vidiq_post_id": "1f2134c7-d7b3-4bbc-8334-35f1e8c8a692",
+      "revision": "a2eed670",
+      "threads_upload_post_job": "5b7a69f70b78469987e352cc584f6156",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
@@ -2536,6 +2547,12 @@
       "type": "속보",
       "date": "2026-12-12",
       "title": "햄지 결혼"
+    },
+    {
+      "id": "BK1213SJ",
+      "type": "속보",
+      "date": "2026-12-13",
+      "title": "심정은 결혼"
     }
   ]
 }
