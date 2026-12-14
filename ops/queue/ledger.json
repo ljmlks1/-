@@ -2137,7 +2137,7 @@
       "vidiq_post_id": "f117d52a-cc97-4719-8a26-0fd6d1a30dab",
       "revision": "7dfe3734",
       "threads_upload_post_job": "c2301ea765bb4fb1a55e927c3280a413",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     },
     {
       "id": "LC124",
@@ -2148,7 +2148,7 @@
       "vidiq_post_id": "2d6efa88-f561-47db-abeb-31175eee05b5",
       "revision": "73f43c4d",
       "threads_upload_post_job": "d6b749750869470ab62940b6c32c5918",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
@@ -2604,6 +2604,13 @@
       "date": "2026-12-13",
       "status": "skipped_no_ranking_article",
       "note": "16:47·17:20·17:52·19:47 재검색까지 오늘 1위 기사 없음. 다음날 오전 기사로 뜰 수 있음(12/12 음중 사례)"
+    },
+    {
+      "id": "EV1214",
+      "type": "예능픽",
+      "date": "2026-12-14",
+      "status": "missed",
+      "note": "08:47 트리거 처리 중 세션 재시작·승인 대기로 제작 못 함"
     }
   ]
 }
