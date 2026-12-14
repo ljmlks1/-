@@ -2181,6 +2181,28 @@
       "title": "서울 토허제 12/31 만료·재지정",
       "blog_id": "2026-12-14_1030",
       "status": "sent_awaiting_upload"
+    },
+    {
+      "id": "LC127",
+      "account": "legendhumormeme",
+      "title": "아타카마 형광 신종 전갈",
+      "blog_id": "2026-12-14_X2",
+      "publish_at": "2026-12-16T15:30:00+09:00",
+      "vidiq_post_id": "70bd641c-b935-4d50-ac47-b0cf15fdff5c",
+      "revision": "fc98fa85",
+      "threads_upload_post_job": "1b176c1dcd83425d99b7fbd6ab481158",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC128",
+      "account": "legendhumormeme",
+      "title": "DGIST 양자암호 방어기술 허점",
+      "blog_id": "2026-12-14_X3",
+      "publish_at": "2026-12-16T18:30:00+09:00",
+      "vidiq_post_id": "7672810b-19fb-4155-8972-b6578698d64f",
+      "revision": "f895503e",
+      "threads_upload_post_job": "6c40f822bf244e788fa87fb563d276f6",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
