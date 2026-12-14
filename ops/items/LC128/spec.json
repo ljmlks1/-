@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-pqc-flaw",
+"cover":{"photo":"/home/user/-/ops/items/LC128/photos/018_0006424956_1.jpg","pos":"center 50%","tag":"IT / 보안","title":"해킹 막는 기술이<br>해킹을 <a>도왔다</a>?<br>성공률 0% → 100%","credit":"자료 · DGIST(이데일리)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC128/photos/info0.jpg","pos":"center 50%","cap":"양자내성암호","title":"양자컴퓨터 대비 <a>새 암호</a>","body":"지금 암호는 양자컴퓨터가 나오면 풀릴 수 있다는 우려.<br>그래서 나온 양자내성암호(PQC), 美 NIST가 HQC를 표준화 대상으로 선정.<br>정부도 전환 목표를 2035년 → 2031년으로 앞당김.","teaser":"허점은 칩에서 →","credit":"자료 · DGIST(이데일리)"},
+{"photo":"/home/user/-/ops/items/LC128/photos/info1.jpg","pos":"center 50%","cap":"부채널 공격","title":"금고는 튼튼한데 <a>다이얼 소리</a>가 샌다","body":"칩이 암호를 처리할 때 생기는 전력 소비 신호로 비밀을 빼내는 공격.<br>DGIST 연구팀이 시판 칩에 HQC를 올려 실험.<br>전력 신호만으로 비밀 정보가 샐 수 있음을 확인.","teaser":"반전은 방어 기법 →","credit":"자료 · DGIST(이데일리)"},
+{"photo":"/home/user/-/ops/items/LC128/photos/info2.jpg","pos":"center 50%","cap":"반전","title":"방어 넣자 성공률 <a>100%</a>","body":"크립토 2025에서 제안된 최신 방어 기법 ‘코드워드 마스킹’을 실제 칩에 적용.<br>방어 없을 땐 특정 공격 성공률 사실상 0% → 적용 후 100%.<br>숨기려고 넣은 위장 값이 오히려 단서가 됨.","teaser":"내 카드는? →","credit":"자료 · DGIST(이데일리)"},
+{"photo":"/home/user/-/ops/items/LC128/photos/018_0006424956_1.jpg","pos":"80% 50%","cap":"그래서","title":"지금 쓰는 카드 얘기는 <a>아님</a>","body":"앞으로 기기에 양자내성암호를 넣을 때 생길 허점을 미리 찾은 연구.<br>교통카드·IoT·자동차처럼 손에 쥐는 기기일수록 중요.<br>아시아크립트 2026 채택, 8일 홍콩 발표.","teaser":"","credit":"자료 · DGIST(이데일리)"}],
+"end":{"body2":"보안 기술도 믿을 게 없다 vs 그래도 낫다 <a>댓글</a>로! 보안 덕후 친구 태그"}}
