@@ -2093,7 +2093,7 @@
       "account": "issue.ap",
       "title": "재초환 첫 부과 1인당 2억",
       "blog_id": "2026-12-13_1030",
-      "status": "sent_awaiting_upload"
+      "status": "published_processing", "upload_post_request": "48565584308640d1b4b0b2b2a3e9f74d"
     },
     {
       "id": "BK1213SJ",
