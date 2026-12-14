@@ -2203,6 +2203,17 @@
       "revision": "f895503e",
       "threads_upload_post_job": "6c40f822bf244e788fa87fb563d276f6",
       "status": "scheduled"
+    },
+    {
+      "id": "BK1214BS",
+      "account": "legendhumormeme",
+      "title": "배성재 아빠 됐다 생방 득남 고백",
+      "type": "속보",
+      "publish_at": "2026-12-15T00:15:00+09:00",
+      "vidiq_post_id": "6af093c2-74bf-4c28-a48e-7d6dde751746",
+      "revision": "cf961435",
+      "threads_upload_post_job": "bfe63b2591984f2798fbe7f78c94232a",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
@@ -2665,6 +2676,12 @@
       "date": "2026-12-14",
       "status": "missed",
       "note": "08:47 트리거 처리 중 세션 재시작·승인 대기로 제작 못 함"
+    },
+    {
+      "id": "BK1214BS",
+      "type": "속보",
+      "date": "2026-12-14",
+      "title": "배성재 득남"
     }
   ]
 }
