@@ -2093,7 +2093,9 @@
       "account": "issue.ap",
       "title": "재초환 첫 부과 1인당 2억",
       "blog_id": "2026-12-13_1030",
-      "status": "published", "upload_post_request": "48565584308640d1b4b0b2b2a3e9f74d", "post_url": "https://www.instagram.com/p/Dg6RnkKiGEh/"
+      "status": "published",
+      "upload_post_request": "48565584308640d1b4b0b2b2a3e9f74d",
+      "post_url": "https://www.instagram.com/p/Dg6RnkKiGEh/"
     },
     {
       "id": "BK1213SJ",
@@ -2149,6 +2151,18 @@
       "revision": "73f43c4d",
       "threads_upload_post_job": "d6b749750869470ab62940b6c32c5918",
       "status": "scheduled"
+    },
+    {
+      "id": "LC125",
+      "account": "legendhumormeme",
+      "title": "오늘 밤 쌍둥이자리 유성우",
+      "blog_id": "2026-12-14_F1",
+      "publish_at": "2026-12-14T16:40:00+09:00",
+      "vidiq_post_id": "cea38839-9980-4244-a8e1-cff043c9bc68",
+      "revision": "5391baa3",
+      "threads_upload_post_job": "ac1b7a1aa61549e4b9a098062ddf9dc7",
+      "status": "ig_drafted_awaiting_publish",
+      "note": "당일 한정 추가 게시"
     }
   ],
   "pending_blogs": [
