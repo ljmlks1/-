@@ -2163,6 +2163,24 @@
       "threads_upload_post_job": "ac1b7a1aa61549e4b9a098062ddf9dc7",
       "status": "scheduled",
       "note": "당일 한정 추가 게시"
+    },
+    {
+      "id": "LC126",
+      "account": "legendhumormeme",
+      "title": "금 한 돈 101만→58만",
+      "blog_id": "2026-12-14_1900",
+      "publish_at": "2026-12-16T12:10:00+09:00",
+      "vidiq_post_id": "2e8d3a9f-f71e-4e98-9522-6c3e1d499bf9",
+      "revision": "488b7ac6",
+      "threads_upload_post_job": "6dbdf9c7186246e4a5b32134f6ee326b",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "IC059",
+      "account": "issue.ap",
+      "title": "서울 토허제 12/31 만료·재지정",
+      "blog_id": "2026-12-14_1030",
+      "status": "sent_awaiting_upload"
     }
   ],
   "pending_blogs": [
