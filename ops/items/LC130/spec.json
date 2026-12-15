@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-azure-outage",
+"cover":{"photo":"/home/user/-/ops/items/LC130/photos/r3.jpg","pos":"center 40%","tag":"IT / 화제","title":"새벽 2시 30분<br>MS 애저가 <a>멈췄다</a><br>서울·부산까지","credit":"사진 · 세계일보"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC130/photos/r7.jpg","pos":"center 40%","cap":"애저가 뭐길래","title":"멈추면 <a>남의 서비스</a>도 멈춘다","body":"애저 = MS의 클라우드. 회사들이 서버를 직접 안 사고 MS 데이터센터 컴퓨터를 빌려 쓰는 구조.<br>겉으론 A사 앱 오류 같아도 뿌리는 MS일 수 있어요.","teaser":"무엇이 멈췄냐면 →","credit":"사진 · 로이터(서울경제)"},
+{"photo":"/home/user/-/ops/items/LC130/photos/r5.jpg","pos":"center 50%","cap":"14일 새벽","title":"고장 난 건 <a>저장 장치</a>","body":"한국시간 14일 02:30쯤 여러 리전 스토리지 장애 동시 시작.<br>VM·데이터베이스·암호 키 관리까지 경고 줄줄이.<br>국내 서울 중부·부산 남부 리전도 영향권.","teaser":"범인은 →","credit":"사진 · 부산시 제공(뉴시스)"},
+{"photo":"/home/user/-/ops/items/LC130/photos/r4.jpg","pos":"center 40%","cap":"원인","title":"범인은 해커가 아니라 <a>관리 프로그램</a>","body":"스토리지 서버 관리 SW '호스트 에이전트'가 꺼지거나 실행 안 됨, 메모리 손상 징후.<br>MS: SW·설정 변경 관련성 조사 중, 사이버 공격 증거는 없음.<br>창고는 멀쩡한데 창고 관리인이 쓰러진 셈.","teaser":"복구는 →","credit":"사진 · 뉴시스 그래픽"},
+{"photo":"/home/user/-/ops/items/LC130/photos/r3.jpg","pos":"85% 50%","cap":"복구","title":"8시간 뒤 <a>VM 80%</a> 복구","body":"서버를 통째로 껐다 켜면 다른 서비스까지 흔들려서, 재부팅 없이 에이전트만 다시 띄워 하나씩 살렸어요.<br>10시 31분 공지: 영향 VM 약 80% 복구, 일부는 수작업.<br>그날 아침 업무툴·앱 결제가 꼬였다면 내역 한 번 더 확인!","teaser":"","credit":"사진 · 세계일보"}],
+"end":{"body2":"그날 아침 뭐 먹통이었나요? <a>댓글</a>로! IT 친구 태그"}}
