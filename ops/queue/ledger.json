@@ -2778,6 +2778,14 @@
       "revision": "fd0e2908",
       "threads_upload_post_job": "9fa3ca09003d494e86f87fc390381610",
       "status": "scheduled"
+    },
+    {
+      "id": "TS1215",
+      "type": "음악방송",
+      "program": "더쇼",
+      "date": "2026-12-15",
+      "status": "no_result",
+      "note": "19:17~21:57 30분 간격 확인, 1위 기사 없음(결방 추정)"
     }
   ]
 }
