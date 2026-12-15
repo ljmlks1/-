@@ -2253,7 +2253,9 @@
       "account": "issue.ap",
       "blog_id": "2026-12-15_1030",
       "title": "보금자리론 6억 KB시세",
-      "status": "sent_awaiting_upload"
+      "status": "uploading",
+      "upload_post_request": "93fc6c0d3d9148378ca218b2b95b60b9",
+      "user_ok": "2026-12-15 19:48 KST 올려"
     },
     {
       "id": "LC132",
