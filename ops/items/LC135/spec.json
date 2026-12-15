@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-nasa-ai-hack",
+"cover":{"photo":"/home/user/-/ops/items/LC135/photos/s3.jpg","pos":"center 50%","tag":"IT / 보안","title":"NASA·핵연구소 <a>80곳</a><br>AI 해킹에 뚫렸다?<br>범인은 단 <a>2명</a>","credit":"사진 · 조선일보"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC135/photos/s2.jpg","pos":"center 50%","cap":"14일(현지시간) 드러남","title":"미국 기관 <a>약 80곳</a>","body":"연방: NASA, 에너지부, 특허청, 국립공원관리청, 연방 법원<br>핵·안보: 오크리지 국립연구소, 네바다 국가안보구역<br>NASA에선 로그인 인증정보·메일함 파일이 빠져나간 정황.","teaser":"어떻게 들켰냐면 →","credit":"사진 · UPI(국민일보)"},
+{"photo":"/home/user/-/ops/items/LC135/photos/r1.jpg","pos":"center 40%","cap":"반전","title":"해커가 <a>실수로</a> 자기 데이터 노출","body":"보안업체 소크레이더·허드슨록·인프라워치가 최근 며칠 새 발견.<br>남은 기록에 AI를 쓴 흔적과 털어 간 정보의 단서.<br>잠재 피해 대상은 300곳 이상으로 추정.","teaser":"뚫린 구멍은 →","credit":"사진 · 게티이미지뱅크(동아일보)"},
+{"photo":"/home/user/-/ops/items/LC135/photos/n_KSC-20200623-PH-JBS02_0027.jpg","pos":"center 50%","cap":"뚫린 곳","title":"MS 서버 SW <a>IIS</a> 구멍 하나","body":"MS가 8일 치명적 취약점 공개·패치, 영국 정부 9일 경보.<br>그 사이 패치 안 한 서버에 AI로 빠르게 공격.<br>“AI 덕분에 공격자가 최대 100배 빠르게” — 소크레이더 CEO<br>한국 서버 170여 대도 노출된 것으로 알려져.","teaser":"MS 사장 경고 →","credit":"사진 · NASA (퍼블릭 도메인)"},
+{"photo":"/home/user/-/ops/items/LC135/photos/s1.jpg","pos":"center 30%","cap":"MS 사장 경고","title":"“<a>60일</a> 안에 전기·물 멈출 수도”","body":"브래드 스미스 MS 사장(13일 인터뷰): “지금은 퍼펙트 스톰”<br>위험한 건 AI 자체가 아니라 AI 에이전트를 악용하는 사람.<br>“2년 전엔 강대국만 하던 일을 이젠 한 사람이 할 수 있다.”","teaser":"","credit":"사진 · 국민일보"}],
+"end":{"body2":"비밀번호 여러 곳에 똑같이 쓰는 사람? <a>댓글</a>로 자수! 2단계 인증 켜고 저장"}}
