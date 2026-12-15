@@ -2225,6 +2225,35 @@
       "revision": "117fbf00",
       "threads_upload_post_job": "9a7d814d620d4c56a3d3d59af0ca4528",
       "status": "scheduled"
+    },
+    {
+      "id": "LC129",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-15_F1",
+      "title": "버핏 유언장 비서 40억 직원 1억3천",
+      "publish_at": "2026-12-16T21:30:00+09:00",
+      "vidiq_post_id": "068e0499-30ba-436f-a44f-194b596086ed",
+      "revision": "67c4d5e3",
+      "threads_upload_post_job": "f38483147b394e7caea345f9c6ce55c3",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC130",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-14_X1",
+      "title": "MS 애저 새벽 장애 서울·부산",
+      "publish_at": "2026-12-17T07:30:00+09:00",
+      "vidiq_post_id": "cc10f537-901c-4262-8783-2519be3286ee",
+      "revision": "380abf9d",
+      "threads_upload_post_job": "67ba2419c83d4c9aaa195fee91db6bcb",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "IC060",
+      "account": "issue.ap",
+      "blog_id": "2026-12-15_1030",
+      "title": "보금자리론 6억 KB시세",
+      "status": "sent_awaiting_upload"
     }
   ],
   "pending_blogs": [
