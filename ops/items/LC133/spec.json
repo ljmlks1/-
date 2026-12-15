@@ -1,0 +1,9 @@
+{"brand":"humor","slug":"humor-openai-skydive",
+"cover":{"photo":"/home/user/-/ops/items/LC133/photos/r1.jpg","pos":"30% 50%","tag":"IT / AI","title":"말만 하면 AI가 <a>마우스를</a><br>11분 걸리던 일 <a>2분</a>","credit":"사진 · 오픈AI 영상 캡처(동아일보)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC133/photos/r2.jpg","pos":"center 40%","cap":"14일(현지시간)","title":"챗GPT 새 기능 <a>‘스카이다이브’</a>","body":"하고 싶은 일을 말하면 AI가 화면을 보면서 직접 마우스를 움직이고 글자를 입력.<br>음성·글 둘 다 지시 가능.","teaser":"뭐가 다르냐면 →","credit":"사진 · 오픈AI 유튜브 캡처(동아일보)"},
+{"photo":"/home/user/-/ops/items/LC133/photos/r3.jpg","pos":"center 50%","cap":"기존과 차이","title":"말 끝나기 전에 <a>이미 시작</a>","body":"예전 AI: 화면을 한 장씩 캡처해 보고 다음 행동 → 느림.<br>스카이다이브: 보면서 동시에 듣고, 중간에 “아니, 파란색으로” 하면 바로 변경.<br>기존 조작 기능보다 10배 이상 빠름, 평균 11분 → 2분.","teaser":"시연에선 →","credit":"사진 · 오픈AI 유튜브 캡처(동아일보)"},
+{"photo":"/home/user/-/ops/items/LC133/photos/r4.jpg","pos":"center 50%","cap":"시연","title":"2048 게임에 <a>이메일 초안</a>까지","body":"말로 시키자 그림·글자 띄우기, 숫자 퍼즐 2048, 이메일 초안, 그래픽 제작.<br>근이영양증 활동가: “35세가 된 지금, 영영 잃어버렸던 것을 되찾았다.”","teaser":"누가 쓰냐면 →","credit":"사진 · 오픈AI 홈페이지(경향신문)"},
+{"photo":"/home/user/-/ops/items/LC133/photos/r5.jpg","pos":"center 50%","cap":"이용 대상","title":"맥 먼저, <a>한국 프로</a> 포함","body":"맥용 챗GPT 앱(윈도용 개발 중), 프로·비즈니스 프리미엄부터 순차.<br>유럽경제지역·영국·스위스 제외.<br>월 200달러 요금제도 주당 10시간 안팎이라는 얘기.","teaser":"걱정되는 점 →","credit":"사진 · 오픈AI(뉴시스)"},
+{"photo":"/home/user/-/ops/items/LC133/photos/r6.jpg","pos":"center 30%","cap":"주의","title":"화면 전체가 <a>실시간 전송</a>","body":"전송·영구 삭제 전엔 몇 초 멈춰 확인 시간.<br>오픈AI: 화면 영상·음성은 저장 안 함.<br>쓰기 전 메신저·은행 창은 닫아 두기, 회사 PC면 보안 규정부터.","teaser":"","credit":"사진 · AFP(서울경제)"}],
+"end":{"body2":"제일 먼저 시킬 일은? <a>댓글</a>로! 엑셀 노예 친구 태그"}}
