@@ -2711,7 +2711,7 @@
       "revision": "650d6dbc",
       "threads_upload_post_job": "23b17b59276c4553950c74a787e8304a",
       "threads_at": "2026-12-15T11:20:00+09:00",
-      "status": "ig_drafted_awaiting_publish",
+      "status": "scheduled",
       "note": "트리거 08:47 처리 지연(작업자 재시작), vidIQ 간격 제안 13:10"
     }
   ]
