@@ -2886,6 +2886,17 @@
       "date": "2026-12-16",
       "status": "no_result",
       "note": "19:17~21:25 30분 간격 확인, 1위 기사 없음(결방 추정)"
+    },
+    {
+      "id": "BK1216MC",
+      "account": "legendhumormeme",
+      "title": "MC몽 결혼 발표",
+      "type": "속보",
+      "publish_at": "immediate 2026-12-17 ~00:05 KST",
+      "vidiq_post_id": "e96cb73b-52dd-4e76-b9f4-ab3e4c53f606",
+      "revision": "08696d58",
+      "threads_upload_post_job": "a4ac1e3d5f7141138fa4568d0db8f615",
+      "status": "ig_drafted_awaiting_publish"
     }
   ]
 }
