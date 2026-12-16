@@ -2180,9 +2180,10 @@
       "account": "issue.ap",
       "title": "서울 토허제 12/31 만료·재지정",
       "blog_id": "2026-12-14_1030",
-      "status": "uploading",
+      "status": "published",
       "upload_post_request": "c8af4ae397a14ecabd4a81981e150ed0",
-      "user_ok": "2026-12-16 올려"
+      "user_ok": "2026-12-16 올려",
+      "post_url": "https://www.instagram.com/p/DhAXKijjHdq/"
     },
     {
       "id": "LC127",
