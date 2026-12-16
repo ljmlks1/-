@@ -1,0 +1,7 @@
+{"brand":"humor","slug":"humor-astra-weather",
+"cover":{"photo":"/home/user/-/ops/items/LC140/photos/p1.jpg","pos":"center 40%","tag":"과학 / AI","title":"게임용 그래픽카드 한 장으로<br><a>지구 15일 날씨</a>를 34분 만에","credit":"사진 · 뉴시스"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC140/photos/p4.jpg","pos":"center 40%","cap":"서울대 홍영준 교수팀","title":"AI 날씨 모델 <a>아스트라 웨더</a>","body":"서울대 수리과학부 연구팀이 만든 AI 날씨 예측 모델.<br>핵심은 ‘칸토로비치 어텐션’이라는 새 방식이에요.","teaser":"성능은? →","credit":"사진 · 과기정통부 제공(연합뉴스)"},
+{"photo":"/home/user/-/ops/items/LC140/photos/p2.jpg","pos":"center 50%","cap":"구글 젠캐스트와 비교","title":"예측 정확도 <a>7.1%</a> 더 좋았다","body":"2020년 데이터 기준 유럽중기예보센터 대비 지표(CRPS)가 젠캐스트보다 7.1% 개선.<br>태풍 경로 오차는 146km 더 작았어요.","teaser":"더 놀라운 건 →","credit":"사진 · 과기정통부 제공(뉴시스)"},
+{"photo":"/home/user/-/ops/items/LC140/photos/p3.jpg","pos":"center 50%","cap":"가성비","title":"학습 자원은 <a>9.8%</a>만","body":"H200 8장으로 56시간 학습, 젠캐스트 자원의 9.8%.<br>RTX 5090 한 장으로 15일치 50개 시나리오를 34분에.<br>단, 논문은 아직 동료 심사 전이에요.","teaser":"","credit":"사진 · 연합뉴스"}],
+"end":{"body2":"AI 일기예보, 믿을 만할까? <a>댓글</a>로! 우산 매번 놓치는 친구 태그"}}
