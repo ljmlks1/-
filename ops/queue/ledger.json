@@ -2343,7 +2343,7 @@
       "vidiq_post_id": "f330f73b-cbd4-4a97-adc6-3de81cf6f114",
       "revision": "681f255b",
       "threads_upload_post_job": "5fe45c3688644d6b9456baae13d5b455",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     },
     {
       "id": "LC139",
@@ -2354,7 +2354,7 @@
       "vidiq_post_id": "2a814267-6540-46a0-bfdc-136f1809e465",
       "revision": "8aad5b4d",
       "threads_upload_post_job": "b6e25b6a928348fb85a79fda3079dd16",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
