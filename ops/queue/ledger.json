@@ -2358,6 +2358,28 @@
       "revision": "8aad5b4d",
       "threads_upload_post_job": "b6e25b6a928348fb85a79fda3079dd16",
       "status": "scheduled"
+    },
+    {
+      "id": "LC140",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-16_X3",
+      "title": "아스트라 웨더 AI 날씨",
+      "publish_at": "2026-12-18T21:30:00+09:00",
+      "vidiq_post_id": "b6dbcb22-070e-4e38-bbbb-e053b304a5ae",
+      "revision": "600b784d",
+      "threads_upload_post_job": "6458c58ce810400bb94ec39544c67224",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC141",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "title": "공유·장도연 살롱드립 번호 교환",
+      "publish_at": "2026-12-19T09:00:00+09:00",
+      "vidiq_post_id": "c8818494-8a18-4c8e-b072-dc7b416c7374",
+      "revision": "9f4f019d",
+      "threads_upload_post_job": "1863d0abf9124acc9f1d9f31f720b716",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
