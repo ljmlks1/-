@@ -2301,6 +2301,35 @@
       "revision": "38f4b63a",
       "threads_upload_post_job": "a6edb81f57d04fcf91de716706e5cbb1",
       "status": "scheduled"
+    },
+    {
+      "id": "LC136",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-16_1900",
+      "title": "실손보험료 20% 인상·5세대 반값",
+      "publish_at": "2026-12-18T07:30:00+09:00",
+      "vidiq_post_id": "cfe1fbe2-7220-47f0-8a14-4d82baf57155",
+      "revision": "fe4459f7",
+      "threads_upload_post_job": "45ed02dec13c455f947afab7f84327b5",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC137",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-15_1900",
+      "title": "신용대출 1억→1천만원·무이자 축소",
+      "publish_at": "2026-12-18T12:10:00+09:00",
+      "vidiq_post_id": "310c2144-4ea9-421f-8b11-e004bab8a1a0",
+      "revision": "fccb160e",
+      "threads_upload_post_job": "9d7cf8beab7e4fafa6689ff55cf88a6e",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "IC061",
+      "account": "issue.ap",
+      "blog_id": "2026-12-16_1030",
+      "title": "2027 표준주택 공시가 서울 5.45%",
+      "status": "sent_awaiting_upload"
     }
   ],
   "pending_blogs": [
