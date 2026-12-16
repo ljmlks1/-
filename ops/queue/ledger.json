@@ -2815,11 +2815,12 @@
       "type": "예능픽",
       "program": "SBS 동상이몽2 (12/15)",
       "title": "제이블랙♥마리 아내가 딸 같다",
-      "publish_at": "2026-12-16T10:45:00+09:00",
+      "publish_at": "2026-12-16T14:20:00+09:00",
       "vidiq_post_id": "a77e58c3-400c-4d3f-a837-cd42b34f8331",
-      "revision": "cbb5aa9d",
+      "revision": "0b105d65",
       "threads_upload_post_job": "592f87c66c68498d99004e117fb6624e",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled",
+      "note": "IG 승인 대기 중 작업자 재시작 반복으로 10:45→14:20 이동, 스레드는 10:50 게시"
     }
   ]
 }
