@@ -2808,6 +2808,18 @@
       "date": "2026-12-15",
       "status": "no_result",
       "note": "19:17~21:57 30분 간격 확인, 1위 기사 없음(결방 추정)"
+    },
+    {
+      "id": "EV1216JB",
+      "account": "legendhumormeme",
+      "type": "예능픽",
+      "program": "SBS 동상이몽2 (12/15)",
+      "title": "제이블랙♥마리 아내가 딸 같다",
+      "publish_at": "2026-12-16T10:45:00+09:00",
+      "vidiq_post_id": "a77e58c3-400c-4d3f-a837-cd42b34f8331",
+      "revision": "cbb5aa9d",
+      "threads_upload_post_job": "592f87c66c68498d99004e117fb6624e",
+      "status": "ig_drafted_awaiting_publish"
     }
   ]
 }
