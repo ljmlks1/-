@@ -2920,6 +2920,18 @@
       "threads_upload_post_job": "a4ac1e3d5f7141138fa4568d0db8f615",
       "status": "published",
       "post_url": "https://www.instagram.com/p/DhA3lQjka68/"
+    },
+    {
+      "id": "EV1217RYU",
+      "account": "legendhumormeme",
+      "type": "예능픽",
+      "program": "라디오스타",
+      "title": "류현진 마감 20초 전 81억",
+      "vidiq_post_id": "ea9ebc9e-cde0-44f2-8efb-6c7e80b12a4b",
+      "revision": "cc5b4acd",
+      "threads_upload_post_job": "16f956c218a24e1f8fe41825fe3ed12f",
+      "status": "ig_drafted_awaiting_publish",
+      "note": "publishAt 12:50 지남, 시각 변경 승인 대기"
     }
   ]
 }
