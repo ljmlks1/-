@@ -2928,10 +2928,10 @@
       "program": "라디오스타",
       "title": "류현진 마감 20초 전 81억",
       "vidiq_post_id": "ea9ebc9e-cde0-44f2-8efb-6c7e80b12a4b",
-      "revision": "cc5b4acd",
+      "revision": "d72c87e0",
       "threads_upload_post_job": "16f956c218a24e1f8fe41825fe3ed12f",
-      "status": "ig_drafted_awaiting_publish",
-      "note": "publishAt 12:50 지남, 시각 변경 승인 대기"
+      "status": "scheduled",
+      "publish_at": "2026-12-17T19:30:00+09:00"
     }
   ]
 }
