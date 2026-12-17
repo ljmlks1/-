@@ -2954,6 +2954,13 @@
       "threads_upload_post_job": "16f956c218a24e1f8fe41825fe3ed12f",
       "status": "scheduled",
       "publish_at": "2026-12-17T19:30:00+09:00"
+    },
+    {
+      "id": "PEN346",
+      "type": "연금복권",
+      "account": "legendhumormeme",
+      "status": "no_result",
+      "note": "12/17 19:37~20:55 네이버 위젯이 계속 345회만 표시, 346회 미확인"
     }
   ]
 }
