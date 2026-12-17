@@ -2380,6 +2380,28 @@
       "revision": "9f4f019d",
       "threads_upload_post_job": "1863d0abf9124acc9f1d9f31f720b716",
       "status": "scheduled"
+    },
+    {
+      "id": "LC142",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-17_X3",
+      "title": "초전도 영하 3도",
+      "publish_at": "2026-12-19T12:00:00+09:00",
+      "vidiq_post_id": "3346f80e-1c56-49cc-89f8-ae2a4e0cbe64",
+      "revision": "a3c235ac",
+      "threads_upload_post_job": "c656fb7234eb424eafef7a4f8015df60",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC143",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-17_1900",
+      "title": "퇴직연금 중도인출 50대 9365만",
+      "publish_at": "2026-12-19T15:00:00+09:00",
+      "vidiq_post_id": "5638c1ec-daf3-478a-88c8-779a2d812e83",
+      "revision": "8d3d332e",
+      "threads_upload_post_job": "d8f32d9285154ed1a9bcbb45c277d37b",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
