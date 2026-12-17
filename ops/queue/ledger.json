@@ -2402,6 +2402,28 @@
       "revision": "8d3d332e",
       "threads_upload_post_job": "d8f32d9285154ed1a9bcbb45c277d37b",
       "status": "scheduled"
+    },
+    {
+      "id": "LC144",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-17_X2",
+      "title": "우리은행 해킹 1만4175건",
+      "publish_at": "2026-12-19T18:00:00+09:00",
+      "vidiq_post_id": "e0711300-e736-440d-9e30-2478924f2006",
+      "revision": "6923eea7",
+      "threads_upload_post_job": "7387b953b84f48e4badb1dfb6343f6e3",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC145",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-17_1030",
+      "title": "신혼희망타운 주식 기준일 당첨취소",
+      "publish_at": "2026-12-19T23:00:00+09:00",
+      "vidiq_post_id": "2e401514-1e41-4ed3-8a5c-7a96f11a6d11",
+      "revision": "a572f891",
+      "threads_upload_post_job": "49317e9c93e543e0a7de9fa4ea1abe53",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
