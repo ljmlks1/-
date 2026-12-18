@@ -2424,6 +2424,35 @@
       "revision": "a572f891",
       "threads_upload_post_job": "49317e9c93e543e0a7de9fa4ea1abe53",
       "status": "scheduled"
+    },
+    {
+      "id": "LC146",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-18_F1",
+      "title": "갤럭시 워치 수면무호흡 94%",
+      "publish_at": "2026-12-20T09:30:00+09:00",
+      "vidiq_post_id": "875382b9-291c-40d8-9601-a73f50bc21b7",
+      "revision": "cf7d687f",
+      "threads_upload_post_job": "4890d868c6a8470ea953e83144c15cb5",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC147",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-18_1030",
+      "title": "근로장려금 110만 가구 49만",
+      "publish_at": "2026-12-20T12:30:00+09:00",
+      "vidiq_post_id": "d6f60bb1-9de1-4be4-b062-dbd8bfb28b0e",
+      "revision": "0dcd413f",
+      "threads_upload_post_job": "84ec13e111a24f5684a5f6b360148cc9",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "IC062",
+      "account": "issue.ap",
+      "blog_id": "2026-12-18_1900",
+      "title": "장특공제 개편 2029",
+      "status": "sent_to_user_awaiting_ok"
     }
   ],
   "pending_blogs": [
