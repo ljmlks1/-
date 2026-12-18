@@ -3020,6 +3020,17 @@
       "account": "legendhumormeme",
       "status": "no_result",
       "note": "12/17 19:21~22:00 1위 기사 미확인"
+    },
+    {
+      "id": "BK1218LC",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "임찬규♥손새은 19일 결혼",
+      "publish_at": "2026-12-18T19:30:00+09:00",
+      "vidiq_post_id": "3c9b4cf4-a38a-43eb-8420-94018e35b1c4",
+      "revision": "70b9e499",
+      "threads_upload_post_job": "9cd12a2f1af2427aaab277bc73e0a089",
+      "status": "ig_drafted_awaiting_publish"
     }
   ]
 }
