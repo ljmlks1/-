@@ -3031,6 +3031,14 @@
       "revision": "70b9e499",
       "threads_upload_post_job": "9cd12a2f1af2427aaab277bc73e0a089",
       "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "MB1218",
+      "type": "음악방송1위",
+      "program": "뮤직뱅크",
+      "account": "legendhumormeme",
+      "title": "베스티 연애의 조건 첫 1위",
+      "status": "built_awaiting_user_ok"
     }
   ]
 }
