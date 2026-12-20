@@ -2506,6 +2506,28 @@
       "revision": "aeb0b932",
       "threads_upload_post_job": "c7b84c7567fe464e80ae8b534a0f9435",
       "status": "scheduled"
+    },
+    {
+      "id": "LC152",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "title": "윤경호 핑계고 대상 60.6%",
+      "publish_at": "2026-12-21T12:10:00+09:00",
+      "vidiq_post_id": "129d3c2c-13bc-4ac3-a9bb-d05c5e06c333",
+      "revision": "b4666e08",
+      "threads_upload_post_job": "dc984244f4b5432687311dad2794bb6f",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC153",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-20_1900",
+      "title": "로또 1255회 20억→14억",
+      "publish_at": "2026-12-21T15:30:00+09:00",
+      "vidiq_post_id": "9ac3f534-27e9-404a-aaad-76d493f2cd85",
+      "revision": "d9eb27e8",
+      "threads_upload_post_job": "489c8c0785834ca583696509e75b27cc",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
