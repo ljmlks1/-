@@ -2484,6 +2484,28 @@
       "status": "published",
       "post_url": "https://www.instagram.com/p/DhKQ0AJDLnl/",
       "upload_post_request": "885541415ca6488d84c01ce675855972"
+    },
+    {
+      "id": "LC150",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-20_F1",
+      "title": "AI 파쇄문서 89.7% 복원",
+      "publish_at": "2026-12-20T21:30:00+09:00",
+      "vidiq_post_id": "3611c218-49b2-48ba-b9f9-02ab6b29c1ec",
+      "revision": "4b2bdd18",
+      "threads_upload_post_job": "aafb82993b05440896fa10bced9385dc",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC151",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-19_X1",
+      "title": "애플 특허 1489억→2달러",
+      "publish_at": "2026-12-21T07:30:00+09:00",
+      "vidiq_post_id": "deec8c38-81a2-4757-8caf-573e146827cc",
+      "revision": "aeb0b932",
+      "threads_upload_post_job": "c7b84c7567fe464e80ae8b534a0f9435",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
