@@ -2445,7 +2445,7 @@
       "vidiq_post_id": "d6f60bb1-9de1-4be4-b062-dbd8bfb28b0e",
       "revision": "0dcd413f",
       "threads_upload_post_job": "84ec13e111a24f5684a5f6b360148cc9",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled"
     },
     {
       "id": "IC062",
@@ -3026,11 +3026,12 @@
       "type": "속보",
       "account": "legendhumormeme",
       "title": "임찬규♥손새은 19일 결혼",
-      "publish_at": "2026-12-18T19:30:00+09:00",
+      "publish_at": "2026-12-20T11:00:00+09:00",
       "vidiq_post_id": "3c9b4cf4-a38a-43eb-8420-94018e35b1c4",
-      "revision": "70b9e499",
+      "revision": "e2bc1aa4",
       "threads_upload_post_job": "9cd12a2f1af2427aaab277bc73e0a089",
-      "status": "ig_drafted_awaiting_publish"
+      "status": "scheduled",
+      "note": "날짜 문구 수정(내일→19일) 후 예약"
     },
     {
       "id": "MB1218",
@@ -3038,7 +3039,12 @@
       "program": "뮤직뱅크",
       "account": "legendhumormeme",
       "title": "베스티 연애의 조건 첫 1위",
-      "status": "built_awaiting_user_ok"
+      "status": "scheduled",
+      "publish_at": "2026-12-20T14:00:00+09:00",
+      "vidiq_post_id": "23a87d8f-e76c-4e3c-8468-c897f51e2b1e",
+      "revision": "c6e57508",
+      "threads_upload_post_job": "ee3886d4ecf24fe2b0e0b5c695def8f7",
+      "note": "오늘→이번 주 문구 수정"
     }
   ]
 }
