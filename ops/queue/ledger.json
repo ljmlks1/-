@@ -3076,6 +3076,13 @@
       "revision": "c6e57508",
       "threads_upload_post_job": "ee3886d4ecf24fe2b0e0b5c695def8f7",
       "note": "오늘→이번 주 문구 수정"
+    },
+    {
+      "id": "IG1220",
+      "type": "음악방송1위",
+      "program": "인기가요",
+      "status": "no_result",
+      "note": "SBS 인기가요 4주 결방, 2027-01-10 재개 (마이데일리 117/0004130432, 12/4 공식). 12/27·1/3도 결방"
     }
   ]
 }
