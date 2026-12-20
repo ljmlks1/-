@@ -2453,6 +2453,35 @@
       "blog_id": "2026-12-18_1900",
       "title": "장특공제 개편 2029",
       "status": "sent_to_user_awaiting_ok"
+    },
+    {
+      "id": "LC148",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-20_F2",
+      "title": "성심당학과 120대1",
+      "publish_at": "2026-12-20T15:30:00+09:00",
+      "vidiq_post_id": "6e2044a6-4ef0-40aa-abb2-6f2744df7bd1",
+      "revision": "e9a616bc",
+      "threads_upload_post_job": "9f79078c05c3452997df829fd2dfb4b8",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC149",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-19_F1",
+      "title": "6억 아파트 41억 낙찰",
+      "publish_at": "2026-12-20T18:30:00+09:00",
+      "vidiq_post_id": "89e56d9e-32af-4baa-9aaf-29cce661112a",
+      "revision": "5fe63369",
+      "threads_upload_post_job": "06ad2d0993444aa694d81e47819563e3",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "IC063",
+      "account": "issue.ap",
+      "blog_id": "2026-12-19_1030",
+      "title": "서울 월세 170만·세액공제",
+      "status": "sent_to_user_awaiting_ok"
     }
   ],
   "pending_blogs": [
