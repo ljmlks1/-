@@ -3179,8 +3179,11 @@
       "ig_post_id": "040236ec-58c7-4687-90f1-7feb50833406",
       "revision": "d190ed96",
       "threads": "2026-12-21T16:50:00+09:00 upload-post job e4d350484e9a447492c05c4eec3e2f37",
-      "status": "ig_drafted_awaiting_publish",
-      "note": "vidIQ 시간변경 승인 요청이 재시작으로 계속 끊김, 사용자 확인 대기"
+      "status": "published",
+      "note": "vidIQ 초안 040236ec는 게시하지 말 것(중복)",
+      "post_url": "https://www.instagram.com/p/DhNvYjADPdG/",
+      "published_at": "2026-12-21T23:55:01+09:00",
+      "published_via": "upload-post"
     }
   ]
 }
