@@ -3127,6 +3127,17 @@
       "program": "인기가요",
       "status": "no_result",
       "note": "SBS 인기가요 4주 결방, 2027-01-10 재개 (마이데일리 117/0004130432, 12/4 공식). 12/27·1/3도 결방"
+    },
+    {
+      "id": "EV1221ST",
+      "type": "예능픽",
+      "show": "SBS 미운 우리 새끼 12/20",
+      "topic": "스테파니♥브래디 앤더슨 러브스토리",
+      "dir": "ops/items/EV1221ST",
+      "ig_post_id": "245fadd5-3c08-456f-90d5-254292e4516c",
+      "publish_at": "2026-12-21T10:30:00+09:00",
+      "threads": "2026-12-21T11:10:00+09:00 upload-post job fbf456b66b6b4f96bcbae72d0dcdfb1e",
+      "status": "ig_drafted_awaiting_publish"
     }
   ]
 }
