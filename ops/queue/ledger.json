@@ -2550,6 +2550,14 @@
       "revision": "f60dacaa",
       "threads_upload_post_job": "2121e66a49924b2db155cc71a82daa10",
       "status": "scheduled"
+    },
+    {
+      "id": "IC064",
+      "account": "issue.ap",
+      "blog_id": "2026-12-21_1030",
+      "title": "미리내집 823가구",
+      "sha": "5b2ea6b9fd654a155965fcd1c18b7e90bfad335b",
+      "status": "sent_awaiting_approval"
     }
   ],
   "pending_blogs": [
