@@ -2528,6 +2528,28 @@
       "revision": "d9eb27e8",
       "threads_upload_post_job": "489c8c0785834ca583696509e75b27cc",
       "status": "scheduled"
+    },
+    {
+      "id": "LC154",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-20_F3",
+      "title": "사이버트럭 중고값 21%",
+      "publish_at": "2026-12-21T18:30:00+09:00",
+      "vidiq_post_id": "cb314b13-ffc6-479f-b158-5d6ede389371",
+      "revision": "c6b5fae5",
+      "threads_upload_post_job": "a9f883839ae7460691dc3828193e245d",
+      "status": "ig_drafted_awaiting_publish"
+    },
+    {
+      "id": "LC155",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-20_F4",
+      "title": "파리 SUV 주차비 32만원",
+      "publish_at": "2026-12-21T21:30:00+09:00",
+      "vidiq_post_id": "cf844d66-285f-4fa7-8a9c-c2444fed5595",
+      "revision": "f60dacaa",
+      "threads_upload_post_job": "2121e66a49924b2db155cc71a82daa10",
+      "status": "ig_drafted_awaiting_publish"
     }
   ],
   "pending_blogs": [
