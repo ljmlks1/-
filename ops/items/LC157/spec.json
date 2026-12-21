@@ -1,0 +1,9 @@
+{"brand":"humor","slug":"humor-paper-random-numbers",
+"cover":{"photo":"/home/user/-/ops/items/LC157/photos/y1.jpg","pos":"center 50%","tag":"과학계 발칵","title":"실험값이 컴퓨터 난수와<br>소수점 <a>14자리</a>까지 똑같다","credit":"사진 · NIST(연합뉴스)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC157/photos/y4.jpg","pos":"center 50%","cap":"전 세계 논문 검증","title":"의심 논문 <a>744편</a>","body":"블랙라이트 약 100만 편 중 500편,<br>메타사이언스 옵저버토리 약 800만 편 중 415편.<br>중복 171편 빼고 744편, 네이처 계열 논문도.","teaser":"어떻게 잡았나 →","credit":"일러스트 · 연합뉴스"},
+{"photo":"/home/user/-/ops/items/LC157/photos/y1b.jpg","pos":"center 50%","cap":"난수의 비밀","title":"같은 시드면 <a>같은 숫자</a>","body":"컴퓨터 난수는 같은 계산 방식·같은 초깃값이면 똑같은 순서로 나와요.<br>AI(클로드)로 논문 데이터를 뽑아 흔한 난수 생성기와 대조.<br>GPU는 가정용 수준.","teaser":"대표 사례 →","credit":"사진 · NIST(연합뉴스)"},
+{"photo":"/home/user/-/ops/items/LC157/photos/y2.jpg","pos":"center 50%","cap":"올해 플로스원 논문","title":"육상 선수 15명 <a>산소 섭취량</a>","body":"3,000m 달리며 쟀다는 값이<br>난수를 일정하게 바꾼 값과 소수점 아래 14자리까지 일치.<br>우연일 확률 10의 200제곱 분의 1.","teaser":"노벨상 수상자는 →","credit":"자료 · 블랙라이트(연합뉴스)"},
+{"photo":"/home/user/-/ops/items/LC157/photos/y3.jpg","pos":"center 30%","cap":"2024 노벨화학상 데이비드 베이커","title":"버티지 않고 <a>바로 사과</a>","body":"12일 공식 사과 “전적으로 책임”.<br>14일 전자현미경 사진 67장·입자 2,369개 재측정,<br>17일 논문 200여 편 자체 검증 → 3편 추가 발견.","teaser":"한국은? →","credit":"사진 · 연합뉴스"},
+{"photo":"/home/user/-/ops/items/LC157/photos/y4b.jpg","pos":"center 50%","cap":"국내 저자 포함","title":"국내 논문도 <a>32건</a>","body":"그중 국내 교신저자 25건. 코드 실수 인정도, “잘못 읽었다” 반박도.<br>아직 모두 조작이라 단정할 순 없어요.<br>시험용 데이터가 실수로 섞였을 가능성도.","teaser":"","credit":"일러스트 · 연합뉴스"}],
+"end":{"body2":"실수 vs 조작, 어떻게 봐요? <a>댓글</a>로! 대학원생 친구 태그"}}
