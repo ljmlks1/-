@@ -2557,7 +2557,9 @@
       "blog_id": "2026-12-21_1030",
       "title": "미리내집 823가구",
       "sha": "5b2ea6b9fd654a155965fcd1c18b7e90bfad335b",
-      "status": "sent_awaiting_approval"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DhM0-WTjPjS/",
+      "published_at": "2026-12-21T15:24:42+09:00"
     }
   ],
   "pending_blogs": [
