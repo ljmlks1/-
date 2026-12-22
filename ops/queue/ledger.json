@@ -2636,6 +2636,28 @@
       "status": "published",
       "post_url": "https://www.instagram.com/p/DhPaFqJjLWt/",
       "published_at": "2026-12-22T15:27:28+09:00"
+    },
+    {
+      "id": "LC162",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-21_X3",
+      "title": "디지털 은행강도 3천억",
+      "publish_at": "2026-12-23T12:10:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "96dbeccdea704253bccb717f76c72d12",
+      "threads_upload_post_job": "bc2e24c604124eeaa34e3268e179a784",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC163",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-21_1900",
+      "title": "자영업 연체 45%",
+      "publish_at": "2026-12-23T15:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "ee71e7a903424bc3bfe233c959a7fdbd",
+      "threads_upload_post_job": "48c886f51615428693ba2f18d9da3636",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
