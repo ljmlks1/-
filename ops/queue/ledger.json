@@ -3294,6 +3294,14 @@
       "ig_upload_post_job": "ba36618b1fff4994ad27305fc4663e99",
       "threads_upload_post_job": "5f99db9e0cbf41158ed53a390961f415",
       "status": "scheduled"
+    },
+    {
+      "id": "TS1222",
+      "type": "음악방송1위",
+      "show": "더쇼",
+      "date": "2026-12-22",
+      "status": "no_result",
+      "note": "19:21~21:52 4회 확인, 1위 기사 없음(결방 추정)"
     }
   ]
 }
