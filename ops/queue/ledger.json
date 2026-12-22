@@ -2604,6 +2604,36 @@
       "ig_upload_post_job": "b7ab9dbc46fe46a7bb06c02272f34c8a",
       "threads_upload_post_job": "b964b82fe39346bb8fb2add59891be2d",
       "status": "scheduled"
+    },
+    {
+      "id": "LC160",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-22_F1",
+      "title": "고려대 AI 함정 문항 164명",
+      "publish_at": "2026-12-22T21:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "1bc6eac338394aeeacc125b06c48cc69",
+      "threads_upload_post_job": "4880295c85174c17a69178cf819fb7da",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC161",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-21_F1",
+      "title": "한국인 수면 6시간50분",
+      "publish_at": "2026-12-23T07:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "abd7e225a4c04fe58d825fe1619cd4ff",
+      "threads_upload_post_job": "22258f2abd7548e8a175ac31c6c126b2",
+      "status": "scheduled"
+    },
+    {
+      "id": "IC065",
+      "account": "issue.ap",
+      "blog_id": "2026-12-22_1030",
+      "title": "주택연금 187만→263만",
+      "sha": "94bfed2b1176e5cb408afec967bdfc8156a49ac1",
+      "status": "sent_awaiting_approval"
     }
   ],
   "pending_blogs": [
