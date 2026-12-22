@@ -3324,6 +3324,18 @@
       "date": "2026-12-22",
       "status": "no_result",
       "note": "19:21~21:52 4회 확인, 1위 기사 없음(결방 추정)"
+    },
+    {
+      "id": "EV1223LYJ",
+      "type": "예능픽",
+      "show": "SBS 동상이몽2 12/22",
+      "topic": "이유진♥차경은 전 여친 편지",
+      "dir": "ops/items/EV1223LYJ",
+      "publish_at": "2026-12-23T10:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "545cef019bd540828f6c0a978550e0b8",
+      "threads_upload_post_job": "f9aa304c63374e50923197ef1985ec93",
+      "status": "scheduled"
     }
   ]
 }
