@@ -2658,6 +2658,28 @@
       "ig_upload_post_job": "ee71e7a903424bc3bfe233c959a7fdbd",
       "threads_upload_post_job": "48c886f51615428693ba2f18d9da3636",
       "status": "scheduled"
+    },
+    {
+      "id": "LC164",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-22_X1",
+      "title": "오픈AI 에이전트 결혼식",
+      "publish_at": "2026-12-23T18:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "2470e361885a46948e2b8bac79ca1c52",
+      "threads_upload_post_job": "7b2f82afa2bc4cb08a4b8494324cd971",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC165",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-22_X2",
+      "title": "올트먼 400억 요새",
+      "publish_at": "2026-12-23T21:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "261693137ec5499ba6bad4e0ab7f659f",
+      "threads_upload_post_job": "81d58c5f1fcc49d79f7f8e6bab462be8",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
