@@ -2736,6 +2736,28 @@
       "ig_upload_post_job": "adc1f0798fdd4b51aa42cb72765fdf67",
       "threads_upload_post_job": "c29e0719578848e0a700c51e1316a15c",
       "status": "scheduled"
+    },
+    {
+      "id": "LC170",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-23_X1",
+      "title": "스타십 더블캐치",
+      "publish_at": "2026-12-24T21:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "fa50160308a846ecaf71b25f2027b7e8",
+      "threads_upload_post_job": "3fae3e092bd8435696a9a401c912fc4b",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC171",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-23_X2",
+      "title": "로봇 400대 설거지",
+      "publish_at": "2026-12-25T07:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "5cc8bae017184b0ab29ed738f5d4256b",
+      "threads_upload_post_job": "2e25aed71c29468ba6e9ccaed512c032",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
