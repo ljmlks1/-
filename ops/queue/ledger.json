@@ -2680,6 +2680,37 @@
       "ig_upload_post_job": "261693137ec5499ba6bad4e0ab7f659f",
       "threads_upload_post_job": "81d58c5f1fcc49d79f7f8e6bab462be8",
       "status": "scheduled"
+    },
+    {
+      "id": "LC166",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "연예랭킹 13위",
+      "title": "나다 1월 23일 결혼",
+      "publish_at": "2026-12-24T07:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "b92c3c467ff44c66b767b10719f3c99e",
+      "threads_upload_post_job": "6f3908ff5bdd4427a60ddeac14b4819a",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC167",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-22_F2",
+      "title": "머스크 아이 주식 2주",
+      "publish_at": "2026-12-24T12:10:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "7b532f99134646b6b542a578f9b7dfe3",
+      "threads_upload_post_job": "e04eb957aa084892844829b49c6ee241",
+      "status": "scheduled"
+    },
+    {
+      "id": "IC066",
+      "account": "issue.ap",
+      "blog_id": "2026-12-23_1030",
+      "title": "보편형 공공임대 1,299만",
+      "sha": "1588c632aeb5e5b5fff9049526faa833f1a08a27",
+      "status": "sent_awaiting_approval"
     }
   ],
   "pending_blogs": [
