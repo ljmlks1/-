@@ -3390,6 +3390,14 @@
       "ig_upload_post_job": "545cef019bd540828f6c0a978550e0b8",
       "threads_upload_post_job": "f9aa304c63374e50923197ef1985ec93",
       "status": "scheduled"
+    },
+    {
+      "id": "SC1223",
+      "type": "음악방송1위",
+      "show": "쇼챔피언",
+      "date": "2026-12-23",
+      "status": "no_result",
+      "note": "19:21~21:52 3회 확인, 1위 기사 없음(연말 결방 추정)"
     }
   ]
 }
