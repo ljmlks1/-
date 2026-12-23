@@ -2711,6 +2711,29 @@
       "title": "보편형 공공임대 1,299만",
       "sha": "1588c632aeb5e5b5fff9049526faa833f1a08a27",
       "status": "sent_awaiting_approval"
+    },
+    {
+      "id": "LC168",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-23_1900",
+      "title": "민생지킴크레딧 월 1만원",
+      "publish_at": "2026-12-24T15:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "779c293265c64dec92925408adb1356b",
+      "threads_upload_post_job": "74815a999cdb4c92a80b72d0a15a22c0",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC169",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "연예랭킹 8위",
+      "title": "김무열 미스터 바코드",
+      "publish_at": "2026-12-24T18:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "adc1f0798fdd4b51aa42cb72765fdf67",
+      "threads_upload_post_job": "c29e0719578848e0a700c51e1316a15c",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
