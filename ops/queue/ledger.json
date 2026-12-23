@@ -3422,6 +3422,18 @@
       "date": "2026-12-23",
       "status": "no_result",
       "note": "19:21~21:52 3회 확인, 1위 기사 없음(연말 결방 추정)"
+    },
+    {
+      "id": "EV1224SHT",
+      "type": "예능픽",
+      "show": "KBS2 슈퍼맨이 돌아왔다 12/23",
+      "topic": "심형탁♥사야 쌍둥이 임신",
+      "dir": "ops/items/EV1224SHT",
+      "publish_at": "2026-12-24T10:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "69cb4d17e7914940b0090dc87c222624",
+      "threads_upload_post_job": "f3f154149a0847ad9928d798f519d964",
+      "status": "scheduled"
     }
   ]
 }
