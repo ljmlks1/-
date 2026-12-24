@@ -3543,6 +3543,18 @@
       "account": "legendhumormeme",
       "status": "no_result",
       "note": "12/24 19:21~22:10 엠카운트다운 1위 기사 없음(연말 결방 추정)"
+    },
+    {
+      "id": "EV1225KK",
+      "type": "예능픽",
+      "account": "legendhumormeme",
+      "program": "끼리끼리2",
+      "title": "결혼식도 전인데 벌써 '슈돌' 섭외?",
+      "publish_at": "2026-12-25T10:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "0dc27e1866704cb0ad4ed0980195ea2f",
+      "threads_upload_post_job": "c4ca0e52b3124f19bcfb2943d2eae3af",
+      "status": "scheduled"
     }
   ]
 }
