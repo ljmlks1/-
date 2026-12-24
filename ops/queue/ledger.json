@@ -2788,7 +2788,9 @@
       "blog_id": "2026-12-24_1900",
       "title": "삼성전자 배당 28일",
       "sha": "d699106eab36e97fe02f31e26df16740fcdfd83f",
-      "status": "sent_awaiting_approval"
+      "status": "published",
+      "post_url": "https://www.instagram.com/p/DhUeJNDjCpL/",
+      "published_at": "2026-12-24T14:39:10+09:00"
     }
   ],
   "pending_blogs": [
