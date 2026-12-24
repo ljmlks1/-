@@ -3489,6 +3489,19 @@
       "ig_upload_post_job": "69cb4d17e7914940b0090dc87c222624",
       "threads_upload_post_job": "f3f154149a0847ad9928d798f519d964",
       "status": "scheduled"
+    },
+    {
+      "id": "PEN347",
+      "type": "연금복권",
+      "account": "legendhumormeme",
+      "title": "연금복권720+ 347회 5조 329786 / 보너스 080077",
+      "verify": "네이버 위젯(동행복권) + 다음 검색 결과 일치",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/DhVAkWDjF-9/",
+      "threads_upload_post_job": "8731a6101f5a4658b97c01c51810cc15",
+      "threads_at": "2026-12-24T20:20:00+09:00",
+      "status": "published",
+      "published_at": "2026-12-24T19:39+09:00"
     }
   ]
 }
