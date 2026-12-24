@@ -2813,6 +2813,28 @@
       "ig_upload_post_job": "b759050fc7644eba8b0d6c40d30b0e8b",
       "threads_upload_post_job": "3ab60d0b6e1a4fccad90e7cb74fc3841",
       "status": "scheduled"
+    },
+    {
+      "id": "LC176",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-24_F3",
+      "title": "순천 루돌프 출근",
+      "publish_at": "2026-12-26T09:00:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "c0d9c4fc239943d48f03224e1d8c484a",
+      "threads_upload_post_job": "c98c4dd9f6084d3585df27527875c7ce",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC177",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-24_X3",
+      "title": "머스크 엔비디아 칩 334조",
+      "publish_at": "2026-12-26T12:00:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "1805851479bc47e7bbf65f6991585583",
+      "threads_upload_post_job": "d7ea6c3d769e47b1ab91498e1c48c0f4",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
