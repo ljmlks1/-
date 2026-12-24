@@ -2758,6 +2758,37 @@
       "ig_upload_post_job": "5cc8bae017184b0ab29ed738f5d4256b",
       "threads_upload_post_job": "2e25aed71c29468ba6e9ccaed512c032",
       "status": "scheduled"
+    },
+    {
+      "id": "LC173",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "연예랭킹 7위",
+      "title": "이상준 고척돔",
+      "publish_at": "2026-12-25T12:10:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "8bf1ca6ae5e643c991bd82cea5b3064d",
+      "threads_upload_post_job": "2001b9e11c9748de8347b8067c426ad2",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC172",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-24_F1",
+      "title": "한국인 숨기기 31개국 1위",
+      "publish_at": "2026-12-25T15:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "ec70464664f4431894a61459de8af79c",
+      "threads_upload_post_job": "c2dc5b6648954edb95d0906f2d5aad99",
+      "status": "scheduled"
+    },
+    {
+      "id": "IC067",
+      "account": "issue.ap",
+      "blog_id": "2026-12-24_1900",
+      "title": "삼성전자 배당 28일",
+      "sha": "d699106eab36e97fe02f31e26df16740fcdfd83f",
+      "status": "sent_awaiting_approval"
     }
   ],
   "pending_blogs": [
