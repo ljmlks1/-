@@ -3514,6 +3514,13 @@
       "threads_at": "2026-12-24T20:40:00+09:00",
       "status": "published",
       "published_at": "2026-12-24T19:59+09:00"
+    },
+    {
+      "id": "MC1224",
+      "type": "음악방송1위",
+      "account": "legendhumormeme",
+      "status": "no_result",
+      "note": "12/24 19:21~22:10 엠카운트다운 1위 기사 없음(연말 결방 추정)"
     }
   ]
 }
