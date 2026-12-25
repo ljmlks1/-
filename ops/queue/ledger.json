@@ -2867,6 +2867,28 @@
       "ig_via": "upload-post",
       "post_url": "https://www.instagram.com/p/DhW_k9ljDtR/",
       "published_at": "2026-12-25T14:09+09:00"
+    },
+    {
+      "id": "LC180",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-25_X1",
+      "title": "아폴로 8호 사진 속 수소폭탄",
+      "publish_at": "2026-12-26T23:00:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "2a25033ed98e49f5b3d1336bcbaa54f5",
+      "threads_upload_post_job": "8a9e52c6e1d94a82b324824b3c526de9",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC181",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-25_X3",
+      "title": "제임스웹 5년 첫 별",
+      "publish_at": "2026-12-27T09:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "8b664b1790884b28a22b0415e2c45ff7",
+      "threads_upload_post_job": "6eb3f6bf01324716bef2a6f3486ec533",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
