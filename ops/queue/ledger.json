@@ -2835,6 +2835,35 @@
       "ig_upload_post_job": "1805851479bc47e7bbf65f6991585583",
       "threads_upload_post_job": "d7ea6c3d769e47b1ab91498e1c48c0f4",
       "status": "scheduled"
+    },
+    {
+      "id": "LC178",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-24_X2",
+      "title": "SK하이닉스 남의 주식 13조",
+      "publish_at": "2026-12-26T15:00:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "16ef1e2626234ccfa09be63dd5962c1a",
+      "threads_upload_post_job": "7402b310cc9e450dac95f12d214fafc2",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC179",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-25_1900",
+      "title": "9,440억 받고 세금 0원",
+      "publish_at": "2026-12-26T18:00:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "ad051595437248889a24e3ec5bc494bb",
+      "threads_upload_post_job": "6f8c34ab841949aca93012581b4c54a4",
+      "status": "scheduled"
+    },
+    {
+      "id": "IC068",
+      "account": "issue.ap",
+      "blog_id": "2026-12-25_1030",
+      "title": "반포124 청약 현금 14억",
+      "status": "awaiting_user"
     }
   ],
   "pending_blogs": [
