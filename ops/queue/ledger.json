@@ -2889,6 +2889,28 @@
       "ig_upload_post_job": "8b664b1790884b28a22b0415e2c45ff7",
       "threads_upload_post_job": "6eb3f6bf01324716bef2a6f3486ec533",
       "status": "scheduled"
+    },
+    {
+      "id": "LC182",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-25_X2",
+      "title": "메타 AI 안경 판매금지",
+      "publish_at": "2026-12-27T12:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "5f37a85a309d4992a9d470bc9ce13e5d",
+      "threads_upload_post_job": "efc9e3c3c4af445b9250fe96d1ae0582",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC183",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-25_F1",
+      "title": "집에 현금 두라는 유럽중앙은행",
+      "publish_at": "2026-12-27T15:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "e66dec5e792d49f8b1db974451958397",
+      "threads_upload_post_job": "ac9c8154196046518f71a56a2825fb73",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
