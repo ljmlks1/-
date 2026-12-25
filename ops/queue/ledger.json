@@ -2863,7 +2863,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-25_1030",
       "title": "반포124 청약 현금 14억",
-      "status": "awaiting_user"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/DhW_k9ljDtR/",
+      "published_at": "2026-12-25T14:09+09:00"
     }
   ],
   "pending_blogs": [
