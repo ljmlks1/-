@@ -3650,6 +3650,18 @@
       "account": "legendhumormeme",
       "status": "no_result",
       "note": "12/25 19:17~22:10 뮤직뱅크 1위 기사 없음(성탄절·연말 결방 추정)"
+    },
+    {
+      "id": "EV1226DN",
+      "type": "예능픽",
+      "account": "legendhumormeme",
+      "program": "나 혼자 산다",
+      "title": "58kg 던 vs 40kg 사우나 기계",
+      "publish_at": "2026-12-26T10:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "be18013bd7bf4f9ebbcf6c15b26d2110",
+      "threads_upload_post_job": "602630228d0747c2a9fbe43e1183364d",
+      "status": "scheduled"
     }
   ]
 }
