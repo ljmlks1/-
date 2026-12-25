@@ -3621,6 +3621,13 @@
       "threads_upload_post_job": "05dd14f6aedc4789a3db4007df1eb76a",
       "status": "scheduled",
       "note": "12:10 정규 칸 30분 이내라 +40분"
+    },
+    {
+      "id": "MB1225",
+      "type": "음악방송1위",
+      "account": "legendhumormeme",
+      "status": "no_result",
+      "note": "12/25 19:17~22:10 뮤직뱅크 1위 기사 없음(성탄절·연말 결방 추정)"
     }
   ]
 }
