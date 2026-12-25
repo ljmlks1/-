@@ -3555,6 +3555,18 @@
       "ig_upload_post_job": "0dc27e1866704cb0ad4ed0980195ea2f",
       "threads_upload_post_job": "c4ca0e52b3124f19bcfb2943d2eae3af",
       "status": "scheduled"
+    },
+    {
+      "id": "BK1225KCM",
+      "type": "속보",
+      "account": "legendhumormeme",
+      "title": "KCM 15년 만의 결혼식, 그날 넷째도 있었다",
+      "publish_at": "2026-12-25T12:50:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "c7b44005141f4d9f8d6f8f66b35c610a",
+      "threads_upload_post_job": "05dd14f6aedc4789a3db4007df1eb76a",
+      "status": "scheduled",
+      "note": "12:10 정규 칸 30분 이내라 +40분"
     }
   ]
 }
