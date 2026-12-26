@@ -3723,6 +3723,28 @@
       "account": "legendhumormeme",
       "status": "no_result",
       "note": "12/26 16:47~19:30 음악중심 1위 기사 없음(연말 결방 추정)"
+    },
+    {
+      "id": "LOTTO1256",
+      "type": "로또",
+      "date": "2026-12-26",
+      "draw": 1256,
+      "nums": [
+        9,
+        10,
+        15,
+        21,
+        23,
+        40
+      ],
+      "bonus": 28,
+      "winners": 15,
+      "per_eok": "20.12",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/DhaTBzKjBIu/",
+      "threads_upload_post_job": "447c6c929f1c4462bab538d4a173760d",
+      "status": "published",
+      "note": "lotto.py 파싱 실패 → 다음 검색 + 뉴스(번호 2곳, 1등 15명·20억1154만 2곳) 대조"
     }
   ]
 }
