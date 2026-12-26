@@ -2939,7 +2939,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-26_1030",
       "title": "17억 아파트가 아직 13억대",
-      "status": "awaiting_user"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/DhaBEOjjDKL/",
+      "published_at": "2026-12-26T18:20+09:00"
     }
   ],
   "pending_blogs": [
