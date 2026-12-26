@@ -3767,6 +3767,18 @@
       "threads_upload_post_job": "447c6c929f1c4462bab538d4a173760d",
       "status": "published",
       "note": "lotto.py 파싱 실패 → 다음 검색 + 뉴스(번호 2곳, 1등 15명·20억1154만 2곳) 대조"
+    },
+    {
+      "id": "EV1227KBS",
+      "type": "예능픽",
+      "account": "legendhumormeme",
+      "program": "2026 KBS 연예대상",
+      "title": "김영희 첫 대상, 소감은 이미 다 써버렸다",
+      "publish_at": "2026-12-27T10:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "31e10ae15cc444bfb061b3a605f388da",
+      "threads_upload_post_job": "b9fdc0f4c23b468a849c17c610496e90",
+      "status": "scheduled"
     }
   ]
 }
