@@ -3716,6 +3716,13 @@
       "ig_upload_post_job": "be18013bd7bf4f9ebbcf6c15b26d2110",
       "threads_upload_post_job": "602630228d0747c2a9fbe43e1183364d",
       "status": "scheduled"
+    },
+    {
+      "id": "MQ1226",
+      "type": "음악방송1위",
+      "account": "legendhumormeme",
+      "status": "no_result",
+      "note": "12/26 16:47~19:30 음악중심 1위 기사 없음(연말 결방 추정)"
     }
   ]
 }
