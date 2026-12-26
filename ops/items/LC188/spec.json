@@ -1,0 +1,9 @@
+{"brand":"humor","slug":"humor-navercloud-hack",
+"cover":{"photo":"/home/user/-/ops/items/LC188/photos/n2.jpg","pos":"center 40%","tag":"12월 22일 해킹 확인","title":"네이버클라우드 해킹,<br>내 계정도 <a>털렸을까?</a>","credit":"사진 · 뉴시스(파이낸셜뉴스)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC188/photos/n1.jpg","pos":"center 50%","cap":"네이버 데이터센터 ‘각 세종’","title":"뚫린 곳은 <a>공공기관용</a> 서비스","body":"공공기관용 ‘관리형 쿠버네티스’ 상품.<br>새어 나간 건 신청 담당자 이메일·전화번호 일부.<br>22일 확인 → 23일 신고 → 25일 공개.","teaser":"내 네이버 아이디는? →","credit":"사진 · 네이버 제공(뉴스1)"},
+{"photo":"/home/user/-/ops/items/LC188/photos/n5.jpg","pos":"center 50%","cap":"회사 설명 기준","title":"일반 이용자 피해는 <a>없다</a>","body":"메일·블로그·네이버페이 정보가 나갔다는 발표는 아직 없어요.<br>그 기관 홈페이지 쓰는 시민도 피해 없다고.<br>단, 몇 명분인지 등 조사는 아직 진행 중.","teaser":"그런데 왜 전부 잠갔나 →","credit":"사진 · 네이버클라우드 제공"},
+{"photo":"/home/user/-/ops/items/LC188/photos/n6b.jpg","pos":"center 30%","cap":"25일 네이버클라우드 공지","title":"전 고객 <a>임시 인증키</a> 차단","body":"공공·민간·금융 고객 모두 기존 임시 인증키 사용 중지.<br>호텔 카드키처럼 누가 복사했을지 모르니 전부 새로.<br>공격자가 인증키를 훔쳐 들어온 것 같다는 설명.","teaser":"회사 담당자라면 →","credit":"사진 · 네이버클라우드 공지 캡처"},
+{"photo":"/home/user/-/ops/items/LC188/photos/dc.jpg","pos":"center 50%","cap":"서버 전산실(참고 사진)","title":"담당자는 <a>오늘</a> 확인","body":"임시 인증키 새로 받기, 멈춘 백업·배포 작업 점검.<br>접근키 유출 의심되면 새 키로 바꾸고 옛 키는 끄기.<br>낯선 접속·모르는 하위 계정도 살펴보기.","teaser":"우리가 조심할 건 →","credit":"사진 · NASA Goddard"},
+{"photo":"/home/user/-/ops/items/LC188/photos/n4.jpg","pos":"center 40%","cap":"해킹 이미지(방송화면)","title":"진짜 위험은 <a>미끼 문자</a>","body":"‘네이버 해킹 피해 확인’ 같은 링크 문자는 누르지 마세요.<br>확인은 네이버 앱을 직접 열어서.<br>2단계 인증 켜 두고, 수상하면 118로.","teaser":"","credit":"사진 · TV조선 방송화면"}],
+"end":{"body2":"네이버 2단계 인증 켜 뒀나요? <a>댓글</a>로! 보안 걱정 많은 친구 태그"}}
