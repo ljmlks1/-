@@ -2943,6 +2943,28 @@
       "ig_via": "upload-post",
       "post_url": "https://www.instagram.com/p/DhaBEOjjDKL/",
       "published_at": "2026-12-26T18:20+09:00"
+    },
+    {
+      "id": "LC186",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-26_X3",
+      "title": "온몸 하얀 판다 9살",
+      "publish_at": "2026-12-28T07:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "076d22036fa646cc94aff58f7ddba8a6",
+      "threads_upload_post_job": "7beb2aa17ec146918e0dc16594a89434",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC187",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-26_X2",
+      "title": "엑시노스 2700 AI 33%",
+      "publish_at": "2026-12-28T12:10:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "3868f053180f47e495311cac20d86f38",
+      "threads_upload_post_job": "3a42c55777b747ecb8ca1f3a1ba3b26e",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
