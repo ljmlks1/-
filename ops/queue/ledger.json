@@ -2965,6 +2965,28 @@
       "ig_upload_post_job": "3868f053180f47e495311cac20d86f38",
       "threads_upload_post_job": "3a42c55777b747ecb8ca1f3a1ba3b26e",
       "status": "scheduled"
+    },
+    {
+      "id": "LC188",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-26_X1",
+      "title": "네이버클라우드 해킹",
+      "publish_at": "2026-12-28T15:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "53ac57fdae3f49b791eb67d062e0520d",
+      "threads_upload_post_job": "ff7ad69756874bb884d61ceab0e2df5c",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC189",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-27_1900",
+      "title": "1월 월급 덜 들어온다",
+      "publish_at": "2026-12-28T18:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "68dbaf4b24bd4943b4c7d583a0f5ee23",
+      "threads_upload_post_job": "9c94e4767f6640c9b1866b465e46997f",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
