@@ -1,0 +1,8 @@
+{"brand":"humor","slug":"humor-gut-blackbox",
+"cover":{"photo":"/home/user/-/ops/items/LC192/photos/n5.jpg","pos":"center 50%","tag":"KAIST × 컬럼비아대","title":"장 속 세균이<br>몰래 <a>일기</a>를 쓴다?","credit":"이미지 · AI 생성(서울경제)"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC192/photos/ecoli.jpg","pos":"center 50%","cap":"전자현미경으로 본 대장균","title":"읽는 방법은 <a>대변</a>","body":"무엇을 먹었는지, 어떤 순서로 겪었는지<br>자기 DNA에 차곡차곡 적는 세균.<br>대변을 받아 DNA만 읽으면 돼요.","teaser":"지금 검사의 한계 →","credit":"사진 · NIAID(퍼블릭 도메인)"},
+{"photo":"/home/user/-/ops/items/LC192/photos/rec.jpg","pos":"center 50%","cap":"세균의 원래 기억 장치","title":"사진 한 장 → <a>블랙박스</a>","body":"지금 장내 세균 검사는 대변 받은 그 순간만 보여 줘요.<br>세균은 바이러스 DNA를 자기 DNA에 끼워 기억하는데,<br>유전자 가위 크리스퍼가 여기서 나왔어요.","teaser":"게으른 기록자 →","credit":"그래픽 · KAIST(뉴시스)"},
+{"photo":"/home/user/-/ops/items/LC192/photos/n2.jpg","pos":"center 40%","cap":"KAIST 연구진","title":"12% → <a>62%</a>","body":"일기 쓰는 세균이 12%뿐이라<br>기록 단백질을 고르기를 세 번 반복.<br>기록하는 양은 최대 약 5배로.","teaser":"생쥐에게 먹여 보니 →","credit":"사진 · KAIST(이뉴스투데이)"},
+{"photo":"/home/user/-/ops/items/LC192/photos/tree.jpg","pos":"center 50%","cap":"100일 세균 족보","title":"먹이마다 <a>다른 기록</a>","body":"유당, 람노스, 고지방 먹이를 바꿔 주니 기록이 달랐어요.<br>항생제 먹인 생쥐를 100일 지켜보며 세균 족보도 그렸고요.<br>단, 아직 생쥐 실험이라 사람에겐 검증 필요.","teaser":"","credit":"그래픽 · KAIST(뉴시스)"}],
+"end":{"body2":"내 장 속 일기장엔 뭐가 제일 많을까? <a>댓글</a>로! 야식러 친구 태그"}}
