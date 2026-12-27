@@ -3004,7 +3004,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-27_1030",
       "title": "39세도 청년 전세대출",
-      "status": "awaiting_user"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/DhcSB6eDHb2/",
+      "published_at": "2026-12-27T15:27+09:00"
     }
   ],
   "pending_blogs": [
