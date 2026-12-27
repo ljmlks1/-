@@ -3032,6 +3032,31 @@
       "scheduled_at": "2026-12-29T12:10+09:00",
       "threads_job": "2faf7fecaa514d68bc0cf6ec3c7e03f4",
       "threads_at": "2026-12-29T12:50+09:00"
+    },
+    {
+      "id": "LC193",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "naver_ent_rank",
+      "title": "꽃값만 1억이던 신부, 이번엔 부케 한 다발(서인영)",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "ccebf71169f24a46bb9646fc47c9ac95",
+      "scheduled_at": "2026-12-29T15:30+09:00",
+      "threads_job": "3bc437db5ab74cb48eb617bd197e4cbb",
+      "threads_at": "2026-12-29T16:10+09:00"
+    },
+    {
+      "id": "LC194",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-27_F2",
+      "title": "연고대 반도체학과 합격자 10명 중 6명이 안 왔다",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "8c28bc7e7d5943b5baa7d293cfdb02ea",
+      "scheduled_at": "2026-12-29T18:30+09:00",
+      "threads_job": "3fe576589ba640cb9ba1bb2c0da507ed",
+      "threads_at": "2026-12-29T19:10+09:00"
     }
   ],
   "pending_blogs": [
