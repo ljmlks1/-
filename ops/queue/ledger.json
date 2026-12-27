@@ -3849,6 +3849,19 @@
       "ig_upload_post_job": "31e10ae15cc444bfb061b3a605f388da",
       "threads_upload_post_job": "b9fdc0f4c23b468a849c17c610496e90",
       "status": "scheduled"
+    },
+    {
+      "id": "EV1228RM",
+      "type": "예능픽",
+      "program": "런닝맨",
+      "account": "legendhumormeme",
+      "title": "연봉 협상 땐 연락 두절, 그중 한 명이 이대호",
+      "publish_at": "2026-12-28T10:30+09:00",
+      "ig_via": "upload-post",
+      "ig_job": "b598e0230b7c4034a6320d001ce6b8e8",
+      "threads_upload_post_job": "f39bc6f7b9d041e8873340713b10baf0",
+      "threads_at": "2026-12-28T11:10+09:00",
+      "status": "scheduled"
     }
   ]
 }
