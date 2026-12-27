@@ -2987,6 +2987,24 @@
       "ig_upload_post_job": "68dbaf4b24bd4943b4c7d583a0f5ee23",
       "threads_upload_post_job": "9c94e4767f6640c9b1866b465e46997f",
       "status": "scheduled"
+    },
+    {
+      "id": "LC190",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-27_F1",
+      "title": "이삭토스트 매출 71.5%",
+      "publish_at": "2026-12-28T21:30:00+09:00",
+      "ig_via": "upload-post",
+      "ig_upload_post_job": "2fdf1ac0605f494baf8bfa8d3792066f",
+      "threads_upload_post_job": "a7cbb3eb763c458ca04866ee4aee4a21",
+      "status": "scheduled"
+    },
+    {
+      "id": "IC070",
+      "account": "issue.ap",
+      "blog_id": "2026-12-27_1030",
+      "title": "39세도 청년 전세대출",
+      "status": "awaiting_user"
     }
   ],
   "pending_blogs": [
