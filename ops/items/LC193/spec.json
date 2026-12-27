@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-seoinyoung-wedding",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC193/photos/cover.jpg",
+  "pos": "center 30%",
+  "tag": "서인영 재혼",
+  "title": "꽃값만 1억이던 신부,<br>이번엔 <a>부케 한 다발</a>",
+  "credit": "사진 · 웨딩플래너 SNS 갈무리"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC193/photos/ring.jpg",
+   "pos": "center 35%",
+   "cap": "반지를 끼워 주는 서인영",
+   "title": "26일, 서울의 한 <a>교회</a>",
+   "body": "6살 위 콘텐츠 기업 엔피(NP) 최지훈 공동대표와 결혼식.<br>혼인신고는 이미 마친 상태였어요.<br>가족과 가까운 지인만 부른 예배 형식.",
+   "teaser": "식장에 꽃이 →",
+   "credit": "사진 · 웨딩플래너 SNS 갈무리"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC193/photos/bouquet.jpg",
+   "pos": "center 30%",
+   "cap": "꽃은 손에 든 부케뿐",
+   "title": "꽃 <a>0</a>, 축가 <a>0</a>",
+   "body": "웨딩플래너 SNS 글 그대로<br>“부케 이외에 꽃은 정말 없었답니다.<br>축가도 없었습니다.”",
+   "teaser": "왜 다 뺐냐면 →",
+   "credit": "사진 · 웨딩플래너 SNS(머니투데이)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC193/photos/church.jpg",
+   "pos": "center 40%",
+   "cap": "크리스마스트리 말고는 장식 없던 식장",
+   "title": "“그때 <a>안 좋은 기억</a>이 있어서”",
+   "body": "2023년 첫 결혼식은 꽃 장식에만 약 1억 원.<br>유튜브에서 직접 밝힌 이유는<br>“축가랑 꽃은 그때 안 좋은 기억이 있어서 다 뺐다.”",
+   "teaser": "하객석엔 반가운 얼굴 →",
+   "credit": "사진 · 웨딩플래너 SNS(머니투데이)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC193/photos/jewelry.jpg",
+   "pos": "center 35%",
+   "cap": "하객으로 온 쥬얼리 멤버들",
+   "title": "쥬얼리가 <a>다시</a> 모였다",
+   "body": "박정아·이지현·조민아, 그리고 린·브라이언·별까지.<br>첫 결혼식 땐 초대 못 받았다던 조민아는<br>1시간 반 일찍 와서 “내 딸 시집보내는 느낌”.",
+   "teaser": "",
+   "credit": "사진 · 이지현 SNS(엑스포츠뉴스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC193/photos/bw.jpg",
+   "pos": "center 30%",
+   "cap": "두 번째 결혼식의 신부",
+   "title": "1억 대신 <a>사랑 가득</a>",
+   "body": "웨딩플래너가 남긴 한 줄<br>“그럼에도 풍성하고 따뜻하고<br>사랑 가득했던 언니의 결혼식”",
+   "teaser": "",
+   "credit": "사진 · 웨딩플래너 SNS(스포츠조선)"
+  }
+ ],
+ "end": {
+  "body2": "화려한 결혼식 vs 소박한 결혼식? <a>댓글</a>로! 예비 신부 친구 태그"
+ }
+}
