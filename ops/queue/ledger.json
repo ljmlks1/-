@@ -3088,7 +3088,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-28_1030",
       "title": "3%대 주담대가 5%로? 매달 26만 원 더",
-      "status": "awaiting_approval"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/Dhe2mUNDAZk/",
+      "published_at": "2026-12-28T15:25+09:00"
     }
   ],
   "pending_blogs": [
