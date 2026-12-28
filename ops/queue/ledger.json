@@ -3116,6 +3116,30 @@
       "scheduled_at": "2026-12-30T15:30+09:00",
       "threads_job": "aff7b003ce444a579bc6e1bf688b55b7",
       "threads_at": "2026-12-30T16:10+09:00"
+    },
+    {
+      "id": "LC199",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-28_X2",
+      "title": "해커가 AI한테 화냈다 “누가 다 옮기래”",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "b23646acb011418cbb5518d5691e0748",
+      "scheduled_at": "2026-12-30T18:30+09:00",
+      "threads_job": "d789a6a212b34610908d1973c01bd660",
+      "threads_at": "2026-12-30T19:10+09:00"
+    },
+    {
+      "id": "LC200",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-27_X1",
+      "title": "12단 만들 줄 알면서 8단부터 찍은 이유",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "e11e7e28aa1442f1bfd9b91e675f31c5",
+      "scheduled_at": "2026-12-30T21:30+09:00",
+      "threads_job": "6b9864b6df5945c2a881d993ea561b1b",
+      "threads_at": "2026-12-30T22:10+09:00"
     }
   ],
   "pending_blogs": [
