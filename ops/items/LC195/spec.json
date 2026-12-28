@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-yumjunga-20th",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC195/photos/cover.jpg",
+  "pos": "center 25%",
+  "tag": "결혼 20주년",
+  "title": "염정아가 꺼낸<br><a>20년 전</a> 결혼사진",
+  "credit": "사진 · 염정아 SNS(동아닷컴)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC195/photos/peace.jpg",
+   "pos": "center 25%",
+   "cap": "브이 하는 신부 염정아",
+   "title": "“20th♥ <a>(2006.12.30~)</a>”",
+   "body": "27일 SNS에 이 한 줄과 함께 웨딩 사진 여러 장.<br>결혼기념일을 사흘 앞두고 꺼낸 사진첩이에요.",
+   "teaser": "한복 사진도 있다 →",
+   "credit": "사진 · 염정아 SNS(동아닷컴)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC195/photos/hanbok.jpg",
+   "pos": "center 40%",
+   "cap": "전통 혼례 준비 중",
+   "title": "드레스 다음은 <a>족두리</a>",
+   "body": "순백 드레스에 이어 전통 혼례까지.<br>양 볼에 연지곤지를 찍고<br>남편과 마주 앉아 술잔을 나눠 마셨대요.",
+   "teaser": "남편은 누구냐면 →",
+   "credit": "사진 · 염정아 SNS(동아닷컴)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC195/photos/hanbok2.jpg",
+   "pos": "center 30%",
+   "cap": "연지곤지 찍은 신부",
+   "title": "지인 소개 1년 만에 <a>결혼</a>",
+   "body": "남편은 정형외과 전문의 허일 씨.<br>2006년 지인 소개로 만나 약 1년 교제 끝에 결혼,<br>2008년 딸, 2009년 아들을 낳았어요.",
+   "teaser": "동료들 반응 →",
+   "credit": "사진 · 염정아 SNS(뉴시스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC195/photos/moon.jpg",
+   "pos": "center 30%",
+   "cap": "문소리와 장준환 감독",
+   "title": "같은 달 결혼한 <a>문소리</a>도",
+   "body": "차주영 “미치겠다 정말”, 박준면 “옴마야”.<br>문소리도 24일 “20년 전 사진. 2006년 크리스마스이브”라며<br>장준환 감독과의 결혼사진을 올렸어요.",
+   "teaser": "그리고 지금 →",
+   "credit": "사진 · 문소리 SNS(헤럴드뮤즈)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC195/photos/now.jpg",
+   "pos": "center 20%",
+   "cap": "지금의 염정아",
+   "title": "<a>1991년</a> 미스코리아 선",
+   "body": "같은 해 드라마 ‘우리들의 천국’으로 데뷔.<br>최근엔 ‘언니네 산지직송’ 시리즈에 고정 출연.<br>30일이면 결혼 딱 20년이에요.",
+   "teaser": "",
+   "credit": "사진 · 뉴시스"
+  }
+ ],
+ "end": {
+  "body2": "20년 뒤 꺼내 보고 싶은 사진, 있어요? <a>댓글</a>로! 결혼한 친구 태그"
+ }
+}

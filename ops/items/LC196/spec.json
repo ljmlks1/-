@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-pension-unclaimed",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC196/photos/auto.jpg",
+  "pos": "center 40%",
+  "tag": "부모님께 꼭 전화",
+  "title": "안 찾아간 국민연금<br><a>8,689억 원</a>",
+  "credit": "이미지 · 국민연금공단(이데일리)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC196/photos/sejong.jpg",
+   "pos": "center 50%",
+   "cap": "보건복지부가 있는 정부세종청사",
+   "title": "신청 안 하면 <a>0원</a>",
+   "body": "나이만 되면 들어오는 줄 알았던 국민연금, 신청해야 나와요.<br>2020년~2025년 상반기 미수령액 8,689억 원,<br>그중 노후에 받는 노령연금만 약 4,327억 원.",
+   "teaser": "우리 부모님은 몇 살부터? →",
+   "credit": "사진 · Minseong Kim, CC BY-SA 4.0"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC196/photos/sign.jpg",
+   "pos": "center 40%",
+   "cap": "국민연금공단 지사 창구",
+   "title": "64년생은 <a>내년 63세</a>",
+   "body": "57~60년생 62세, 61~64년생 63세,<br>65~68년생 64세, 69년생 이후 65세.<br>보험료를 10년 이상 냈다면 대상이에요.",
+   "teaser": "늦으면 사라지는 돈 →",
+   "credit": "사진 · 뉴스1"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC196/photos/target.jpg",
+   "pos": "center 50%",
+   "cap": "2027년 본사업 추진(공단 인포그래픽)",
+   "title": "<a>5년</a> 지나면 사라진다",
+   "body": "늦게 신청해도 최근 5년 치는 한 번에 받지만<br>그 전 달 몫은 소멸, 이자도 안 붙어요.<br>이렇게 사라진 노령연금이 440건.",
+   "teaser": "신청서 없이 받는 길 →",
+   "credit": "이미지 · 국민연금공단(이데일리)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC196/photos/pilot.jpg",
+   "pos": "center 50%",
+   "cap": "자동지급 시범사업 결과",
+   "title": "2,032명 중 <a>352명</a> 자동 수령",
+   "body": "계좌·연락처를 미리 등록하면 신청서 없이 들어오는 서비스.<br>시범사업 땐 보험료 35년 이상 낸 사람 대상.<br>내년 본사업 시작일·조건은 아직 발표 전이에요.",
+   "teaser": "빨리 받는 게 이득? →",
+   "credit": "이미지 · 국민연금공단(이데일리)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC196/photos/counter.jpg",
+   "pos": "center 40%",
+   "cap": "국민연금공단 지사 창구",
+   "title": "5년 늦추면 <a>36%</a> 더",
+   "body": "한 달 늦출 때마다 0.6%, 1년이면 7.2%.<br>월 100만 원이면 5년 뒤 월 136만 원(물가 반영 전).<br>단, 연금+소득 연 2천만 원 넘으면 피부양자 탈락.",
+   "teaser": "",
+   "credit": "사진 · 뉴스1"
+  }
+ ],
+ "end": {
+  "body2": "부모님 연금 확인은 국번 없이 <a>1355</a>! 댓글로 몇 년생인지 남겨 주세요"
+ }
+}
