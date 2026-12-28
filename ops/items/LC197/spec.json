@@ -1,0 +1,70 @@
+{
+ "brand": "humor",
+ "slug": "humor-2027-sky",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC197/photos/meteor.jpg",
+  "pos": "center 50%",
+  "tag": "새해 소원 한 번 더",
+  "title": "2027 첫 별똥별,<br><a>1월 4일 새벽</a>이 기회",
+  "credit": "사진 · NASA/Bill Ingalls(참고 사진)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/meteor.jpg",
+   "pos": "right 50%",
+   "cap": "은하수 옆 별똥별(참고 사진)",
+   "title": "달이 <a>4시 48분</a>에야 뜬다",
+   "body": "사분의자리 유성우, 별똥별의 적은 달빛인데<br>이날은 가느다란 그믐달이 새벽 4시 48분에 떠요.<br>그 전까진 하늘이 캄캄.",
+   "teaser": "그런데 아쉬운 점 →",
+   "credit": "사진 · NASA/Bill Ingalls"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/eclipse_l.jpg",
+   "pos": "center 50%",
+   "cap": "밝은 달(2024 부분월식, 참고 사진)",
+   "title": "절정은 <a>낮 12시 25분</a>",
+   "body": "한국은 한낮이라 절정은 못 봐요. 그래서 새벽이 최선.<br>조건이 완벽하면 시간당 약 80개(불빛 없는 하늘 기준).<br>도시 근처는 훨씬 적으니 몇 개만 봐도 성공!",
+   "teaser": "보는 법 →",
+   "credit": "사진 · NASA/Sara Lowthian-Hanna(2024 부분월식)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/meteor.jpg",
+   "pos": "left 50%",
+   "cap": "맨눈으로 넓게",
+   "title": "망원경 <a>필요 없음</a>",
+   "body": "가로등 없는 곳에서 휴대폰은 20분쯤 넣어 두기.<br>돗자리에 누우면 목이 편하고, 1월이니 핫팩·담요 필수.<br>전날 밤 날씨 확인하고 알람!",
+   "teaser": "1월에 하나 더 →",
+   "credit": "사진 · NASA/Bill Ingalls"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/moon.jpg",
+   "pos": "center 50%",
+   "cap": "떠오르는 보름달(참고 사진)",
+   "title": "1월 22일, <a>가장 큰 보름달</a>",
+   "body": "서울 기준 금요일 오후 5시 24분에 떠요.<br>달까지 약 35만 7,644km, 가장 작은 7월 19일 보름달보다<br>약 14% 커요.",
+   "teaser": "월식은 기대 낮추기 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/redmoon.jpg",
+   "pos": "center 40%",
+   "cap": "이런 붉은 달은 아니에요(2017 보름달)",
+   "title": "2월 21일 월식은 <a>살짝</a>",
+   "body": "반영월식이라 달이 조금 어두워지는 정도.<br>오전 6시 10분 시작, 7시 12분이면 달이 져요.<br>8월 페르세우스는 14일 새벽 2시 30분 이후가 좋아요.",
+   "teaser": "일식은 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC197/photos/eclipse_s.jpg",
+   "pos": "center 50%",
+   "cap": "2024년 미국 개기일식",
+   "title": "일식 두 번, 한국은 <a>비켜 간다</a>",
+   "body": "2월 6일 금환일식, 8월 2일 개기일식 모두 한국에선 못 봐요.<br>12월 쌍둥이자리 유성우는 최대 약 150개지만 달빛이 밝고,<br>추석 보름달은 9월 15일 저녁 6시 8분(서울).",
+   "teaser": "",
+   "credit": "사진 · NASA/GRC/Jordan Salkin"
+  }
+ ],
+ "end": {
+  "body2": "1월 4일 새벽, 무슨 소원 빌 거예요? <a>댓글</a>로! 같이 볼 친구 태그"
+ }
+}
