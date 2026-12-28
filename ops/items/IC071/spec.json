@@ -1,0 +1,70 @@
+{
+ "brand": "issue",
+ "slug": "issue-mortgage-reset",
+ "cover": {
+  "photo": "/home/user/-/ops/items/IC071/photos/banner.jpg",
+  "pos": "center 50%",
+  "tag": "5년 고정 끝나는 집",
+  "title": "3%대 주담대가 5%로?<br>매달 <a>26만 원</a> 더",
+  "credit": "사진 · 연합뉴스(데일리안)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/branch.jpg",
+   "pos": "center 50%",
+   "cap": "서울 시내 은행 대출 창구",
+   "title": "내년 재산정 <a>562조</a>",
+   "body": "2021년에 묶어 둔 5년 고정금리가 하나둘 끝나는 중.<br>새로 받는 금리는 그사이 평균 1.75%p 올랐어요.<br>내년에 금리가 다시 정해지는 주담대 562조 9,000억 원.",
+   "teaser": "우리 집은 얼마나? →",
+   "credit": "사진 · 뉴스1(조선비즈)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/banner2.jpg",
+   "pos": "center 50%",
+   "cap": "주담대 상품 현수막",
+   "title": "3억이면 <a>연 316만 원</a>",
+   "body": "30년 원리금균등, 5년 갚은 뒤 3.38% → 5.13%로 계산.<br>2억 월 약 17만 5천 원, 3억 133만 → 159만 원(+26만),<br>5억 월 약 44만 원 더. 내 금리·기간 따라 달라요.",
+   "teaser": "5년 뒤가 다른 두 상품 →",
+   "credit": "사진 · 연합뉴스(조선일보)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/loan.jpg",
+   "pos": "center 45%",
+   "cap": "은행 대출 창구",
+   "title": "혼합형이면 <a>변동</a>으로",
+   "body": "혼합형: 5년 뒤 변동금리로 바뀜 / 주기형: 그때 금리로 다시 5년 고정.<br>한 은행 2021년 12월 혼합형 3.71~4.91%가<br>변동으로 넘어가면 4.93~6.33%.",
+   "teaser": "지금은 고정이 더 싸다 →",
+   "credit": "사진 · 더팩트"
+  },
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/banner.jpg",
+   "pos": "right 50%",
+   "cap": "금리는 은행·조건마다 달라요",
+   "title": "고정 <a>4.23%~</a> vs 변동 4.37%~",
+   "body": "고정형 4.23~6.18%, 변동형 4.37~6.75%.<br>변동 기준 코픽스 11월 3.74%, 2년 11개월 만에 최고.<br>내년 방향은 증권사마다 전망이 갈려요.",
+   "teaser": "10년 고정 기다릴까 →",
+   "credit": "사진 · 연합뉴스(데일리안)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/branch.jpg",
+   "pos": "right 50%",
+   "cap": "서울 시내 은행 창구",
+   "title": "이르면 <a>3월</a>, 10년 고정",
+   "body": "금융위가 1월 방안 발표, 이르면 3월 5대 은행 출시 일정(미확정).<br>지금 신한은행 5년 고정 4.42~5.83%, 10년 4.69~6.09%.<br>결국 1월 발표 금리가 관건이에요.",
+   "teaser": "",
+   "credit": "사진 · 뉴스1(조선비즈)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/IC071/photos/loan.jpg",
+   "pos": "right 50%",
+   "cap": "갈아타기 전 은행에 물어볼 것",
+   "title": "재산정일·수수료 <a>먼저</a>",
+   "body": "중도상환수수료는 보통 3년 지나면 없어요.<br>은행에 물어볼 4가지: 금리 재산정일, 혼합형/주기형,<br>예상 금리, 중도상환수수료. 한도는 새로 심사해요.",
+   "teaser": "",
+   "credit": "사진 · 더팩트"
+  }
+ ],
+ "end": {
+  "body2": "재산정일 한 달 전 다른 은행 금리부터! <a>저장</a>하고 대출 있는 친구 태그"
+ }
+}
