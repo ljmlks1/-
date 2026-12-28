@@ -3057,6 +3057,38 @@
       "scheduled_at": "2026-12-29T18:30+09:00",
       "threads_job": "3fe576589ba640cb9ba1bb2c0da507ed",
       "threads_at": "2026-12-29T19:10+09:00"
+    },
+    {
+      "id": "LC195",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "naver_ent_rank",
+      "title": "염정아가 꺼낸 20년 전 결혼사진",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "e4328ce3738f4e1bb31b21c5096b5541",
+      "scheduled_at": "2026-12-30T07:30+09:00",
+      "threads_job": "caac2c780103420698f12ba37fc58a08",
+      "threads_at": "2026-12-30T08:10+09:00"
+    },
+    {
+      "id": "LC196",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-28_1900",
+      "title": "안 찾아간 국민연금 8,689억 원",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "20d88ee062774a27b4d28c318b1a7115",
+      "scheduled_at": "2026-12-29T21:30+09:00",
+      "threads_job": "8f6929382a144bbcb22e82bf368c0fc4",
+      "threads_at": "2026-12-29T22:10+09:00"
+    },
+    {
+      "id": "IC071",
+      "account": "issue.ap",
+      "blog_id": "2026-12-28_1030",
+      "title": "3%대 주담대가 5%로? 매달 26만 원 더",
+      "status": "awaiting_approval"
     }
   ],
   "pending_blogs": [
