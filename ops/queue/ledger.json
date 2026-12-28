@@ -3092,6 +3092,30 @@
       "ig_via": "upload-post",
       "post_url": "https://www.instagram.com/p/Dhe2mUNDAZk/",
       "published_at": "2026-12-28T15:25+09:00"
+    },
+    {
+      "id": "LC198",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-28_F1",
+      "title": "숙소가 예약 취소하면 방값 2배 물어준다?",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "4663694a75bf4d4c9121ac7ac1309b44",
+      "scheduled_at": "2026-12-30T12:10+09:00",
+      "threads_job": "cdf26985f3e542bb8197d8a29d737a1b",
+      "threads_at": "2026-12-30T12:50+09:00"
+    },
+    {
+      "id": "LC197",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-28_X3",
+      "title": "2027 첫 별똥별, 1월 4일 새벽이 기회",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "91488ed48fc847b9aa9469ddca6b8a4f",
+      "scheduled_at": "2026-12-30T15:30+09:00",
+      "threads_job": "aff7b003ce444a579bc6e1bf688b55b7",
+      "threads_at": "2026-12-30T16:10+09:00"
     }
   ],
   "pending_blogs": [
