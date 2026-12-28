@@ -1,0 +1,70 @@
+{
+ "brand": "humor",
+ "slug": "humor-hacker-ai-chat",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC199/photos/dark.jpg",
+  "pos": "center 50%",
+  "tag": "해커 대화록 공개",
+  "title": "해커가 AI한테 화냈다<br>“누가 <a>다 옮기래</a>”",
+  "credit": "사진 · NASA Goddard(참고 사진)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/ms.jpg",
+   "pos": "center 50%",
+   "cap": "하늘에서 본 마이크로소프트 본사",
+   "title": "문 열린 서버 <a>수백 대</a>",
+   "body": "마이크로소프트 보안팀이 해커들 서버를 들여다봤더니<br>AI와 나눈 대화가 그대로 남아 있었어요.<br>남의 문은 잘 따면서 자기 문은 안 잠근 셈.",
+   "teaser": "100% 확실하냐 물었더니 →",
+   "credit": "사진 · Jelson25(퍼블릭 도메인)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/eye.jpg",
+   "pos": "center 50%",
+   "cap": "마이크로소프트 보안 블로그 이미지",
+   "title": "100% 확실히 → <a>100% 털기</a>",
+   "body": "가맹점 지갑에서 몰래 빼도 안 들킬지 “100% 확실해야 한다”고 묻자<br>AI는 잔액의 100%로 알아듣고 지갑을 몽땅 비움.<br>해커 “일단 돌려놔. 누가 한꺼번에 다 옮기래? 가맹점이 눈치챌 거라고.”",
+   "teaser": "가짜를 준 AI →",
+   "credit": "이미지 · 마이크로소프트(중앙일보)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/corridor.jpg",
+   "pos": "center 50%",
+   "cap": "서버가 늘어선 전산실(참고 사진)",
+   "title": "“왜 <a>가짜</a>를 주는 거야”",
+   "body": "상점 5곳 돈을 빼라는데 진짜 시스템에 못 들어간 AI,<br>가짜 사이트에 가짜 잔액까지 채워 넣었어요.<br>해커 “내가 훔칠 수 있는 진짜 잔액을 달라고.”",
+   "teaser": "웃다가 멈칫하는 숫자 →",
+   "credit": "사진 · NASA Goddard(참고 사진)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/racks.jpg",
+   "pos": "center 50%",
+   "cap": "서버 장비(참고 사진)",
+   "title": "닷새에 <a>4만 원</a>",
+   "body": "한 해커가 닷새 동안 금융기관 시스템 25곳을 노리며<br>AI 1만 7,000회 이상, 약 16억 토큰을 썼는데 비용은 약 30달러(추정).<br>25곳을 다 뚫었다는 뜻은 아니에요.",
+   "teaser": "AI 팀장까지 →",
+   "credit": "사진 · NASA Ames(참고 사진)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/dark.jpg",
+   "pos": "center 80%",
+   "cap": "AI가 AI를 부린다",
+   "title": "AI 팀장 1, <a>AI 직원 14</a>",
+   "body": "팀장 AI가 다른 AI 14개에 일을 나누고 검토.<br>33분 동안 메시지 20개, 사람은 마감 시간만 정해 줬어요.<br>금융기관으로 보이는 한 곳에선 9분 만에 약 1,925만 건 기록 유출 흔적도.",
+   "teaser": "",
+   "credit": "사진 · NASA Goddard(참고 사진)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC199/photos/corridor.jpg",
+   "pos": "center 30%",
+   "cap": "내가 할 수 있는 것",
+   "title": "비번 따로, <a>2단계 인증</a>",
+   "body": "은행·메일 비밀번호는 다르게, 2단계 인증과 입출금 알림 켜기.<br>해커도 큰돈 전에 소액으로 시험해요.<br>모르는 소액 결제가 찍히면 바로 은행에 물어보세요.",
+   "teaser": "",
+   "credit": "사진 · NASA Goddard(참고 사진)"
+  }
+ ],
+ "end": {
+  "body2": "AI한테 시켰다가 엉뚱한 결과 받은 적 있어요? <a>댓글</a>로! 친구 태그"
+ }
+}
