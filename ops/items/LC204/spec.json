@@ -1,0 +1,52 @@
+{
+ "brand": "humor",
+ "slug": "humor-parkhaeil-santa",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC204/photos/kneel.jpg",
+  "pos": "center 40%",
+  "tag": "무릎 꿇고 눈 맞춘 산타",
+  "title": "산타 정체가<br>배우 <a>박해일</a>이었다",
+  "credit": "사진 · 야곱의 집 SNS(매일경제)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC204/photos/santa.jpg",
+   "pos": "center 30%",
+   "cap": "산타로 변신한 박해일",
+   "title": "올해도 <a>어김없이</a>",
+   "body": "영유아 보육시설 ‘야곱의 집’이 29일 SNS로 공개.<br>“올해도 어김없이 산타 할아버지가 되어<br>아이들 한 명 한 명을 반갑게 맞아주시고…”",
+   "teaser": "혼자가 아니었다 →",
+   "credit": "사진 · 야곱의 집 SNS(스포츠W)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC204/photos/gift.jpg",
+   "pos": "center 40%",
+   "cap": "선물을 건네는 산타",
+   "title": "아내·아이들까지 <a>가족 총출동</a>",
+   "body": "“선물을 고르고 포장하는 순간부터<br>가족 모두의 마음이 함께 담겼을 그 선물들.”<br>배우자와 자녀까지 한마음으로 함께했대요.",
+   "teaser": "인연은 몇 년째? →",
+   "credit": "사진 · 야곱의 집 SNS(스타뉴스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC204/photos/wave.jpg",
+   "pos": "center 40%",
+   "cap": "아이들 앞 산타",
+   "title": "<a>10년</a> 넘은 인연",
+   "body": "“10년이 넘는 시간 동안 변함없이 이어져 온 인연.<br>한 해의 크리스마스를 넘어<br>아이들의 어린 시절에 오래도록 남을 소중한 추억.”",
+   "teaser": "",
+   "credit": "사진 · 야곱의 집 SNS(매일경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC204/photos/suit.jpg",
+   "pos": "center 25%",
+   "cap": "배우 박해일",
+   "title": "조용히, <a>꾸준히</a>",
+   "body": "흰 수염을 붙인 산타 분장으로 아이들을 맞았대요.<br>시설이 SNS에 올리면서 알려진 선행이에요.<br>※ 아이들 얼굴은 원본부터 가려져 있어요.",
+   "teaser": "",
+   "credit": "사진 · 스타뉴스"
+  }
+ ],
+ "end": {
+  "body2": "올해 나만의 산타는 누구였어요? <a>댓글</a>로! 고마운 사람 태그"
+ }
+}
