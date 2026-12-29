@@ -3169,7 +3169,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-29_1030",
       "title": "난방비 70만 원, 31일 지나면 못 받아요",
-      "status": "awaiting_approval"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/Dhh2tu7jNBa/",
+      "published_at": "2026-12-29T19:23+09:00"
     },
     {
       "id": "LC203",
