@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-kimmin-silent",
+ "cover": {
+  "photo": "/home/user/-/ops/items/BK1229KM/photos/trophy.jpg",
+  "pos": "center 40%",
+  "tag": "MBC 연예대상 신인상",
+  "title": "트로피 들고<br>소감 <a>0마디</a> 퇴장",
+  "credit": "사진 · MBC(헤럴드경제)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/BK1229KM/photos/photowall.jpg",
+   "pos": "center 25%",
+   "cap": "배우 김민(포토월)",
+   "title": "신인상은 <a>김민</a>",
+   "body": "29일 ‘2026 MBC 방송연예대상’ 남자 신인상.<br>후보는 곽범·김민·김원훈·유영우·이선민,<br>‘나 혼자 산다’·‘라디오스타’로 받았어요.",
+   "teaser": "무대에 올라가서 →",
+   "credit": "사진 · 스타뉴스"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1229KM/photos/trophy.jpg",
+   "pos": "center 30%",
+   "cap": "말없이 트로피만",
+   "title": "한참 동안 <a>아무 말</a>도",
+   "body": "유재석의 호명에 무대에 올라 한참 침묵.<br>트로피를 들어 보이고 카메라를 응시하다가<br>그대로 무대에서 내려갔어요.",
+   "teaser": "MC들 반응 →",
+   "credit": "사진 · MBC(헤럴드경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1229KM/photos/mc.jpg",
+   "pos": "center 50%",
+   "cap": "MC 전현무·장도연·미나미",
+   "title": "“저희도 굉장히 <a>당황</a>스럽다”",
+   "body": "전현무 “한 번쯤 따라해 보고 싶기도 하지만<br>이 애매한 분위기 속에서 광고를 보고 오겠다.”<br>장도연 “김민만 할 수 있는 수상소감이다. 뭔지 모르겠는데 멋있었다.”",
+   "teaser": "그리고 해명 →",
+   "credit": "사진 · MBC(헤럴드경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1229KM/photos/ryu.jpg",
+   "pos": "center 40%",
+   "cap": "시상자로 다시 무대에",
+   "title": "“아까 소감을 <a>깜빡</a>하고…”",
+   "body": "베스트 엔터테이너상 시상자로 다시 나온 김민.<br>“행복하고 싶을 때 여러 선배들이 계셔서 정말 행복했다.”<br>류혜영 “앉아서 수상소감을 계속 준비하시더라.”",
+   "teaser": "콘셉트였냐면 →",
+   "credit": "사진 · MBC(엑스포츠뉴스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1229KM/photos/talk.jpg",
+   "pos": "center 40%",
+   "cap": "뒤늦은 소감",
+   "title": "정답은 <a>최민수</a> 오마주",
+   "body": "“제가 최민수 선배님을 너무 좋아해서”<br>오마주였다고 밝혔어요.<br>“제가 행복해서 수상소감을 잊고 들어갔다.”",
+   "teaser": "",
+   "credit": "사진 · MBC(엑스포츠뉴스)"
+  }
+ ],
+ "end": {
+  "body2": "나라면 소감 길게 vs 무언의 트로피? <a>댓글</a>로! 친구 태그"
+ }
+}
