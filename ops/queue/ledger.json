@@ -3170,6 +3170,32 @@
       "blog_id": "2026-12-29_1030",
       "title": "난방비 70만 원, 31일 지나면 못 받아요",
       "status": "awaiting_approval"
+    },
+    {
+      "id": "LC203",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "naver_ent",
+      "title": "30분 무대에 4억? 화사 측 답은 약 1억",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "f195a1865312496783d0ebaddaa61154",
+      "scheduled_at": "2026-12-31T15:30+09:00",
+      "threads_job": "e0f1db57c79847829c5a8c1263e47159",
+      "threads_at": "2026-12-31T16:10+09:00"
+    },
+    {
+      "id": "LC204",
+      "account": "legendhumormeme",
+      "blog_id": null,
+      "source": "naver_ent",
+      "title": "산타 정체가 배우 박해일이었다",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "18796f955ebf4e50bc98729cae95d760",
+      "scheduled_at": "2026-12-31T18:30+09:00",
+      "threads_job": "433d8bf6cebf4ba8a3b081bd4c561a3a",
+      "threads_at": "2026-12-31T19:10+09:00"
     }
   ],
   "pending_blogs": [
