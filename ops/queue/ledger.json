@@ -3143,6 +3143,33 @@
       "scheduled_at": "2026-12-30T21:30+09:00",
       "threads_job": "6b9864b6df5945c2a881d993ea561b1b",
       "threads_at": "2026-12-30T22:10+09:00"
+    },
+    {
+      "id": "LC201",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-29_F1",
+      "title": "영하 10도 10분 OK, 영상 1도 6분은 과태료 5만 원?",
+      "status": "scheduled",
+      "ig_via": "upload-post",
+      "ig_job": "fcf12f0414d64278b7d2d9101d70a733",
+      "scheduled_at": "2026-12-31T07:30+09:00",
+      "threads_job": "3cd596ff3f4d41c7aac8420424bfedae",
+      "threads_at": "2026-12-31T08:10+09:00"
+    },
+    {
+      "id": "LC202",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-28_X1",
+      "title": "크리스마스이브에 출동, 354kg 펌프를 손으로",
+      "status": "hold_until_eva3_result",
+      "note": "KST 12/29 21:30 3차 우주유영 결과 확인 후 6번 카드·캡션 수정, 목 12/31 12:10 예약"
+    },
+    {
+      "id": "IC072",
+      "account": "issue.ap",
+      "blog_id": "2026-12-29_1030",
+      "title": "난방비 70만 원, 31일 지나면 못 받아요",
+      "status": "awaiting_approval"
     }
   ],
   "pending_blogs": [
