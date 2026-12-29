@@ -2452,7 +2452,10 @@
       "account": "issue.ap",
       "blog_id": "2026-12-18_1900",
       "title": "장특공제 개편 2029",
-      "status": "sent_to_user_awaiting_ok"
+      "status": "published",
+      "ig_via": "upload-post",
+      "post_url": "https://www.instagram.com/p/Dhg2Y0vCASE/",
+      "published_at": "2026-12-29T10:02+09:00"
     },
     {
       "id": "LC148",
