@@ -3177,12 +3177,14 @@
       "blog_id": null,
       "source": "naver_ent",
       "title": "30분 무대에 4억? 화사 측 답은 약 1억",
-      "status": "scheduled",
+      "status": "published",
       "ig_via": "upload-post",
-      "ig_job": "f195a1865312496783d0ebaddaa61154",
-      "scheduled_at": "2026-12-31T15:30+09:00",
-      "threads_job": "e0f1db57c79847829c5a8c1263e47159",
-      "threads_at": "2026-12-31T16:10+09:00"
+      "ig_job": "133960e75d6f412f8a053123fa8d97aa",
+      "scheduled_at": "2026-12-29T19:03+09:00",
+      "threads_job": "2502434d79af46f080af11e8389540b5",
+      "threads_at": "2026-12-29T19:30+09:00",
+      "post_url": "https://www.instagram.com/p/Dhh0Y8tDD87/",
+      "note": "사용자 요청으로 목 15:30→즉시 게시"
     },
     {
       "id": "LC204",
@@ -3192,10 +3194,11 @@
       "title": "산타 정체가 배우 박해일이었다",
       "status": "scheduled",
       "ig_via": "upload-post",
-      "ig_job": "18796f955ebf4e50bc98729cae95d760",
-      "scheduled_at": "2026-12-31T18:30+09:00",
-      "threads_job": "433d8bf6cebf4ba8a3b081bd4c561a3a",
-      "threads_at": "2026-12-31T19:10+09:00"
+      "ig_job": "0bde3992dac54fb6bd5d18a95507e1c2",
+      "scheduled_at": "2026-12-29T20:10+09:00",
+      "threads_job": "6fa0025fbdd843438dc115a564e34744",
+      "threads_at": "2026-12-29T20:50+09:00",
+      "note": "사용자 요청으로 목 18:30→오늘 20:10"
     }
   ],
   "pending_blogs": [
