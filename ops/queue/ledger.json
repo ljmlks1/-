@@ -2573,7 +2573,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "41f90ddadbd54871a25b01536fb8af9f",
       "threads_upload_post_job": "1ccf64bc360c4139bbbe39a11f7766bf",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC157",
@@ -2584,7 +2585,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "44bb6be5c259404e9241a6780cf1bfc9",
       "threads_upload_post_job": "d3b19ebd6d29473bb5f610d916234c9c",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC158",
@@ -2595,7 +2597,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "f6be4403ff404957a90e54463fc8680f",
       "threads_upload_post_job": "528be34f7c234dd9b4669153011c3654",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC159",
@@ -2606,7 +2609,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "b7ab9dbc46fe46a7bb06c02272f34c8a",
       "threads_upload_post_job": "b964b82fe39346bb8fb2add59891be2d",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC160",
@@ -2617,7 +2621,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "1bc6eac338394aeeacc125b06c48cc69",
       "threads_upload_post_job": "4880295c85174c17a69178cf819fb7da",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC161",
@@ -2628,7 +2633,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "abd7e225a4c04fe58d825fe1619cd4ff",
       "threads_upload_post_job": "22258f2abd7548e8a175ac31c6c126b2",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC065",
@@ -2649,7 +2655,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "96dbeccdea704253bccb717f76c72d12",
       "threads_upload_post_job": "bc2e24c604124eeaa34e3268e179a784",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC163",
@@ -2660,7 +2667,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "ee71e7a903424bc3bfe233c959a7fdbd",
       "threads_upload_post_job": "48c886f51615428693ba2f18d9da3636",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC164",
@@ -2671,7 +2679,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "2470e361885a46948e2b8bac79ca1c52",
       "threads_upload_post_job": "7b2f82afa2bc4cb08a4b8494324cd971",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC165",
@@ -2682,7 +2691,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "261693137ec5499ba6bad4e0ab7f659f",
       "threads_upload_post_job": "81d58c5f1fcc49d79f7f8e6bab462be8",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC166",
@@ -2694,7 +2704,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "b92c3c467ff44c66b767b10719f3c99e",
       "threads_upload_post_job": "6f3908ff5bdd4427a60ddeac14b4819a",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC167",
@@ -2705,7 +2716,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "7b532f99134646b6b542a578f9b7dfe3",
       "threads_upload_post_job": "e04eb957aa084892844829b49c6ee241",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC066",
@@ -2726,7 +2738,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "779c293265c64dec92925408adb1356b",
       "threads_upload_post_job": "74815a999cdb4c92a80b72d0a15a22c0",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC169",
@@ -2738,7 +2751,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "adc1f0798fdd4b51aa42cb72765fdf67",
       "threads_upload_post_job": "c29e0719578848e0a700c51e1316a15c",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC170",
@@ -2749,7 +2763,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "fa50160308a846ecaf71b25f2027b7e8",
       "threads_upload_post_job": "3fae3e092bd8435696a9a401c912fc4b",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC171",
@@ -2760,7 +2775,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "5cc8bae017184b0ab29ed738f5d4256b",
       "threads_upload_post_job": "2e25aed71c29468ba6e9ccaed512c032",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC173",
@@ -2772,7 +2788,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "8bf1ca6ae5e643c991bd82cea5b3064d",
       "threads_upload_post_job": "2001b9e11c9748de8347b8067c426ad2",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC172",
@@ -2783,7 +2800,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "ec70464664f4431894a61459de8af79c",
       "threads_upload_post_job": "c2dc5b6648954edb95d0906f2d5aad99",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC067",
@@ -2804,7 +2822,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "52daf6c817194afe98d3ce941617cb55",
       "threads_upload_post_job": "a8219e31b9f949e7a64341af0cdafa78",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC175",
@@ -2815,7 +2834,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "b759050fc7644eba8b0d6c40d30b0e8b",
       "threads_upload_post_job": "3ab60d0b6e1a4fccad90e7cb74fc3841",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC176",
@@ -2826,7 +2846,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "c0d9c4fc239943d48f03224e1d8c484a",
       "threads_upload_post_job": "c98c4dd9f6084d3585df27527875c7ce",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC177",
@@ -2837,7 +2858,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "1805851479bc47e7bbf65f6991585583",
       "threads_upload_post_job": "d7ea6c3d769e47b1ab91498e1c48c0f4",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC178",
@@ -2848,7 +2870,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "16ef1e2626234ccfa09be63dd5962c1a",
       "threads_upload_post_job": "7402b310cc9e450dac95f12d214fafc2",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC179",
@@ -2859,7 +2882,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "ad051595437248889a24e3ec5bc494bb",
       "threads_upload_post_job": "6f8c34ab841949aca93012581b4c54a4",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC068",
@@ -2880,7 +2904,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "2a25033ed98e49f5b3d1336bcbaa54f5",
       "threads_upload_post_job": "8a9e52c6e1d94a82b324824b3c526de9",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC181",
@@ -2891,7 +2916,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "8b664b1790884b28a22b0415e2c45ff7",
       "threads_upload_post_job": "6eb3f6bf01324716bef2a6f3486ec533",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC182",
@@ -2902,7 +2928,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "5f37a85a309d4992a9d470bc9ce13e5d",
       "threads_upload_post_job": "efc9e3c3c4af445b9250fe96d1ae0582",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC183",
@@ -2913,7 +2940,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "e66dec5e792d49f8b1db974451958397",
       "threads_upload_post_job": "ac9c8154196046518f71a56a2825fb73",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC184",
@@ -2924,7 +2952,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "21f975a8316a48828d82723b0ec37a36",
       "threads_upload_post_job": "b31ca91abb604ccca5e2a5118c38b250",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC185",
@@ -2935,7 +2964,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "cd5b343e5fa64cbebb9094123b4e542d",
       "threads_upload_post_job": "a135e9de6eb04b7796608e34b1a0c9b6",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC069",
@@ -2956,7 +2986,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "076d22036fa646cc94aff58f7ddba8a6",
       "threads_upload_post_job": "7beb2aa17ec146918e0dc16594a89434",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC187",
@@ -2967,7 +2998,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "3868f053180f47e495311cac20d86f38",
       "threads_upload_post_job": "3a42c55777b747ecb8ca1f3a1ba3b26e",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC188",
@@ -2978,7 +3010,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "53ac57fdae3f49b791eb67d062e0520d",
       "threads_upload_post_job": "ff7ad69756874bb884d61ceab0e2df5c",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC189",
@@ -2989,7 +3022,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "68dbaf4b24bd4943b4c7d583a0f5ee23",
       "threads_upload_post_job": "9c94e4767f6640c9b1866b465e46997f",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC190",
@@ -3000,7 +3034,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "2fdf1ac0605f494baf8bfa8d3792066f",
       "threads_upload_post_job": "a7cbb3eb763c458ca04866ee4aee4a21",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC070",
@@ -3022,7 +3057,8 @@
       "ig_job": "b3732a808527451f875f7107c2dc72d1",
       "scheduled_at": "2026-12-29T07:30+09:00",
       "threads_job": "a3a0e1e9c7bd4e8bad0aa52fc8815d3f",
-      "threads_at": "2026-12-29T08:10+09:00"
+      "threads_at": "2026-12-29T08:10+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC192",
@@ -3034,7 +3070,8 @@
       "ig_job": "694911625ee446c0a4ebf259de38d06d",
       "scheduled_at": "2026-12-29T12:10+09:00",
       "threads_job": "2faf7fecaa514d68bc0cf6ec3c7e03f4",
-      "threads_at": "2026-12-29T12:50+09:00"
+      "threads_at": "2026-12-29T12:50+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC193",
@@ -3047,7 +3084,8 @@
       "ig_job": "ccebf71169f24a46bb9646fc47c9ac95",
       "scheduled_at": "2026-12-29T15:30+09:00",
       "threads_job": "3bc437db5ab74cb48eb617bd197e4cbb",
-      "threads_at": "2026-12-29T16:10+09:00"
+      "threads_at": "2026-12-29T16:10+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC194",
@@ -3059,7 +3097,8 @@
       "ig_job": "8c28bc7e7d5943b5baa7d293cfdb02ea",
       "scheduled_at": "2026-12-29T18:30+09:00",
       "threads_job": "3fe576589ba640cb9ba1bb2c0da507ed",
-      "threads_at": "2026-12-29T19:10+09:00"
+      "threads_at": "2026-12-29T19:10+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "LC195",
@@ -3068,11 +3107,13 @@
       "source": "naver_ent_rank",
       "title": "염정아가 꺼낸 20년 전 결혼사진",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "e4328ce3738f4e1bb31b21c5096b5541",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-30T07:30+09:00",
       "threads_job": "caac2c780103420698f12ba37fc58a08",
-      "threads_at": "2026-12-30T08:10+09:00"
+      "threads_at": "2026-12-30T08:10+09:00",
+      "vidiq_post_id": "a11cdb2d-fe1a-421d-8423-2ffe2d815056",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC196",
@@ -3084,7 +3125,8 @@
       "ig_job": "20d88ee062774a27b4d28c318b1a7115",
       "scheduled_at": "2026-12-29T21:30+09:00",
       "threads_job": "8f6929382a144bbcb22e82bf368c0fc4",
-      "threads_at": "2026-12-29T22:10+09:00"
+      "threads_at": "2026-12-29T22:10+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "IC071",
@@ -3102,11 +3144,13 @@
       "blog_id": "2026-12-28_F1",
       "title": "숙소가 예약 취소하면 방값 2배 물어준다?",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "4663694a75bf4d4c9121ac7ac1309b44",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-30T12:10+09:00",
       "threads_job": "cdf26985f3e542bb8197d8a29d737a1b",
-      "threads_at": "2026-12-30T12:50+09:00"
+      "threads_at": "2026-12-30T12:50+09:00",
+      "vidiq_post_id": "218180f8-c9b4-42fa-8034-806cda9ddff4",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC197",
@@ -3114,11 +3158,13 @@
       "blog_id": "2026-12-28_X3",
       "title": "2027 첫 별똥별, 1월 4일 새벽이 기회",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "91488ed48fc847b9aa9469ddca6b8a4f",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-30T15:30+09:00",
       "threads_job": "aff7b003ce444a579bc6e1bf688b55b7",
-      "threads_at": "2026-12-30T16:10+09:00"
+      "threads_at": "2026-12-30T16:10+09:00",
+      "vidiq_post_id": "3bc7f2ae-6652-4e30-b022-4ca5d22b51cc",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC199",
@@ -3126,11 +3172,13 @@
       "blog_id": "2026-12-28_X2",
       "title": "해커가 AI한테 화냈다 “누가 다 옮기래”",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "b23646acb011418cbb5518d5691e0748",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-30T18:30+09:00",
       "threads_job": "d789a6a212b34610908d1973c01bd660",
-      "threads_at": "2026-12-30T19:10+09:00"
+      "threads_at": "2026-12-30T19:10+09:00",
+      "vidiq_post_id": "246eefce-3bbc-4fac-ae51-501346a39350",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC200",
@@ -3138,11 +3186,13 @@
       "blog_id": "2026-12-27_X1",
       "title": "12단 만들 줄 알면서 8단부터 찍은 이유",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "e11e7e28aa1442f1bfd9b91e675f31c5",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-30T21:30+09:00",
       "threads_job": "6b9864b6df5945c2a881d993ea561b1b",
-      "threads_at": "2026-12-30T22:10+09:00"
+      "threads_at": "2026-12-30T22:10+09:00",
+      "vidiq_post_id": "b8a8c78a-ed82-4ca2-9f21-02a8e8e94b36",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC201",
@@ -3150,11 +3200,13 @@
       "blog_id": "2026-12-29_F1",
       "title": "영하 10도 10분 OK, 영상 1도 6분은 과태료 5만 원?",
       "status": "scheduled",
-      "ig_via": "upload-post",
-      "ig_job": "fcf12f0414d64278b7d2d9101d70a733",
+      "ig_via": "vidiq",
+      "ig_job": null,
       "scheduled_at": "2026-12-31T07:30+09:00",
       "threads_job": "3cd596ff3f4d41c7aac8420424bfedae",
-      "threads_at": "2026-12-31T08:10+09:00"
+      "threads_at": "2026-12-31T08:10+09:00",
+      "vidiq_post_id": "1f71413e-8f1f-4741-845d-c3a4b98017bc",
+      "note": "Upload-Post(이슈압축) 예약 취소 후 vidIQ 유머밈으로 재예약"
     },
     {
       "id": "LC202",
@@ -3187,7 +3239,9 @@
       "threads_job": "2502434d79af46f080af11e8389540b5",
       "threads_at": "2026-12-29T19:30+09:00",
       "post_url": "https://www.instagram.com/p/Dhh0Y8tDD87/",
-      "note": "사용자 요청으로 목 15:30→즉시 게시"
+      "note": "사용자 요청으로 목 15:30→즉시 게시",
+      "misrouted_to": "issue.ap",
+      "humor_repost": "https://www.instagram.com/p/Dhiq97aFBIG/"
     },
     {
       "id": "LC204",
@@ -3201,7 +3255,8 @@
       "scheduled_at": "2026-12-29T20:10+09:00",
       "threads_job": "6fa0025fbdd843438dc115a564e34744",
       "threads_at": "2026-12-29T20:50+09:00",
-      "note": "사용자 요청으로 목 18:30→오늘 20:10"
+      "note": "사용자 요청으로 목 18:30→오늘 20:10",
+      "misrouted_to": "issue.ap"
     }
   ],
   "pending_blogs": [
@@ -3890,7 +3945,8 @@
       "threads_upload_post_job": "8731a6101f5a4658b97c01c51810cc15",
       "threads_at": "2026-12-24T20:20:00+09:00",
       "status": "published",
-      "published_at": "2026-12-24T19:39+09:00"
+      "published_at": "2026-12-24T19:39+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "BK1224GB",
@@ -3902,7 +3958,8 @@
       "threads_upload_post_job": "a990c75e94564f1983b55d1ecc618468",
       "threads_at": "2026-12-24T20:40:00+09:00",
       "status": "published",
-      "published_at": "2026-12-24T19:59+09:00"
+      "published_at": "2026-12-24T19:59+09:00",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "MC1224",
@@ -3921,7 +3978,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "0dc27e1866704cb0ad4ed0980195ea2f",
       "threads_upload_post_job": "c4ca0e52b3124f19bcfb2943d2eae3af",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "BK1225KCM",
@@ -3933,7 +3991,8 @@
       "ig_upload_post_job": "c7b44005141f4d9f8d6f8f66b35c610a",
       "threads_upload_post_job": "05dd14f6aedc4789a3db4007df1eb76a",
       "status": "scheduled",
-      "note": "12:10 정규 칸 30분 이내라 +40분"
+      "note": "12:10 정규 칸 30분 이내라 +40분",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "MB1225",
@@ -3952,7 +4011,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "be18013bd7bf4f9ebbcf6c15b26d2110",
       "threads_upload_post_job": "602630228d0747c2a9fbe43e1183364d",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "MQ1226",
@@ -3993,7 +4053,8 @@
       "ig_via": "upload-post",
       "ig_upload_post_job": "31e10ae15cc444bfb061b3a605f388da",
       "threads_upload_post_job": "b9fdc0f4c23b468a849c17c610496e90",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "EV1228RM",
@@ -4006,7 +4067,8 @@
       "ig_job": "b598e0230b7c4034a6320d001ce6b8e8",
       "threads_upload_post_job": "f39bc6f7b9d041e8873340713b10baf0",
       "threads_at": "2026-12-28T11:10+09:00",
-      "status": "scheduled"
+      "status": "scheduled",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "EV1229AK",
@@ -4020,7 +4082,8 @@
       "threads_upload_post_job": "e4529dce268045c195446226bf644fb0",
       "threads_at": "2026-12-29T11:10+09:00",
       "status": "published",
-      "post_url": "https://www.instagram.com/p/DhgywklDP4l/"
+      "post_url": "https://www.instagram.com/p/DhgywklDP4l/",
+      "misrouted_to": "issue.ap"
     },
     {
       "id": "TS1229",
@@ -4043,7 +4106,9 @@
       "publish_at": "2026-12-29T22:35+09:00",
       "threads_upload_post_job": "0f1215227c1342fdb1125a4f103d91e8",
       "threads_at": "2026-12-29T22:50+09:00",
-      "note": "사용자 지시 '아니 유머밈에 올려'"
+      "note": "사용자 지시 '아니 유머밈에 올려'",
+      "misrouted_to": "issue.ap",
+      "humor_repost": "https://www.instagram.com/p/DhiqR2sFiLi/"
     }
   ]
 }
