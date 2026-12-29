@@ -4029,6 +4029,21 @@
       "date": "2026-12-29",
       "status": "no_result",
       "note": "19:21~22:02 30분 간격 확인, 1위 기사 없음(연말 결방 추정)"
+    },
+    {
+      "id": "BK1229KM",
+      "type": "속보",
+      "program": "MBC 방송연예대상",
+      "account": "legendhumormeme",
+      "title": "트로피 들고 소감 0마디 퇴장(김민 신인상)",
+      "status": "published",
+      "ig_via": "upload-post",
+      "ig_job": "89434a580214400292d8509fd09a50e6",
+      "post_url": "https://www.instagram.com/p/DhiMlqqjDRc/",
+      "publish_at": "2026-12-29T22:35+09:00",
+      "threads_upload_post_job": "0f1215227c1342fdb1125a4f103d91e8",
+      "threads_at": "2026-12-29T22:50+09:00",
+      "note": "사용자 지시 '아니 유머밈에 올려'"
     }
   ]
 }
