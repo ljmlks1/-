@@ -1,9 +1,61 @@
-{"brand":"humor","slug":"humor-iss-pump-fix",
-"cover":{"photo":"/home/user/-/ops/items/LC202/photos/iss075e0262329.jpg","pos":"center 40%","tag":"우주정거장 긴급 수리","title":"크리스마스이브에 출동,<br><a>354kg</a> 펌프를 손으로","credit":"사진 · NASA/CSA(참고 사진)"},
-"pages":[
-{"photo":"/home/user/-/ops/items/LC202/photos/jsc2021e064213_alt.jpg","pos":"center 50%","cap":"국제우주정거장(ISS)","title":"냉각펌프가 <a>멈췄다</a>","body":"12월 21일, 정거장 밖 냉각펌프 하나가 멈췄어요.<br>열을 빼는 암모니아 배관은 딱 두 줄,<br>한 줄로 버티느라 장비를 줄줄이 꺼 뒀대요.","teaser":"첫 출동은 →","credit":"사진 · NASA"},
-{"photo":"/home/user/-/ops/items/LC202/photos/iss075e0068637.jpg","pos":"center 40%","cap":"헬멧에 비친 아닐 메논(참고 사진)","title":"꺾쇠 하나에 <a>6시간</a>","body":"24일 NASA 아닐 메논·캐나다 조슈아 쿠트릭이 나갔지만<br>배관을 잡은 꺾쇠가 꿈쩍도 안 해<br>6시간 넘게 매달리고도 펌프를 못 뗐어요.","teaser":"답은 렌치 →","credit":"사진 · NASA/Anil Menon"},
-{"photo":"/home/user/-/ops/items/LC202/photos/iss075e0262250.jpg","pos":"center 50%","cap":"로봇팔 위의 메논(참고 사진)","title":"꺾쇠 손잡이를 <a>통째로</a>","body":"연휴에 출근한 지상팀 아이디어로 27일 재출동.<br>작은 렌치·바이스 집게로 손잡이를 떼고 L자 육각렌치로 대신.<br>날아가는 나사는 쿠트릭이 받아 냈어요.","teaser":"그리고 354kg →","credit":"사진 · CSA/Joshua Kutryk"},
-{"photo":"/home/user/-/ops/items/LC202/photos/s135e007515.jpg","pos":"center 50%","cap":"같은 종류 펌프를 옮기는 모습(2011)","title":"354kg, <a>손으로</a> 들고","body":"2006년에 단 펌프를 떼고 예비 펌프로 교체.<br>압력을 빼는 동안 암모니아가 눈처럼 흩날렸고,<br>이날 작업 6시간 9분, 정거장 288번째 우주유영.","teaser":"","credit":"사진 · NASA"},
-{"photo":"/home/user/-/ops/items/LC202/photos/iss075e0262329.jpg","pos":"center 60%","cap":"쿠트릭의 셀카(참고 사진)","title":"한 번 더 <a>나간다</a>","body":"새 펌프는 달았지만 암모니아 배관 4개 연결이 남았어요.<br>세 번째 우주유영은 한국시간 29일 밤 9시 30분쯤 예정.<br>배관을 잇고 암모니아가 돌아야 수리 끝.","teaser":"","credit":"사진 · NASA/CSA"}],
-"end":{"body2":"연휴에 불려 나간 제일 황당한 일은? <a>댓글</a>로! 친구 태그"}}
+{
+ "brand": "humor",
+ "slug": "humor-iss-pump-fix",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC202/photos/iss075e0262329.jpg",
+  "pos": "center 40%",
+  "tag": "우주정거장 긴급 수리",
+  "title": "크리스마스이브에 출동,<br><a>354kg</a> 펌프를 손으로",
+  "credit": "사진 · NASA/CSA(참고 사진)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC202/photos/jsc2021e064213_alt.jpg",
+   "pos": "center 50%",
+   "cap": "국제우주정거장(ISS)",
+   "title": "냉각펌프가 <a>멈췄다</a>",
+   "body": "12월 21일, 정거장 밖 냉각펌프 하나가 멈췄어요.<br>열을 빼는 암모니아 배관은 딱 두 줄,<br>한 줄로 버티느라 장비를 줄줄이 꺼 뒀대요.",
+   "teaser": "첫 출동은 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC202/photos/iss075e0068637.jpg",
+   "pos": "center 40%",
+   "cap": "헬멧에 비친 아닐 메논(참고 사진)",
+   "title": "꺾쇠 하나에 <a>6시간</a>",
+   "body": "24일 NASA 아닐 메논·캐나다 조슈아 쿠트릭이 나갔지만<br>배관을 잡은 꺾쇠가 꿈쩍도 안 해<br>6시간 넘게 매달리고도 펌프를 못 뗐어요.",
+   "teaser": "답은 렌치 →",
+   "credit": "사진 · NASA/Anil Menon"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC202/photos/iss075e0262250.jpg",
+   "pos": "center 50%",
+   "cap": "로봇팔 위의 메논(참고 사진)",
+   "title": "꺾쇠 손잡이를 <a>통째로</a>",
+   "body": "연휴에 출근한 지상팀 아이디어로 27일 재출동.<br>작은 렌치·바이스 집게로 손잡이를 떼고 L자 육각렌치로 대신.<br>날아가는 나사는 쿠트릭이 받아 냈어요.",
+   "teaser": "그리고 354kg →",
+   "credit": "사진 · CSA/Joshua Kutryk"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC202/photos/s135e007515.jpg",
+   "pos": "center 50%",
+   "cap": "같은 종류 펌프를 옮기는 모습(2011)",
+   "title": "354kg, <a>손으로</a> 들고",
+   "body": "2006년에 단 펌프를 떼고 예비 펌프로 교체.<br>압력을 빼는 동안 암모니아가 눈처럼 흩날렸고,<br>이날 작업 6시간 9분, 정거장 288번째 우주유영.",
+   "teaser": "세 번째 출동 결과 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC202/photos/iss075e0262329.jpg",
+   "pos": "center 60%",
+   "cap": "쿠트릭의 셀카(참고 사진)",
+   "title": "세 번째 출동, <a>수리 끝</a>",
+   "body": "한국시간 29일 밤~30일 새벽, 6시간 27분 우주유영.<br>남은 배관 4개를 잇고 고장 난 펌프는 바깥 창고로.<br>새 펌프가 돌기 시작해 냉각 회로 정상, 289번째 우주유영.",
+   "teaser": "",
+   "credit": "사진 · NASA/CSA"
+  }
+ ],
+ "end": {
+  "body2": "연휴에 불려 나간 제일 황당한 일은? <a>댓글</a>로! 친구 태그"
+ }
+}
