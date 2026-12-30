@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-ai-call-sigh",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC207/photos/p4.jpg",
+  "pos": "center center",
+  "tag": "AI 비서 전화 기준 나왔다",
+  "title": "AI가 <a>한숨</a> 쉬자<br>사람이 사과했다",
+  "credit": "사진 · 이데일리"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC207/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "정부민원안내콜센터(자료 사진)",
+   "title": "“하, 알겠다”의 <a>정체</a>",
+   "body": "건보공단 상담사가 “본인이 아니면 어렵다”고 하자<br>한숨 섞인 대답, 상담사는 “죄송하다”.<br>전화 건 건 사람이 시킨 AI 비서였대요.",
+   "teaser": "얼마나 오길래 →",
+   "credit": "사진 · 헤럴드경제"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC207/photos/p3.jpg",
+   "pos": "center center",
+   "cap": "AI 비서 앱",
+   "title": "두 달 만에 <a>50배</a>",
+   "body": "주간 이용자 10월 약 2만3천 명 → 12월 약 117만 명.<br>건보 상담사 439명 중 88.8%가 하루 1통 이상 받고,<br>지치지 않고 20~30분씩 같은 질문을 반복하기도.",
+   "teaser": "그래서 정한 기준 →",
+   "credit": "사진 · 한겨레(게티이미지뱅크)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC207/photos/p1.jpg",
+   "pos": "center 30%",
+   "cap": "공무원노조 포스터",
+   "title": "한숨·반말이면 <a>끊어도 OK</a>",
+   "body": "12월 30일 정부 기준: 같은 내용 3번 이상, 한숨·반말,<br>AI인지·누가 시켰는지 안 밝히면 알리고 종료 가능.<br>AI한테 형식적으로 사과하라고 시키는 것도 금지.",
+   "teaser": "AI한테 시켜도 안 되는 것 →",
+   "credit": "사진 · 대한민국공무원노동조합총연맹(한국경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC207/photos/p6.jpg",
+   "pos": "center center",
+   "cap": "AI 비서 서비스(SK텔레콤 제공)",
+   "title": "내 환급금은 <a>못 물어봐</a>",
+   "body": "본인 확인이 필요한 건 AI가 이름·생년월일을 대도 답 안 해요.<br>지방세 환급금, 내 민원 진행 상황은 직접.<br>환급금은 위택스(서울은 이택스)에서 바로 조회.",
+   "teaser": "내 번호로 나간다 →",
+   "credit": "사진 · SK텔레콤(디지털타임스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC207/photos/p7.jpg",
+   "pos": "center center",
+   "cap": "에이닷올(SK텔레콤 제공)",
+   "title": "민망한 건 결국 <a>나</a>",
+   "body": "에이닷올은 내 휴대폰 번호로 걸어요(피클은 02 번호).<br>AI가 말꼬리 잡으면 상대 화면엔 내가 건 걸로.<br>공공기관은 2027년 1월 초부터, 식당·회사는 대상 아님.",
+   "teaser": "",
+   "credit": "사진 · SK텔레콤(디지털타임스)"
+  }
+ ],
+ "end": {
+  "body2": "AI한테 전화 맡겨 본 적 있다? <a>댓글</a>로! AI 비서 쓰는 친구 태그"
+ }
+}
