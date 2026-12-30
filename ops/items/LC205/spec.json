@@ -1,0 +1,70 @@
+{
+ "brand": "humor",
+ "slug": "humor-moon-jump-ai",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC205/photos/as16-113-18339.jpg",
+  "pos": "60% 40%",
+  "tag": "달 착륙 조작설 × AI",
+  "title": "달에서 <a>37cm</a> 점프<br>지구였다면 7cm",
+  "credit": "사진 · NASA"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/s72-16661.jpg",
+   "pos": "center 25%",
+   "cap": "아폴로 16호 선장 존 영",
+   "title": "조작설 <a>단골</a> 장면",
+   "body": "1972년 4월 21일, 존 영이 달에서<br>성조기에 경례하며 두 번 뛰어올랐어요.<br>“지구에서 찍고 느리게 튼 거 아니냐”는 말이 늘 따라다녔죠.",
+   "teaser": "54년 만에 AI가 쟀다 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/as16-113-18342.jpg",
+   "pos": "55% 40%",
+   "cap": "경례하는 존 영",
+   "title": "자는 <a>66cm</a> 배낭",
+   "body": "12월 23일 X의 한 이용자가 AI로 영상을 분석했어요.<br>등에 멘 생명유지장치 높이가 66cm로 정해져 있어서<br>그걸 자 삼아 한 장면씩 위치를 따라갔대요.",
+   "teaser": "나온 숫자는 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/as16-114-18388.jpg",
+   "pos": "center 45%",
+   "cap": "달 위의 존 영",
+   "title": "중력값 <a>1.75</a>",
+   "body": "첫 점프 37cm·1.30초, 두 번째 31cm·1.23초.<br>최종 1.75m/s²(오차 ±0.15), 실제 달 중력은 1.62.<br>지구(9.81)였다면 7cm 떠서 0.23초 만에 끝.",
+   "teaser": "느리게 튼 거라면? →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/as16-117-18825.jpg",
+   "pos": "center 45%",
+   "cap": "존 영과 월면차",
+   "title": "2.46배 <a>빨리</a> 돌려봤다",
+   "body": "지구 점프를 2.46배 느리게 틀면 달처럼 보여요.<br>그래서 거꾸로 빠르게 돌렸더니 경례하는 팔까지 휙휙.<br>단, 점프만으로 느린 재생을 완전히 지울 순 없대요.",
+   "teaser": "다른 증거는 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/as16-110-17960.jpg",
+   "pos": "center 55%",
+   "cap": "월면차가 튀긴 먼지",
+   "title": "먼지도 <a>돌멩이</a>처럼",
+   "body": "2012년 콜로라도대가 월면차 먼지로 잰 값 1.5±0.3.<br>공기가 없어서 먼지가 떠다니지 않고 툭 떨어져요.<br>가져온 월석·흙 382kg, 반사경은 지금도 작동 중.",
+   "teaser": "베스트 댓글 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC205/photos/as16-113-18339.jpg",
+   "pos": "65% 45%",
+   "cap": "공감 1만3천 개 댓글",
+   "title": "“큐브릭이 <a>달에 가서</a> 찍었다”",
+   "body": "“이 조작 영상은 큐브릭이 찍었다.<br>완벽주의자라서 달에 가서 촬영했다.”<br>AI 분석은 개인이 공개한 것으로 정식 논문은 아니에요.",
+   "teaser": "",
+   "credit": "사진 · NASA"
+  }
+ ],
+ "end": {
+  "body2": "달 착륙, 믿는다 vs 아직 수상하다? <a>댓글</a>로! 과학 좋아하는 친구 태그"
+ }
+}
