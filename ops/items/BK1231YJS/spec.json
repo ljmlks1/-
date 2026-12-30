@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-yoojaesuk-sbs-daesang",
+ "cover": {
+  "photo": "/home/user/-/ops/items/BK1231YJS/photos/p1.jpg",
+  "pos": "center 25%",
+  "tag": "2026 SBS 연예대상",
+  "title": "MBC선 놓치더니<br>다음 날 <a>22번째</a> 대상",
+  "credit": "사진 · SBS(스포츠월드)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/BK1231YJS/photos/p5t.jpg",
+   "pos": "center center",
+   "cap": "대상 호명 순간",
+   "title": "대상은 <a>유재석</a>",
+   "body": "29일 MBC 대상은 김연경에게 돌아갔지만<br>30일 SBS에선 김구라·신동엽·이서진·전현무·지석진을 제치고<br>‘런닝맨’·‘틈만 나면,’으로 대상을 받았어요.",
+   "teaser": "몇 번째냐면 →",
+   "credit": "사진 · SBS 방송 캡처"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1231YJS/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "올해의 예능인상 6인",
+   "title": "SBS에서만 <a>9번째</a>",
+   "body": "2008·2009·2011·2012·2015·2019·2022·2024년에 이어 9번째.<br>2005년 KBS 첫 대상 이후 지상파 3사 20번째,<br>백상예술대상까지 합치면 통산 22번째예요.",
+   "teaser": "소감은 →",
+   "credit": "사진 · SBS(스포츠월드)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1231YJS/photos/p6t.jpg",
+   "pos": "center center",
+   "cap": "수상 소감",
+   "title": "“나만 <a>즐거워선</a> 안 된다”",
+   "body": "“제 소중한 일터는 함께하는 많은 분에게도 중요한 일터.”<br>“제게 관대하기보다 다른 사람에게 관대하고<br>오롯이 내가 책임지는 사람이 되고 싶다.”",
+   "teaser": "객석이 숙연해진 한마디 →",
+   "credit": "사진 · SBS 방송 캡처"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1231YJS/photos/p3.jpg",
+   "pos": "center 40%",
+   "cap": "객석의 문근영",
+   "title": "“조용히, <a>감사한 마음</a>으로”",
+   "body": "“언젠가 이 무대에서 사라지겠지만<br>조용히, 감사한 마음으로 사라지겠다.”<br>객석의 문근영은 눈물을 글썽였어요.",
+   "teaser": "올해 3사 대상은 →",
+   "credit": "사진 · SBS 방송 캡처"
+  },
+  {
+   "photo": "/home/user/-/ops/items/BK1231YJS/photos/p4b.jpg",
+   "pos": "center center",
+   "cap": "객석의 유재석",
+   "title": "김영희·김연경 <a>첫</a> 대상, 유재석은 22번째",
+   "body": "KBS 김영희, MBC 김연경은 생애 첫 대상.<br>800회 ‘런닝맨’은 최고 인기 프로그램상,<br>‘틈만 나면,’ 유연석은 최우수상까지.",
+   "teaser": "",
+   "credit": "사진 · SBS 방송 캡처"
+  }
+ ],
+ "end": {
+  "body2": "유재석 22번째 대상, 인정? <a>댓글</a>로! 런닝맨 팬 친구 태그"
+ }
+}
