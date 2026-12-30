@@ -3213,8 +3213,13 @@
       "account": "legendhumormeme",
       "blog_id": "2026-12-28_X1",
       "title": "크리스마스이브에 출동, 354kg 펌프를 손으로",
-      "status": "hold_until_eva3_result",
-      "note": "KST 12/29 21:30 3차 우주유영 결과 확인 후 6번 카드·캡션 수정, 목 12/31 12:10 예약"
+      "status": "scheduled",
+      "note": "3차 EVA 결과(6h27m, 냉각 복구) 반영 후 예약",
+      "publish_at": "2026-12-31T18:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "e9df1b7f-bb7b-4236-8554-0ceb235776de",
+      "threads_upload_post_job": "aa11d354f87046e087c557e80373e58f",
+      "threads_at": "2026-12-31T19:10:00+09:00"
     },
     {
       "id": "IC072",
@@ -3280,6 +3285,18 @@
       "vidiq_post_id": "065e3795-dfed-42bd-918e-ccae2d1a7174",
       "threads_upload_post_job": "e36159a3b14a494a9f6eb9a86c9ca10f",
       "threads_at": "2026-12-31T16:10:00+09:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC207",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-30_F1",
+      "title": "AI가 한숨 쉬자 사람이 사과했다",
+      "publish_at": "2026-12-31T21:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "affb7590-8337-4f3e-8623-670036c684a0",
+      "threads_upload_post_job": "a3491d5f1f4b45fd9ba93d28f2c56eab",
+      "threads_at": "2026-12-31T22:10:00+09:00",
       "status": "scheduled"
     }
   ],
