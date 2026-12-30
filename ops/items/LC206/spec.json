@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-geokompsat-selfie",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC206/photos/kari.jpg",
+  "pos": "center center",
+  "tag": "3만6000km 상공 셀카",
+  "title": "천리안이 <a>옆집 위성</a>을<br>찍어버렸다",
+  "credit": "사진 · 한국항공우주연구원"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC206/photos/geo2a.jpg",
+   "pos": "center center",
+   "cap": "천리안위성 2A호",
+   "title": "구름 사진 찍던 <a>그 위성</a>",
+   "body": "일기예보 구름 사진을 보내는 천리안위성.<br>그런데 지구 말고 옆 위성까지 찍고 있었대요.<br>항우연이 12월 29일 공개했어요.",
+   "teaser": "이웃은 얼마나 가깝냐면 →",
+   "credit": "사진 · 한국항공우주연구원"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC206/photos/GSFC_20171208_Archive_e002012.jpg",
+   "pos": "center center",
+   "cap": "정지궤도에서 본 지구(참고, 미국 GOES)",
+   "title": "거리 <a>10km</a>, 바로 옆집",
+   "body": "2A호(2018년 발사, 날씨)와 2B호(2020년, 바다·대기).<br>둘 다 적도 위 약 3만6000km에 떠 있어요.<br>근데 카메라가 지구만 보고 있어서 서로 볼 일이 없었죠.",
+   "teaser": "어떻게 찾았냐면 →",
+   "credit": "사진 · NASA(참고 사진)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC206/photos/kari_bot.jpg",
+   "pos": "center center",
+   "cap": "2A호 기상영상에 찍힌 2B호",
+   "title": "<a>47만분의 1</a> 크기 점",
+   "body": "2A호 사진은 하루 1500장, 한 장이 약 4억8000만 화소.<br>거기 찍힌 2B호는 가로 18·세로 57화소.<br>궤도를 먼저 계산해 찍힐 시각만 골라냈대요.",
+   "teaser": "점 하나로 크기까지 →",
+   "credit": "사진 · 한국항공우주연구원"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC206/photos/kari_top.jpg",
+   "pos": "center center",
+   "cap": "2B호 영상에 찍힌 2A호",
+   "title": "8.7m vs 실제 <a>8.8m</a>",
+   "body": "점 하나로 계산한 2B호 크기 약 8.7m, 실제 8.8m.<br>빛 색을 나눠 보니 몸통은 금색 단열재,<br>날개는 태양전지와 비슷한 성질이 나왔어요.",
+   "teaser": "이걸 왜 찍냐면 →",
+   "credit": "사진 · 한국항공우주연구원"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC206/photos/iss073e0824130.jpg",
+   "pos": "center center",
+   "cap": "우주정거장에서 본 한반도의 밤",
+   "title": "새 위성 없이 <a>우주 감시</a>",
+   "body": "위성이 많아져 우주도 붐비는 중.<br>항우연 “우주를 살피는 눈으로도 쓰일 수 있음을 확인.”<br>아직은 가능성 확인 단계예요.",
+   "teaser": "",
+   "credit": "사진 · NASA"
+  }
+ ],
+ "end": {
+  "body2": "위성 사진에서 신기한 거 본 적 있다? <a>댓글</a>로! 우주 덕후 친구 태그"
+ }
+}
