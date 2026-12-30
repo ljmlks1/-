@@ -4109,6 +4109,19 @@
       "note": "사용자 지시 '아니 유머밈에 올려'",
       "misrouted_to": "issue.ap",
       "humor_repost": "https://www.instagram.com/p/DhiqR2sFiLi/"
+    },
+    {
+      "id": "BK1230KYK",
+      "type": "속보",
+      "date": "2026-12-30",
+      "topic": "김연경 MBC 방송연예대상 대상",
+      "brand": "humor",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "0d710950-40a8-45d5-952a-63a8bb1b2281",
+      "ig_url": "https://www.instagram.com/p/DhjZ6AWFmiB/",
+      "threads_job": "b3ddbbdcd68943be8e7bc39a181e4888",
+      "threads_at": "2026-12-30T10:05:00+09:00",
+      "status": "published"
     }
   ]
 }
