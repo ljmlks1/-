@@ -3257,6 +3257,30 @@
       "threads_at": "2026-12-29T20:50+09:00",
       "note": "사용자 요청으로 목 18:30→오늘 20:10",
       "misrouted_to": "issue.ap"
+    },
+    {
+      "id": "LC205",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-29_X2",
+      "title": "달에서 37cm 점프 지구였다면 7cm",
+      "publish_at": "2026-12-31T12:10:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "b37c54b5-b807-4c13-baab-57821c4bb70b",
+      "threads_upload_post_job": "60583f10e13345c185b73e3d48dbf58a",
+      "threads_at": "2026-12-31T12:50:00+09:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC206",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-29_X3",
+      "title": "천리안이 옆집 위성을 찍어버렸다",
+      "publish_at": "2026-12-31T15:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "065e3795-dfed-42bd-918e-ccae2d1a7174",
+      "threads_upload_post_job": "e36159a3b14a494a9f6eb9a86c9ca10f",
+      "threads_at": "2026-12-31T16:10:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
