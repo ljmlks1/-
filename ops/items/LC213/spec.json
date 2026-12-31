@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-jeonse-loan-block",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC213/photos/apt.jpg",
+  "pos": "center center",
+  "tag": "1월 1일부터 시행",
+  "title": "집 있는데 전세 살면<br>대출 연장 <a>막힐 수도</a>",
+  "credit": "사진 · Matt Kieffer (CC BY-SA 2.0)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC213/photos/p1.jpg",
+   "pos": "center center",
+   "cap": "서울 아파트",
+   "title": "<a>네 가지</a> 다 맞으면 막혀요",
+   "body": "① 부부 합산 집 한 채 ② 수도권·규제지역 아파트<br>③ 지금 남에게 세를 줌 ④ 부부 모두 한 번도 안 살아봄.<br>하나라도 어긋나면 이번 제한 대상 아님.",
+   "teaser": "하루만 살았어도 →",
+   "credit": "사진 · 매일경제(연합뉴스)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC213/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "실거주 이력",
+   "title": "하루라도 살았으면 <a>제외</a>",
+   "body": "살다가 직장·학교 때문에 옮긴 집, 부모님·자녀에게 세 준 집은 괜찮아요.<br>살았는지는 주민등록 이전 기록으로 봐요.<br>전입신고 안 했다면 증명이 까다로울 수 있어요.",
+   "teaser": "이미 받은 대출은 →",
+   "credit": "사진 · 이데일리"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC213/photos/bank.jpg",
+   "pos": "center center",
+   "cap": "시중은행",
+   "title": "묵시적 갱신은 <a>2월 말</a>이 경계",
+   "body": "12월 31일까지 갱신계약서 썼으면 예전 기준.<br>묵시적 갱신은 새 계약 시작 두 달 전을 계약일로 봐요.<br>전세 끝나는 날 2월 27일은 예전, 2월 28일은 새 기준.",
+   "teaser": "대상 아니어도 →",
+   "credit": "사진 · Narubaru7 (CC BY 4.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC213/photos/apt.jpg",
+   "pos": "70% center",
+   "cap": "보증비율 하향",
+   "title": "보증비율 80% → <a>70%</a>",
+   "body": "살아 본 1주택자도 수도권·규제지역은 보증비율 80→70%.<br>2억 빌리면 은행이 떠안는 돈 4천만 → 6천만 원, 심사가 세질 수 있어요.<br>무주택자는 그대로.",
+   "teaser": "오늘 할 일 →",
+   "credit": "사진 · Matt Kieffer (CC BY-SA 2.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC213/photos/p1.jpg",
+   "pos": "30% center",
+   "cap": "약 6만 건, 9조 3천억 원",
+   "title": "초본에 <a>주소 한 줄</a>이면 안심",
+   "body": "부부 각각 주민등록초본(과거 주소 포함) 떼기.<br>내 전세·대출 만기, 내 집 세입자 만기 적어 두기.<br>은행에 갱신계약일 기준 어느 쪽인지 꼭 확인.",
+   "teaser": "",
+   "credit": "사진 · 매일경제(연합뉴스)"
+  }
+ ],
+ "end": {
+  "body2": "우리 집 해당된다 vs 아니다? <a>댓글</a>로! 전세 사는 친구 태그"
+ }
+}
