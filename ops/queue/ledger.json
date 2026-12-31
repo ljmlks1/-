@@ -3310,6 +3310,18 @@
       "threads_upload_post_job": "6cb6596b58a645e0af3c3ba737b1d0c8",
       "threads_at": "2027-01-01T08:10:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC209",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-31_F1",
+      "title": "우유팩 잘못 버리면 30만원? 반은 맞고 반은 틀림",
+      "publish_at": "2027-01-01T12:10:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "76ed5763-ac0b-4943-8c9c-c76d736ee041",
+      "threads_upload_post_job": "5e00d344760a4787a2878649c173b68e",
+      "threads_at": "2027-01-01T12:50:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
