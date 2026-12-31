@@ -3298,6 +3298,18 @@
       "threads_upload_post_job": "a3491d5f1f4b45fd9ba93d28f2c56eab",
       "threads_at": "2026-12-31T22:10:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC208",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-29_F2",
+      "title": "파스타 2만7천 원은 OK 백반 1만3천 원은 망설",
+      "publish_at": "2027-01-01T07:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "310f949c-3200-4433-b15f-3d1df28c446e",
+      "threads_upload_post_job": "6cb6596b58a645e0af3c3ba737b1d0c8",
+      "threads_at": "2027-01-01T08:10:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
