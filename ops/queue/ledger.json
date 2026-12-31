@@ -4250,6 +4250,20 @@
       "threads_job": "99f1b689283046d4a06585d4b3635c81",
       "threads_at": "2026-12-31T14:45:00+09:00",
       "status": "published"
+    },
+    {
+      "id": "BK1231KSY",
+      "type": "연예",
+      "date": "2026-12-31",
+      "topic": "김신영 소연 매너손 (MBC 연예대상)",
+      "brand": "humor",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "5091fb37-4536-4b39-9507-8c73a0595b77",
+      "ig_url": "https://www.instagram.com/p/DhmkNTxgHiL/",
+      "threads_job": "d9b8ac3a65df4eb69737be4477774ad9",
+      "threads_at": "2026-12-31T15:45:00+09:00",
+      "status": "published",
+      "note": "사용자 '연예 하나 더 지금 올려'"
     }
   ]
 }
