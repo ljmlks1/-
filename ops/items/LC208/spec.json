@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-hansik-pasta",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC208/photos/pasta.jpg",
+  "pos": "center center",
+  "tag": "BBC가 본 서울 점심",
+  "title": "파스타 2만7천 원은 OK<br>백반 1만3천 원은 <a>망설</a>",
+  "credit": "사진 · jeffreyw (CC BY 2.0)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC208/photos/bbc.jpg",
+   "pos": "center center",
+   "cap": "영국 BBC 본사",
+   "title": "작년 한식당 <a>7천 곳</a> 폐업",
+   "body": "BBC가 12월 26일 서울 사람들을 두고 한 얘기.<br>“파스타엔 2만7천 원 가까이 쓰면서<br>한식은 1만3천 원만 넘어도 망설인다.”",
+   "teaser": "다 망하는 건 아니고 →",
+   "credit": "사진 · Richard Cooke (CC BY-SA 2.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC208/photos/kimchi.jpg",
+   "pos": "center center",
+   "cap": "김치찌개",
+   "title": "한식 줄고 <a>일식</a> 늘고",
+   "body": "한식당 40만9,300 → 40만3,299곳(1년 새 6,001곳↓).<br>같은 기간 일식당은 250곳 늘었어요.<br>“김치찌개 정식 2만5천 원이면 누가 가겠나”(55세 시민).",
+   "teaser": "서울 점심값은 →",
+   "credit": "사진 · 한국농수산식품유통공사 (KOGL)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC208/photos/kimchi.jpg",
+   "pos": "center 70%",
+   "cap": "11월 서울 평균가격",
+   "title": "만 원 안쪽은 <a>3개</a>뿐",
+   "body": "김밥 3,923원·김치찌개 백반 8,923원·칼국수 10,115원·비빔밥 12,077원.<br>대표 메뉴 8개 중 만 원 이하는 김밥·짜장면·백반.<br>4년 새 쌀값 20%, 김값 40% 넘게 올랐대요.",
+   "teaser": "사장님 발목 잡는 건 →",
+   "credit": "사진 · 한국농수산식품유통공사 (KOGL)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC208/photos/banchan.jpg",
+   "pos": "center center",
+   "cap": "반찬 리필",
+   "title": "공짜 반찬의 <a>딜레마</a>",
+   "body": "43년 된 한정식집은 재료비가 음식값의 절반(보통 30%).<br>추가 반찬 유료화? 26세 손님 “그럼 안 간다”.<br>자영업자 1,367명 중 61.7%도 반대했어요.",
+   "teaser": "주방엔 →",
+   "credit": "사진 · flowerguy (CC BY 2.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC208/photos/gejang.jpg",
+   "pos": "center center",
+   "cap": "준비만 사흘, 간장게장",
+   "title": "주방에 60세 아래가 <a>0명</a>",
+   "body": "그 한정식집 주방장은 70세, 아침 7시 반부터 저녁 8시 반까지.<br>한식당 10곳 중 8곳(79.2%)은 배달앱도 안 써요.<br>제주 13년 반찬 12가지 식당 자리엔 프랑스 식당이.",
+   "teaser": "",
+   "credit": "사진 · lazy fri13th (CC BY 2.0)"
+  }
+ ],
+ "end": {
+  "body2": "백반 한 상 1만3천 원, 간다 vs 돌아선다? <a>댓글</a>로! 점심 메이트 태그"
+ }
+}
