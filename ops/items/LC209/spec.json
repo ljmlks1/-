@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-milkcarton-fine",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC209/photos/p1.jpg",
+  "pos": "center center",
+  "tag": "1월 1일부터 바뀌는 것",
+  "title": "우유팩 잘못 버리면 <a>30만원</a>?<br>반은 맞고 반은 틀림",
+  "credit": "사진 · SBS 뉴스"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC209/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "섞여 버려진 종이팩",
+   "title": "30만원은 <a>세 번째</a>부터",
+   "body": "2011년 7월부터 있던 분리배출 과태료예요.<br>1년 안에 1차 10만원·2차 20만원·3차 이상 30만원.<br>실수거나 바로 고치면 절반까지 감경, 초기엔 계도 먼저.",
+   "teaser": "우리 아파트도? →",
+   "credit": "사진 · 이데일리"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC209/photos/p5.jpg",
+   "pos": "center center",
+   "cap": "아파트 종이팩 수거함",
+   "title": "300가구 이상이면 <a>해당</a>",
+   "body": "300가구 이상, 또는 150가구 이상+승강기·중앙난방 아파트.<br>단독주택·작은 빌라는 이번 의무 대상 아님.<br>조사한 1만8,417개 단지 중 따로 받는 곳은 51%뿐.",
+   "teaser": "버리는 법은 →",
+   "credit": "사진 · 채널A"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC209/photos/p4.jpg",
+   "pos": "center center",
+   "cap": "종이팩 배출",
+   "title": "이제 <a>안 말려도</a> 돼요",
+   "body": "비우고 → 물로 한 번 헹구고 → 뚜껑·빨대 떼고<br>→ 납작하게 눌러 종이팩 칸에 쏙.<br>두유·주스 멸균팩(은색 안쪽)도 같이 넣어도 OK.",
+   "teaser": "폐지에 넣으면 안 되는 이유 →",
+   "credit": "사진 · 머니투데이(게티이미지뱅크)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC209/photos/p1.jpg",
+   "pos": "30% center",
+   "cap": "모아 둔 우유팩",
+   "title": "재활용률 35% → <a>14%</a>",
+   "body": "안쪽 코팅 때문에 폐지에 섞이면 찌꺼기로 태워지기 일쑤.<br>원래는 화장지로 다시 만드는 좋은 천연펄프인데<br>2013년 35%에서 2024년 약 14%로 뚝.",
+   "teaser": "모으면 휴지 →",
+   "credit": "사진 · SBS 뉴스"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC209/photos/p3c.jpg",
+   "pos": "center center",
+   "cap": "종이팩 분리배출 캠페인",
+   "title": "1.5kg이면 <a>휴지 1롤</a>",
+   "body": "도봉구 1.5kg → 화장지 1롤, 구로구 1.5kg → 종량제봉투 10L.<br>은평구는 1팩 25원 포인트(40팩이면 1,000원).<br>교환할 땐 말려서! 주민센터에 먼저 전화 한 통.",
+   "teaser": "",
+   "credit": "사진 · 이데일리"
+  }
+ ],
+ "end": {
+  "body2": "우리 아파트 우유팩 수거함 생겼다 vs 아직? <a>댓글</a>로! 단톡방 친구 태그"
+ }
+}
