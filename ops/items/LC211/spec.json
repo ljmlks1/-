@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-salary-tax-insurance",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC211/photos/p4.jpg",
+  "pos": "center center",
+  "tag": "1월 월급명세서 미리보기",
+  "title": "세금 <a>19만 원</a> 깎고<br>보험료 18만 원 더 뗀다",
+  "credit": "사진 · 이데일리"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC211/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "소득세 과세표준 조정안",
+   "title": "4년 만에 <a>세금 구간</a> 손질",
+   "body": "6% 구간 1,400만 → 1,500만 원 이하,<br>15% 구간 5,000만 → 5,300만 원 이하로.<br>연봉이 아니라 공제 뺀 과세표준 기준이에요.",
+   "teaser": "내 연봉이면 →",
+   "credit": "사진 · 뉴스1 그래픽"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC211/photos/p1.jpg",
+   "pos": "center center",
+   "cap": "정부세종청사",
+   "title": "연봉 5천이면 <a>월 1만6천 원</a>",
+   "body": "연봉 5,000만 원: 구간 조정 9만9천 원, 식대까지 약 19만 원.<br>8,500만 원: 약 40만 원(최대 55만 원).<br>3,500만 원 이하는 구간 조정으로는 거의 없음.",
+   "teaser": "식대 25만 원의 함정 →",
+   "credit": "사진 · 뉴스1"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC211/photos/p3.jpg",
+   "pos": "center center",
+   "cap": "과세표준 조정안",
+   "title": "식대 20만 원 이하면 <a>그대로</a>",
+   "body": "식대 비과세 한도가 월 20만 → 25만 원으로.<br>근데 지금 식대가 20만 원 이하면 이미 전부 비과세라<br>더 줄 게 없어요. 구내식당 공짜 밥도 해당 없음.",
+   "teaser": "그리고 1월부터 더 떼는 돈 →",
+   "credit": "사진 · 머니투데이 그래픽"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC211/photos/p4.jpg",
+   "pos": "30% center",
+   "cap": "월 400만 원 기준",
+   "title": "보험료는 <a>1월</a>부터 바로",
+   "body": "국민연금 4.75→5% 월 1만 원, 고용보험 0.9→1.0% 4,000원,<br>장기요양 약 1,100원 → 한 달 약 1만5,100원, 1년 약 18만 원.<br>식대 20만 원 이하면 1년에 8만 원쯤 더 내는 셈.",
+   "teaser": "세금은 언제 깎아줘? →",
+   "credit": "사진 · 이데일리"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC211/photos/p5.jpg",
+   "pos": "center center",
+   "cap": "과세표준 조정(안) 예시",
+   "title": "깎아주는 건 <a>국회 통과 후</a>",
+   "body": "세금 구간은 2027년 소득부터, 아직 확정 아님(법 개정 필요).<br>덜 받은 혜택은 2028년 초 연말정산에서 정산.<br>저소득은 근로장려금 최대 180만~360만 원으로 확대.",
+   "teaser": "",
+   "credit": "사진 · 이데일리 그래픽"
+  }
+ ],
+ "end": {
+  "body2": "내 식대 20만 원 이하다 vs 넘는다? <a>댓글</a>로! 월급 같이 따지는 동료 태그"
+ }
+}
