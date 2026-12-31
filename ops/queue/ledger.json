@@ -3334,6 +3334,18 @@
       "threads_upload_post_job": "0f87bc673e7049d4a2016bdebbbf187c",
       "threads_at": "2027-01-01T16:10:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC211",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-30_1900",
+      "title": "세금 19만 원 깎고 보험료 18만 원 더 뗀다",
+      "publish_at": "2027-01-01T18:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "8a7ec5d3-2a69-4202-bc8a-06c0d7331a4b",
+      "threads_upload_post_job": "00ddcae8b95e4fee8dc67e3111b064e9",
+      "threads_at": "2027-01-01T19:10:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
