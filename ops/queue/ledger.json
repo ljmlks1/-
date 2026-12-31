@@ -4288,6 +4288,19 @@
       "threads_at": "2026-12-31T15:45:00+09:00",
       "status": "published",
       "note": "사용자 '연예 하나 더 지금 올려'"
+    },
+    {
+      "id": "PEN348",
+      "type": "연금복권",
+      "date": "2026-12-31",
+      "round": 348,
+      "numbers": "1등 4조 919223, 보너스 각조 649555",
+      "verify": "네이버 위젯(동행복권) + 뉴스 검색 대조",
+      "brand": "humor",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "03e0b317-4af0-4165-979e-456efae84d9f",
+      "ig_url": "https://www.instagram.com/p/DhnE2L5mxKr/",
+      "status": "published"
     }
   ]
 }
