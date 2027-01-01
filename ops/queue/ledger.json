@@ -3346,6 +3346,30 @@
       "threads_upload_post_job": "00ddcae8b95e4fee8dc67e3111b064e9",
       "threads_at": "2027-01-01T19:10:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC212",
+      "account": "legendhumormeme",
+      "blog_id": "2027-01-01_1900",
+      "title": "1천만 원 준다더니 7월엔 200만 원?",
+      "publish_at": "2027-01-01T21:30:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "dfd3da78-07af-4254-8a33-c208aa6158b0",
+      "threads_upload_post_job": "509fa657174748d8b74888be55fc5040",
+      "threads_at": "2027-01-01T22:10:00+09:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "LC213",
+      "account": "legendhumormeme",
+      "blog_id": "2027-01-01_1030",
+      "title": "집 있는데 전세 살면 대출 연장 막힐 수도",
+      "publish_at": "2027-01-02T09:00:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "aec33297-c3f1-448c-a56e-7d7c19a3e283",
+      "threads_upload_post_job": "c587b01822224532a3ab9bd7098e93ba",
+      "threads_at": "2027-01-02T09:40:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
