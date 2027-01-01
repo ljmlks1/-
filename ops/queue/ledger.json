@@ -4333,6 +4333,19 @@
       "date": "2026-12-31",
       "status": "no_result",
       "note": "19:21~22:17 확인, 1위 기사 없음(연말 결방 추정)"
+    },
+    {
+      "id": "BK0101LGH",
+      "type": "속보",
+      "date": "2027-01-01",
+      "topic": "이관희♥유시은 결혼 발표(솔로지옥 첫 부부)",
+      "brand": "humor",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "302208e0-c6db-4fe8-a137-8b837dcce1d4",
+      "ig_at": "2027-01-01T19:10:00+09:00",
+      "threads_job": "da28b0154e3344129a5cbe65ac71a538",
+      "threads_at": "2027-01-01T19:25:00+09:00",
+      "status": "scheduled"
     }
   ]
 }
