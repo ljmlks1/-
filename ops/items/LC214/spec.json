@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-jaechohwan-bill",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC214/photos/p1.jpg",
+  "pos": "center center",
+  "tag": "강남 재건축 첫 부과",
+  "title": "집 안 팔았는데<br>1인당 <a>2억</a> 고지서",
+  "credit": "사진 · 중앙일보"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC214/photos/p2.jpg",
+   "pos": "center center",
+   "cap": "반포센트레빌아스테리움(옛 반포현대)",
+   "title": "조합에 <a>174억</a> 청구서",
+   "body": "입주 5년 지난 12월 30일, 재건축 부담금 174억 8,000만 원 고지.<br>조합원 1인당 평균 2억 1,850만 원.<br>2018년 제도 재시행 후 강남권 실제 부과는 처음이에요.",
+   "teaser": "무슨 돈이냐면 →",
+   "credit": "사진 · 이데일리"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC214/photos/p3.jpg",
+   "pos": "15% center",
+   "cap": "재건축초과이익환수제",
+   "title": "이익 8천만 원 넘으면 <a>최대 50%</a>",
+   "body": "재건축으로 오른 집값에서 평범하게 오를 몫·공사비를 빼고<br>1인당 이익 8천만 원 초과분에 10~50%.<br>반포현대는 1인당 이익 약 6억 1,700만 원으로 본 셈.",
+   "teaser": "은마·잠실은? →",
+   "credit": "사진 · 서울경제"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC214/photos/p3g.jpg",
+   "pos": "center 30%",
+   "cap": "강남권 주요 단지 부담금",
+   "title": "은마는 예정 <a>4억 6천</a>",
+   "body": "잠실주공5단지 1인당 2억 7,108만, 은마 4억 6,334만 원(예정액).<br>준공 때 집값·공사비로 다시 계산해요.<br>서울 53개 단지, 1인당 평균 예정액 1억 7,255만 원.",
+   "teaser": "깎아주는 경우 →",
+   "credit": "사진 · 서울경제 그래픽"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC214/photos/apt.jpg",
+   "pos": "center center",
+   "cap": "1세대 1주택 감경",
+   "title": "20년 넘게 살았으면 <a>70%</a> 감경",
+   "body": "1세대 1주택 보유 10~15년 50%, 15~20년 60%, 20년↑ 70%.<br>평균 2억 1,850만 원이면 20년 보유 시 약 6,555만 원.<br>납부 기한 6개월, 60세 이상 1주택자는 유예 신청 가능.",
+   "teaser": "사기 전 확인할 것 →",
+   "credit": "사진 · Matt Kieffer (CC BY-SA 2.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC214/photos/p1.jpg",
+   "pos": "30% center",
+   "cap": "폐지안은 아직 계류 중",
+   "title": "매매가에 <a>부담금</a>도 얹어 보기",
+   "body": "준공 전 사서 조합원이 되면 내가 낼 수도 있어요.<br>관리처분인가 신청 시기·예정액 통지·계약서 특약 확인.<br>폐지안에도 ‘이미 부과된 건 낸다’는 내용이 있어요.",
+   "teaser": "",
+   "credit": "사진 · 중앙일보"
+  }
+ ],
+ "end": {
+  "body2": "재건축 부담금, 알고 있었다 vs 처음 안다? <a>댓글</a>로! 재건축 보는 친구 태그"
+ }
+}
