@@ -4358,6 +4358,14 @@
       "threads_job": "da28b0154e3344129a5cbe65ac71a538",
       "threads_at": "2027-01-01T19:25:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "MB0101",
+      "type": "음악방송",
+      "program": "뮤직뱅크",
+      "date": "2027-01-01",
+      "status": "no_result",
+      "note": "19:21~22:17 확인, 1위 기사 없음(신정 결방 추정)"
     }
   ]
 }
