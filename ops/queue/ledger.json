@@ -3370,6 +3370,18 @@
       "threads_upload_post_job": "c587b01822224532a3ab9bd7098e93ba",
       "threads_at": "2027-01-02T09:40:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC214",
+      "account": "legendhumormeme",
+      "blog_id": "2026-12-31_1030",
+      "title": "집 안 팔았는데 1인당 2억 고지서",
+      "publish_at": "2027-01-02T12:00:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "b15a93bc-7432-49af-87e5-006ac2417b6f",
+      "threads_upload_post_job": "025877caea514e5f9af5cceff8f3b57c",
+      "threads_at": "2027-01-02T12:40:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
