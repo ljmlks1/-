@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-optimus-soccer",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC215/photos/p2.jpg",
+  "pos": "center center",
+  "tag": "새해 직전 공개 영상",
+  "title": "로봇이 로봇한테<br><a>알까기</a> 했다",
+  "credit": "사진 · 테슬라 X 영상(동아일보)"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC215/photos/p1.jpg",
+   "pos": "center center",
+   "cap": "옵티머스 3세대",
+   "title": "조종한 <a>사람 없음</a>",
+   "body": "새해 몇 시간 앞두고 테슬라가 옵티머스 3세대 영상 2편 공개.<br>인조잔디에서 두 대가 3분 남짓 일대일, 중간에 안 끊고 찍었대요.<br>쓴 건 몸에 달린 카메라와 AI 컴퓨터뿐.",
+   "teaser": "진짜 볼 장면은 →",
+   "credit": "사진 · 테슬라 X 영상(조선일보)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC215/photos/p4.jpg",
+   "pos": "center center",
+   "cap": "몸싸움 중",
+   "title": "밀고 버텨도 <a>안 넘어짐</a>",
+   "body": "한 대가 공을 몰면 다른 한 대가 어깨를 들이밀고<br>공 잡은 쪽은 등지고 버텨요.<br>공을 한 번 놓쳐도 발 위치 고쳐서 기어이 다시 집어요.",
+   "teaser": "축구 말고도 →",
+   "credit": "사진 · 테슬라 X 영상(매일경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC215/photos/p5.jpg",
+   "pos": "center center",
+   "cap": "소파 옮기는 두 대",
+   "title": "소파도 <a>둘이서</a> 번쩍",
+   "body": "높이·걸음 맞춰 소파 옮기기, 선반 물건 담기,<br>손가락으로 볼트 조이기, 사이버캡 타고 내리기까지.<br>2023년 12월 이후 3년 만의 새 모델이에요.",
+   "teaser": "축구 시킨 이유 →",
+   "credit": "사진 · 테슬라 X 영상(매일경제)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC215/photos/p3.jpg",
+   "pos": "center center",
+   "cap": "서로 가르치는 중",
+   "title": "축구는 <a>과외 수업</a>",
+   "body": "한 로봇 공격이 늘면 상대는 새 수비를 익혀야 해서<br>붙을수록 서로 늘어요.<br>2021년 첫 발표 땐 로봇 옷 입은 진짜 사람이 춤췄었죠.",
+   "teaser": "우리 집엔 언제? →",
+   "credit": "사진 · 테슬라 X 영상(동아일보)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC215/photos/p6.jpg",
+   "pos": "center center",
+   "cap": "판매는 미정",
+   "title": "집은 <a>한참 뒤</a>",
+   "body": "외부 판매는 올해 말 목표, 가격·사양 미공개.<br>공장·건설 현장 힘든 일부터 맡긴 뒤 가정으로.<br>테슬라가 직접 찍은 영상이라 외부 검증은 아직이에요.",
+   "teaser": "",
+   "credit": "사진 · 테슬라 X 영상(동아일보)"
+  }
+ ],
+ "end": {
+  "body2": "옵티머스 오면 뭐부터 시킬래? <a>댓글</a>로! 축구 좋아하는 친구 태그"
+ }
+}
