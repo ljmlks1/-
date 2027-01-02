@@ -3405,7 +3405,8 @@
       "vidiq_post_id": "55ee268f-ed67-4272-8b92-2b4a3ee00fa7",
       "threads_upload_post_job": "cd5c1dd6ae1f4034a2eb4db9f9aab9b6",
       "threads_at": "2027-01-02T18:40:00+09:00",
-      "status": "scheduled"
+      "status": "scheduled",
+      "threads": "2027-01-02T18:45:00+09:00 job d85a89496c9a4c8db3c044f61b6f1880 (7장 지정, 재예약)"
     },
     {
       "id": "LC217",
@@ -3435,6 +3436,26 @@
       "url": "https://www.instagram.com/p/DhsDU6OFWZR/",
       "vidiq_post": "61b94764-e1f0-428a-aa18-2cadf2b63600",
       "threads": "2027-01-02T19:05:00+09:00 job 27892e5362e84b5cad59ece38b5c7b79 (6장 지정)"
+    },
+    {
+      "id": "LC219",
+      "account": "legendhumormeme",
+      "title": "영국 담배법 2009년생 평생 금지",
+      "blog_id": "2027-01-02_F1",
+      "status": "scheduled",
+      "publish_at": "2027-01-03T12:30:00+09:00",
+      "vidiq_post": "6299f9f4-ea41-449e-9dfc-1e07ae803e01",
+      "threads": "2027-01-03T13:10:00+09:00 job 4166e476dd9c4514b0cd89cfbeeea687 (7장 지정)"
+    },
+    {
+      "id": "LC220",
+      "account": "legendhumormeme",
+      "title": "우주 데이터센터 8만8천 기",
+      "blog_id": "2027-01-02_X2",
+      "status": "scheduled",
+      "publish_at": "2027-01-03T15:30:00+09:00",
+      "vidiq_post": "81bfe9ab-9c95-4a47-ab7c-3ecf0c0dc58b",
+      "threads": "2027-01-03T16:10:00+09:00 job b278ca05a99049daa335132a413a2afa (7장 지정)"
     }
   ],
   "pending_blogs": [
