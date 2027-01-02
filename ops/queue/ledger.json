@@ -3415,7 +3415,7 @@
       "status": "scheduled",
       "publish_at": "2027-01-02T23:00:00+09:00",
       "vidiq_post": "f2bb1823-ed52-44e7-b1a5-883d8b1a0848",
-      "threads": "2027-01-02T23:40:00+09:00 job aef4c5db16214179a05e8f0174994ace"
+      "threads": "2027-01-02T23:40:00+09:00 job 8a641f4796474d80a11ba2530deb4e5e (6장 지정, 재예약)"
     },
     {
       "id": "LC218",
@@ -3425,7 +3425,16 @@
       "status": "scheduled",
       "publish_at": "2027-01-03T09:30:00+09:00",
       "vidiq_post": "9a9e13af-bab0-4aef-8504-82bd42cf193c",
-      "threads": "2027-01-03T10:10:00+09:00 job 6a32962524be41fdb6d100ec602321b3"
+      "threads": "2027-01-03T10:10:00+09:00 job 4c3b6654659844028bf928e4e998e4e5 (7장 지정, 재예약)"
+    },
+    {
+      "id": "BK0102PBY2",
+      "account": "legendhumormeme",
+      "title": "박보영♥공명 열애 공식 인정 (후속)",
+      "status": "posted",
+      "url": "https://www.instagram.com/p/DhsDU6OFWZR/",
+      "vidiq_post": "61b94764-e1f0-428a-aa18-2cadf2b63600",
+      "threads": "2027-01-02T19:05:00+09:00 job 27892e5362e84b5cad59ece38b5c7b79 (6장 지정)"
     }
   ],
   "pending_blogs": [
