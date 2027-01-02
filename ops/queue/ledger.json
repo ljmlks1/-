@@ -3382,6 +3382,18 @@
       "threads_upload_post_job": "025877caea514e5f9af5cceff8f3b57c",
       "threads_at": "2027-01-02T12:40:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC215",
+      "account": "legendhumormeme",
+      "blog_id": "2027-01-01_X1",
+      "title": "로봇이 로봇한테 알까기 했다",
+      "publish_at": "2027-01-02T15:00:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "00c41ba9-233d-47d1-9e56-cc15097e9f28",
+      "threads_upload_post_job": "d1c79e73e6f24d36bcfaec75bc61767b",
+      "threads_at": "2027-01-02T15:40:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
