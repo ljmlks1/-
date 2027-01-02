@@ -1,0 +1,10 @@
+{"brand":"humor","slug":"humor-space-datacenter",
+"cover":{"photo":"/home/user/-/ops/items/LC220/photos/iss040e089021.jpg","pos":"center center","tag":"미국 정부 12월 31일 허가","title":"AI 서버 위성<br><a>8만 8천 기</a> 쏜다","credit":"사진 · NASA"},
+"pages":[
+{"photo":"/home/user/-/ops/items/LC220/photos/starlink.jpg","pos":"center 40%","cap":"스타링크 위성이 지나간 자국","title":"지금 위성의 <a>5배</a>가 넘는다","body":"지금 작동 중인 위성은 약 1만 5,700기.<br>스타트업 스타클라우드가 AI 컴퓨터를 실은 위성<br>최대 8만 8,000기를 띄우는 계획을 허가받았어요(조건부).","teaser":"이 회사 AI 첫마디는? →","credit":"사진 · T. Hansen/IAU OAE (CC BY 4.0)"},
+{"photo":"/home/user/-/ops/items/LC220/photos/sat.jpg","pos":"center center","cap":"참고 사진","title":"AI 첫마디 <a>\"안녕, 지구인들!\"</a>","body":"2025년 11월 쏜 60kg 위성에 엔비디아 H100 칩을 싣고<br>궤도에서 AI를 켰더니 이렇게 답했대요.<br>우주에서 AI를 학습시킨 건 이때가 처음이었어요.","teaser":"왜 하필 우주냐면 →","credit":"사진 · NASA(참고 사진)"},
+{"photo":"/home/user/-/ops/items/LC220/photos/iss040e089021.jpg","pos":"30% center","cap":"해가 지지 않는 궤도","title":"전기는 <a>태양</a>, 문제는 열","body":"땅에선 데이터센터 전기가 모자라요.<br>우주에선 태양광으로 거의 계속 전기를 만들지만<br>진공이라 바람이 없어 식히기가 어려워요.","teaser":"진짜 문제는 수명 →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC220/photos/iss072e220043.jpg","pos":"center center","cap":"우주정거장에서 찍은 스타십 발사","title":"수명 5년, <a>거의 매일</a> 쏴야","body":"8만 8,000기를 유지하려면 해마다 1만 7,600기 교체.<br>스타십 한 대에 50기씩 실어도 1년에 352번이에요.<br>(허가 규모를 5년으로 나눈 단순 계산)","teaser":"밤하늘은 괜찮을까 →","credit":"사진 · NASA"},
+{"photo":"/home/user/-/ops/items/LC220/photos/NHQ20261217_admin_0003.jpg","pos":"center center","cap":"우주 경쟁","title":"스페이스X는 <a>100만 기</a> 허가","body":"최대 위성망 스타링크가 지금 약 1만 1,150기.<br>스페이스X는 데이터센터 위성 최대 100만 기 허가를 먼저 받았어요.<br>충돌·빛 공해 걱정에도 허가는 그대로 나왔어요.","teaser":"","credit":"사진 · NASA"}
+],
+"end":{"body2":"내 질문이 우주에 다녀온다면? 신기하다 vs 걱정된다 <a>댓글</a>로! 친구 태그"}}
