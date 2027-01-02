@@ -4390,6 +4390,20 @@
       "date": "2027-01-01",
       "status": "no_result",
       "note": "19:21~22:17 확인, 1위 기사 없음(신정 결방 추정)"
+    },
+    {
+      "id": "EV0102SHT",
+      "type": "연예",
+      "date": "2027-01-02",
+      "topic": "심형탁♥사야 쌍둥이 딸 성별 공개",
+      "brand": "humor",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "d3c0b309-b6ff-40c7-b9cd-f50b5e761884",
+      "ig_url": "https://www.instagram.com/p/DhrbVdIAEj5/",
+      "threads_job": "2d575b820a7a4d18ba359bcf5444f092",
+      "threads_at": "2027-01-02T13:10:00+09:00",
+      "status": "published",
+      "note": "사용자 '다른 연예 소재로 하나 올려'"
     }
   ]
 }
