@@ -1,0 +1,52 @@
+{
+ "brand": "humor",
+ "slug": "humor-kitsat3-cleanup",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC217/photos/k001.jpg",
+  "pos": "center center",
+  "tag": "올해 하반기 누리호 6차",
+  "title": "27년 전 쏜 위성<br>후배가 <a>데리러</a> 간다",
+  "credit": "사진 · 뉴스1"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC217/photos/k004.jpg",
+   "pos": "center center",
+   "cap": "KAIST 인공위성연구소 청정실",
+   "title": "선배가 쏜 걸 <a>후배가</a> 거둔다",
+   "body": "우리별 3호는 1999년 5월 발사된 국내 첫 독자 설계 위성.<br>만든 KAIST 인공위성연구소가 이번엔 잡으러 가는 위성을 조립 중.<br>성공하면 우리나라 첫 우주쓰레기 청소예요.",
+   "teaser": "어떻게 잡냐면 →",
+   "credit": "사진 · 뉴스1"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC217/photos/iss037e003839.jpg",
+   "pos": "center center",
+   "cap": "로봇팔로 잡는 모습(참고 사진)",
+   "title": "초속 <a>7.5km</a>를 잡는 법",
+   "body": "우리별 3호는 약 720km 높이, 서울–부산 1분도 안 걸리는 속도.<br>같은 길에 올라타 속도를 맞춘 뒤 옆으로 다가가고<br>AI가 자세를 읽어 로봇팔과 집게로 붙잡아요.",
+   "teaser": "잡은 다음엔 →",
+   "credit": "사진 · NASA(참고 사진)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC217/photos/iss074e0540224.jpg",
+   "pos": "center center",
+   "cap": "대기권에서 타는 우주쓰레기",
+   "title": "끌어내려서 <a>태운다</a>",
+   "body": "집에 데려오는 게 아니라 낮은 궤도로 끌고 내려와 놓아줘요.<br>그러면 대기권으로 떨어지며 마찰열에 타서 사라져요.<br>별똥별처럼 끝나는 거죠.",
+   "teaser": "왜 지금이냐면 →",
+   "credit": "사진 · NASA"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC217/photos/k001.jpg",
+   "pos": "30% center",
+   "cap": "우주는 포화 상태",
+   "title": "10cm 넘는 쓰레기 <a>5만 4천 개</a>",
+   "body": "유럽우주국 추정 10cm 넘는 것 약 5만 4,000개,<br>1~10cm 약 120만 개. 작은 조각도 위성을 망가뜨려요.<br>발사 후 1년쯤 따라가 2028년 하반기 접근 예정.",
+   "teaser": "",
+   "credit": "사진 · 뉴스1"
+  }
+ ],
+ "end": {
+  "body2": "우리별 3호 기억난다 vs 처음 듣는다? <a>댓글</a>로! 우주 덕후 친구 태그"
+ }
+}
