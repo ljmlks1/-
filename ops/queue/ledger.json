@@ -3406,6 +3406,16 @@
       "threads_upload_post_job": "cd5c1dd6ae1f4034a2eb4db9f9aab9b6",
       "threads_at": "2027-01-02T18:40:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC217",
+      "account": "legendhumormeme",
+      "title": "우리별 3호 포획 위성",
+      "blog_id": "2027-01-01_X2",
+      "status": "scheduled",
+      "publish_at": "2027-01-02T23:00:00+09:00",
+      "vidiq_post": "f2bb1823-ed52-44e7-b1a5-883d8b1a0848",
+      "threads": "2027-01-02T23:40:00+09:00 job aef4c5db16214179a05e8f0174994ace"
     }
   ],
   "pending_blogs": [
