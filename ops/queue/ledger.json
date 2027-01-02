@@ -3416,6 +3416,16 @@
       "publish_at": "2027-01-02T23:00:00+09:00",
       "vidiq_post": "f2bb1823-ed52-44e7-b1a5-883d8b1a0848",
       "threads": "2027-01-02T23:40:00+09:00 job aef4c5db16214179a05e8f0174994ace"
+    },
+    {
+      "id": "LC218",
+      "account": "legendhumormeme",
+      "title": "세계 부자 순위 머스크 1350만원/초",
+      "blog_id": "2027-01-01_F1",
+      "status": "scheduled",
+      "publish_at": "2027-01-03T09:30:00+09:00",
+      "vidiq_post": "9a9e13af-bab0-4aef-8504-82bd42cf193c",
+      "threads": "2027-01-03T10:10:00+09:00 job 6a32962524be41fdb6d100ec602321b3"
     }
   ],
   "pending_blogs": [
