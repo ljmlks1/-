@@ -1,0 +1,61 @@
+{
+ "brand": "humor",
+ "slug": "humor-plankton-fear",
+ "cover": {
+  "photo": "/home/user/-/ops/items/LC216/photos/news.jpg",
+  "pos": "center center",
+  "tag": "3,600마리 실험",
+  "title": "1mm 플랑크톤도<br>무서우면 <a>입맛</a>을 잃는다?",
+  "credit": "사진 · 동아사이언스"
+ },
+ "pages": [
+  {
+   "photo": "/home/user/-/ops/items/LC216/photos/cope1.jpg",
+   "pos": "center center",
+   "cap": "요각류",
+   "title": "이름은 <a>요각류</a>",
+   "body": "다리를 노처럼 저어 헤엄치는 1mm쯤 되는 갑각류.<br>새우·게의 먼 친척, 바다·민물 어디에나 살아서 ‘바다의 곤충’.<br>사람이라면 4층 높이까지 뛸 힘이래요.",
+   "teaser": "겁주는 방법이 →",
+   "credit": "사진 · Janeklass (CC BY 4.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC216/photos/lump.jpg",
+   "pos": "center center",
+   "cap": "천적 럼프피시",
+   "title": "동료 <a>잡아먹히는</a> 냄새",
+   "body": "수조 12개에 3,600마리, 절반에만 천적 럼프피시 수조 물을 흘려보냄.<br>물고기에게 요각류를 먹이로 주기까지.<br>결과는? 겁먹은 쪽이 덜 먹었어요. 밥은 똑같이 있었는데도.",
+   "teaser": "입맛만이 아니에요 →",
+   "credit": "사진 · Kinori (CC0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC216/photos/cope2.jpg",
+   "pos": "center center",
+   "cap": "더듬이로 위험 감지",
+   "title": "1mm인데 <a>눈도 높다</a>",
+   "body": "배 소음 들려주면 덜 먹고, 천적 옆에선 짝짓기 뜸해지고,<br>독 있는 먹이는 다음부터 피해요.<br>전에 만난 상대가 있으면 크기·성별 견줘 짝을 고르기도.",
+   "teaser": "그래서 난리 난 논문 →",
+   "credit": "사진 · Janek Lass (CC BY 4.0)"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC216/photos/news.jpg",
+   "pos": "30% center",
+   "cap": "노르웨이 베르겐대 연구",
+   "title": "“과학에 대한 <a>모욕</a>”",
+   "body": "기억하고 결정한다면 느끼는 능력도 있을 수 있다는 논문.<br>첫 학술지는 철학 학술지에 내 보라며 퇴짜,<br>두 번째 심사자는 “과학에 대한 모욕”이라고 썼대요.",
+   "teaser": "진짜 무서워한 걸까? →",
+   "credit": "사진 · 동아사이언스"
+  },
+  {
+   "photo": "/home/user/-/ops/items/LC216/photos/cope1.jpg",
+   "pos": "70% center",
+   "cap": "아직 모른다",
+   "title": "덜 먹은 건 사실, 무서움은 <a>해석</a>",
+   "body": "연구팀도 사람의 공포와 같다고 볼 순 없다고 했어요.<br>그래도 바다 먹이사슬 맨 아래라서 중요해요.<br>기후 모형은 요각류를 ‘기계’처럼 다루거든요.",
+   "teaser": "",
+   "credit": "사진 · Janeklass (CC BY 4.0)"
+  }
+ ],
+ "end": {
+  "body2": "플랑크톤도 무섭다 vs 아니다? <a>댓글</a>로! 과학 덕후 친구 태그"
+ }
+}
