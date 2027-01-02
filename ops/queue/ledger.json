@@ -3394,6 +3394,18 @@
       "threads_upload_post_job": "d1c79e73e6f24d36bcfaec75bc61767b",
       "threads_at": "2027-01-02T15:40:00+09:00",
       "status": "scheduled"
+    },
+    {
+      "id": "LC216",
+      "account": "legendhumormeme",
+      "blog_id": "2027-01-01_X3",
+      "title": "1mm 플랑크톤도 무서우면 입맛을 잃는다?",
+      "publish_at": "2027-01-02T18:00:00+09:00",
+      "ig_via": "vidiq",
+      "vidiq_post_id": "55ee268f-ed67-4272-8b92-2b4a3ee00fa7",
+      "threads_upload_post_job": "cd5c1dd6ae1f4034a2eb4db9f9aab9b6",
+      "threads_at": "2027-01-02T18:40:00+09:00",
+      "status": "scheduled"
     }
   ],
   "pending_blogs": [
